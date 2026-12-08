@@ -1002,12 +1002,12 @@
 		}
 	}
 	s:STATE_NESTLEWOOD_HILLS = {
-		region_state:NESSTLEWOOD_OWLKIN = {
+		region_state:NESTLEWOOD_OWLKIN = {
 			create_building={
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:NESSTLEWOOD_OWLKIN"
+						country="c:NESTLEWOOD_OWLKIN"
 						levels=1
 					}
 				}

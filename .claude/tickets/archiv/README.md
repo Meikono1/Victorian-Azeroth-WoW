@@ -19,3 +19,6 @@ Erledigte und verworfene Tickets (Historie). Offene Tickets: [`../README.md`](..
 | [VA-058](VA-058-einheiten-marker-krieg.md) | Einheiten-Icons im Krieg fehlen (alte Dioramen-Kopien) | bug | mittel | erledigt |
 | [VA-062](VA-062-todesschneise-sichtbar-heilen.md) | Todesschneise sichtbar heilen (unsichtbares Gebäude) | grafik | mittel | erledigt |
 | [VA-074](VA-074-doku-verschlanken.md) | Projekt-Doku schlank halten (Token-Verbrauch) | aufraeumen | hoch | erledigt |
+| [VA-075](VA-075-gilneas-startzustand.md) | Gilneas – Startzustand (Mauer, Gesetze, Crowley im Kerker) | content | hoch | erledigt |
+| [VA-088](VA-088-laender-adjektive.md) | Länder-Adjektive (`TAG_ADJ`), Vorschläge zur Abnahme | content | mittel | erledigt |
+| [VA-087](VA-087-gilneas-rohstoffe-autarkie.md) | Gilneas – Rohstoffe für isolationistisches Spiel (Blei, Schwefel) | balance | mittel | erledigt |

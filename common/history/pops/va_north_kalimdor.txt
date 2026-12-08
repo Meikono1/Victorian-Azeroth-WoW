@@ -250,7 +250,7 @@
 		}
 	}
 	s:STATE_NESTLEWOOD_HILLS = {
-		region_state:NESSTLEWOOD_OWLKIN = {
+		region_state:NESTLEWOOD_OWLKIN = {
 			create_pop = {
 				culture = owlkin
 				size = 330000

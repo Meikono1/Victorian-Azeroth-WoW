@@ -77,7 +77,7 @@
 		}
 	}
 	s:STATE_REDRIDGE_CANYONS = {
-		region_state:REDGRIDGE_PACK = {
+		region_state:REDRIDGE_PACK = {
 			create_pop = {
 				culture = emberhide
 				size = 340000
@@ -529,7 +529,7 @@
 				size = 670000
 			}
 		}
-		region_state:STRANGLETHRON_NAGA = {
+		region_state:STRANGLETHORN_NAGA = {
 			create_pop = {
 				culture = nazjatar
 				size = 360000

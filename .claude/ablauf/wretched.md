@@ -166,7 +166,7 @@ flowchart LR
     MH -->|keine Knappheit| C0[−1, nicht unter 0]
     C1 & C2 -->|≥ 12| W1[wretched_events.60<br/>Warnung: Hungernde in den Straßen]
     W1 -->|≥ 24| W2[wretched_events.61<br/>Aufstand der Wretched]
-    W2 --> CC[create_country WRETCHED_BLOODELFES<br/>aus den unruhigsten Sin'dorei-States]
+    W2 --> CC[create_country WRETCHED_BLOOD_ELVES<br/>aus den unruhigsten Sin'dorei-States]
     CC --> CW[Bürgerkrieg / Unabhängigkeitskrieg]
     CW -->|Silvermoon gewinnt| BK[wie Krieg gegen das eigene Volk]
     CW -->|Wretched gewinnen| NW[neues Wretched-Land,<br/>je_silvermoon_wretched startet neu]
@@ -176,7 +176,7 @@ flowchart LR
 |---|---|---|---|
 | Zähler `va_mana_shortage_months` | in `va_update_mana_dependency_effect` (je_mana_hunger), Country-Variable | Withdrawal +1/Monat, Scarcity +1 alle 2 Monate, sonst −1 | geplant |
 | Warnung `.60` | Zähler ≥ 12 | Event mit Wahl: a) Notprogramm (−50.000, Zähler −6), b) Wachen verstärken (Autorität −, Zähler unverändert) | geplant |
-| Aufstand `.61` | Zähler ≥ 24, Tag `WRETCHED_BLOODELFES` existiert nicht | `create_country` mit `tag = WRETCHED_BLOODELFES`, `origin` = betroffenes Land, 1–3 States mit höchster Unruhe und Sin'dorei-Mehrheit; danach Krieg (Vorbild Abspaltung: `brazilian_minors.txt`; Krieg/Play beim Scripten prüfen) | geplant |
+| Aufstand `.61` | Zähler ≥ 24, Tag `WRETCHED_BLOOD_ELVES` existiert nicht | `create_country` mit `tag = WRETCHED_BLOOD_ELVES`, `origin` = betroffenes Land, 1–3 States mit höchster Unruhe und Sin'dorei-Mehrheit; danach Krieg (Vorbild Abspaltung: `brazilian_minors.txt`; Krieg/Play beim Scripten prüfen) | geplant |
 | Wretched bestehen schon | Zähler ≥ 24 | statt neuem Land: Bedrohung +30 bzw. States laufen zu den Wretched über | Idee |
 
 ## Phase 3 – Schicksal (nur mit Protektorat bzw. Führungslos a)

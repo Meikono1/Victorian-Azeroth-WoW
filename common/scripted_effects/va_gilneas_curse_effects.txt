@@ -1,0 +1,154 @@
+﻿# Effekte zum Worgen-Fluch in Gilneas (VA-076): Ausbreitung State für State, Umwandlung in alpha_pack, Paranoia.
+# Vorbild: Hausstil va_amani_effects.txt (Balken per set_bar_progress), Vanilla change_pop_culture (effects.log).
+# Zustand an der State-Region (überlebt Eroberung): va_gilneas_curse_front (gerade befallen), va_gilneas_curse_months, va_gilneas_curse_overrun.
+
+# Country-Scope aus je_gilneas_curse (on_monthly_pulse)
+va_gilneas_curse_pulse_effect = {
+	# 1. Front einen Monat weiter
+	every_scope_state = {
+		limit = {
+			state_region = { has_variable = va_gilneas_curse_front }
+		}
+		state_region = {
+			change_variable = { name = va_gilneas_curse_months add = 1 }
+		}
+	}
+
+	# 2. Front voll → überrannt; jeder neu befallene State schürt die Paranoia
+	every_scope_state = {
+		limit = {
+			state_region = {
+				has_variable = va_gilneas_curse_front
+				has_variable = va_gilneas_curse_months
+				var:va_gilneas_curse_months >= va_gilneas_curse_months_per_state
+			}
+		}
+		state_region = {
+			remove_variable = va_gilneas_curse_front
+			remove_variable = va_gilneas_curse_months
+			set_variable = va_gilneas_curse_overrun
+		}
+		root = {
+			change_variable = { name = va_gilneas_curse_states add = 1 }
+			change_variable = { name = va_gilneas_paranoia_events add = 5 }
+		}
+	}
+
+	# 3. Keine Front mehr → nächsten State befallen, bevorzugt neben einem befallenen
+	va_gilneas_curse_pick_front_effect = yes
+
+	# 4. Gilneer werden zu wilden Worgen, bis der Ziel-Anteil des States erreicht ist
+	every_scope_state = {
+		limit = {
+			va_gilneas_curse_infected_state_trigger = yes
+			va_state_alpha_pack_share < va_gilneas_state_worgen_target
+		}
+		every_scope_pop = {
+			limit = { culture = cu:gilnean }
+			change_pop_culture = { target = cu:alpha_pack value = 0.03 }
+		}
+	}
+
+	# 5. Paranoia neu berechnen, Stufe und Balken nachziehen
+	va_gilneas_paranoia_update_effect = yes
+
+	# 6. Balken „Ausbreitung“ zeigt die Monate der Front; ist alles überrannt, bleibt er voll
+	if = {
+		limit = {
+			any_scope_state = {
+				state_region = {
+					has_variable = va_gilneas_curse_front
+					has_variable = va_gilneas_curse_months
+				}
+			}
+		}
+		random_scope_state = {
+			limit = {
+				state_region = {
+					has_variable = va_gilneas_curse_front
+					has_variable = va_gilneas_curse_months
+				}
+			}
+			state_region = { save_scope_as = va_gilneas_front_region }
+		}
+		scope:journal_entry = {
+			set_bar_progress = { name = va_gilneas_curse_bar value = scope:va_gilneas_front_region.var:va_gilneas_curse_months }
+		}
+	}
+	else = {
+		scope:journal_entry = {
+			set_bar_progress = { name = va_gilneas_curse_bar value = va_gilneas_curse_months_per_state }
+		}
+	}
+}
+
+# Country-Scope: setzt eine neue Front, wenn keine läuft und noch freie States da sind
+va_gilneas_curse_pick_front_effect = {
+	if = {
+		limit = {
+			NOT = {
+				any_scope_state = {
+					state_region = { has_variable = va_gilneas_curse_front }
+				}
+			}
+			any_scope_state = { va_gilneas_curse_free_state_trigger = yes }
+		}
+		if = {
+			limit = {
+				any_scope_state = {
+					va_gilneas_curse_free_state_trigger = yes
+					any_neighbouring_state = { va_gilneas_curse_infected_state_trigger = yes }
+				}
+			}
+			random_scope_state = {
+				limit = {
+					va_gilneas_curse_free_state_trigger = yes
+					any_neighbouring_state = { va_gilneas_curse_infected_state_trigger = yes }
+				}
+				save_scope_as = va_gilneas_next_state
+			}
+		}
+		else = {
+			random_scope_state = {
+				limit = { va_gilneas_curse_free_state_trigger = yes }
+				save_scope_as = va_gilneas_next_state
+			}
+		}
+		scope:va_gilneas_next_state.state_region = {
+			set_variable = va_gilneas_curse_front
+			set_variable = { name = va_gilneas_curse_months value = 0 }
+		}
+	}
+}
+
+# Country-Scope: Paranoia-Variable, Stufen-Modifier und Balken
+va_gilneas_paranoia_update_effect = {
+	set_variable = { name = va_gilneas_paranoia value = va_gilneas_paranoia_value }
+	if = {
+		limit = { var:va_gilneas_paranoia >= va_gilneas_paranoia_witch_hunt_threshold }
+		va_gilneas_paranoia_set_stage_effect = { STAGE = witch_hunt }
+	}
+	else_if = {
+		limit = { var:va_gilneas_paranoia >= va_gilneas_paranoia_fear_threshold }
+		va_gilneas_paranoia_set_stage_effect = { STAGE = fear }
+	}
+	else = {
+		va_gilneas_paranoia_set_stage_effect = { STAGE = rumors }
+	}
+	scope:journal_entry = {
+		set_bar_progress = { name = va_gilneas_paranoia_bar value = root.var:va_gilneas_paranoia }
+	}
+}
+
+# Country-Scope: genau ein Stufen-Modifier aktiv
+va_gilneas_paranoia_set_stage_effect = {
+	if = {
+		limit = {
+			NOT = { has_modifier = va_gilneas_paranoia_$STAGE$ }
+		}
+		remove_modifier = va_gilneas_paranoia_rumors
+		remove_modifier = va_gilneas_paranoia_fear
+		remove_modifier = va_gilneas_paranoia_witch_hunt
+		add_modifier = { name = va_gilneas_paranoia_$STAGE$ }
+	}
+}

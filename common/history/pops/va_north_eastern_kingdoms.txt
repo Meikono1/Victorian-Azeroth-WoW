@@ -52,7 +52,7 @@
 				size = 20270
 			}
 		}
-		region_state:WRETCHED_BLOODELFES = {
+		region_state:WRETCHED_BLOOD_ELVES = {
 			create_pop = {
 				culture = sin_dorei
 				size = 376000
@@ -60,7 +60,7 @@
 		}
 	}
 	s:STATE_RUINS_OF_SILVERMOON = {
-		region_state:WRETCHED_BLOODELFES = {
+		region_state:WRETCHED_BLOOD_ELVES = {
 			create_pop = {
 				culture = sin_dorei
 				size = 703460
@@ -146,7 +146,7 @@
 				size = 17550
 			}
 		}
-		region_state:WRETCHED_BLOODELFES = {
+		region_state:WRETCHED_BLOOD_ELVES = {
 			create_pop = {
 				culture = sin_dorei
 				size = 520000
@@ -398,7 +398,7 @@
 				size = 750000
 			}
 		}
-		region_state:CULT_OF_DAMNED = {
+		region_state:CULT_OF_THE_DAMNED = {
 			create_pop = {
 				culture = lordorean
 				religion = scourge
@@ -457,7 +457,7 @@
 		}
 	}
 	s:STATE_PLAGUEWOOD_TOWER = {
-		region_state:CULT_OF_DAMNED = {
+		region_state:CULT_OF_THE_DAMNED = {
 			create_pop = {
 				culture = lordorean
 				religion = scourge
@@ -494,7 +494,7 @@
 				size = 290000
 			}
 		}
-		region_state:CULT_OF_DAMNED = {
+		region_state:CULT_OF_THE_DAMNED = {
 			create_pop = {
 				culture = lordorean
 				religion = scourge
@@ -562,7 +562,7 @@
 		}
 	}
 	s:STATE_GAHRRONS_WITHERING = {
-		region_state:CULT_OF_DAMNED = {
+		region_state:CULT_OF_THE_DAMNED = {
 			create_pop = {
 				culture = lordorean
 				religion = scourge
@@ -592,7 +592,7 @@
 		}
 	}
 	s:STATE_SCHOLOMANCE = {
-		region_state:CULT_OF_DAMNED = {
+		region_state:CULT_OF_THE_DAMNED = {
 			create_pop = {
 				culture = lordorean
 				religion = scourge
@@ -907,7 +907,7 @@
 				size = 550000
 			}
 		}
-		region_state:HIGHLAND_FROSTWOLFES = {
+		region_state:HIGHLAND_FROSTWOLVES = {
 			create_pop = {
 				culture = frostwolf
 				size = 330000
@@ -997,7 +997,7 @@
 		}
 	}
 	s:STATE_QUEL_DANIL_LODGE = {
-		region_state:HIGHVALE_HIGHELFES = {
+		region_state:HIGHVALE_HIGH_ELVES = {
 			create_pop = {
 				culture = quel_dorei
 				size = 370000
@@ -1112,7 +1112,7 @@
 		}
 	}
 	s:STATE_WITHERBARK_VILLAGE = {
-		region_state:WHITERBARK_TROLLS = {
+		region_state:WITHERBARK_TROLLS = {
 			create_pop = {
 				culture = forest_troll
 				size = 150000

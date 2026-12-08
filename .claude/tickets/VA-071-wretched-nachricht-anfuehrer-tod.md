@@ -11,5 +11,5 @@ Kono-Test T-074 (2026-11-12): Stirbt ein Anführer durch das Kopfgeld, bekommt n
 
 ## Notizen
 
-- Ansatz: In `va_silvermoon_wretched_hunt_success_effect` (`va_silvermoon_wretched_bounty_effects.txt`) für `c:WRETCHED_BLOODELFES` ein Event ohne Popup auslösen; Vorbild für die Nachricht ist Vanilla `post_notification`.
+- Ansatz: In `va_silvermoon_wretched_hunt_success_effect` (`va_silvermoon_wretched_bounty_effects.txt`) für `c:WRETCHED_BLOOD_ELVES` ein Event ohne Popup auslösen; Vorbild für die Nachricht ist Vanilla `post_notification`.
 - Neue Texte bekommen „(AI WRITTEN)“. Deshalb erst nach dem Quel'Thalas-Release, damit die Abnahmeliste nicht wächst.

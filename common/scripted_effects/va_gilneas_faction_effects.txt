@@ -1,0 +1,53 @@
+﻿# Effekte zu den Fraktionen in Gilneas (VA-077). Vorbild: Vanilla french_monarchy_orleanist_button (00_scripted_buttons.txt, add_progress im custom_tooltip).
+# Aufruf aus Schaltern und Events (Country-Scope). Kein scope:journal_entry hier, der existiert nur im JE-Pulse.
+
+# Schiebt einen Fraktionsbalken. FACTION = greymane/godfrey/crowley, CHANGE = Loc-Teil (plus_10, plus_5, minus_5), VALUE = Zahl.
+va_gilneas_faction_progress_effect = {
+	custom_tooltip = {
+		text = va_gilneas_$FACTION$_$CHANGE$_tt
+		je:je_gilneas_factions ?= {
+			add_progress = { name = va_gilneas_$FACTION$_bar value = $VALUE$ }
+		}
+	}
+}
+
+# Ändert den Ereignis-Anteil der Paranoia (je_gilneas_curse rechnet ihn monatlich ein). CHANGE = plus_5/minus_5, VALUE = Zahl.
+# has_variable vor dem Vergleich: Tooltips rechnen den Effekt ohne vorheriges set_variable durch (Stolperfalle VA-021).
+va_gilneas_paranoia_change_effect = {
+	custom_tooltip = {
+		text = va_gilneas_paranoia_$CHANGE$_tt
+		change_variable = { name = va_gilneas_paranoia_events add = $VALUE$ }
+		if = {
+			limit = {
+				has_variable = va_gilneas_paranoia_events
+				var:va_gilneas_paranoia_events < 0
+			}
+			set_variable = { name = va_gilneas_paranoia_events value = 0 }
+		}
+	}
+}
+
+# Jagd drängt die Front des Fluchs um MONTHS Monate zurück (nicht unter 0)
+va_gilneas_curse_push_back_effect = {
+	custom_tooltip = {
+		text = va_gilneas_curse_push_back_tt
+		every_scope_state = {
+			limit = {
+				state_region = {
+					has_variable = va_gilneas_curse_front
+					has_variable = va_gilneas_curse_months
+				}
+			}
+			state_region = {
+				change_variable = { name = va_gilneas_curse_months add = -$MONTHS$ }
+				if = {
+					limit = {
+						has_variable = va_gilneas_curse_months
+						var:va_gilneas_curse_months < 0
+					}
+					set_variable = { name = va_gilneas_curse_months value = 0 }
+				}
+			}
+		}
+	}
+}

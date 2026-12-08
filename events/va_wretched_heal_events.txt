@@ -12,12 +12,12 @@ wretched_heal_events.1 = {
 	flavor = wretched_heal_events.1.f
 
 	event_image = {
-		video = "unspecific_sick_in_hospital" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "unspecific_sick_in_hospital"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_portrait.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 
 	duration = 3
 
@@ -34,7 +34,7 @@ wretched_heal_events.1 = {
 		}
 		custom_tooltip = {
 			text = va_wretched_addiction_down_tt
-			c:WRETCHED_BLOODELFES ?= { va_wretched_addiction_down_effect = yes }
+			c:WRETCHED_BLOOD_ELVES ?= { va_wretched_addiction_down_effect = yes }
 		}
 	}
 }
@@ -48,12 +48,12 @@ wretched_heal_events.2 = {
 	flavor = wretched_heal_events.2.f
 
 	event_image = {
-		video = "ip3_village_school" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "ip3_village_school"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_portrait.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 
 	duration = 3
 
@@ -72,7 +72,7 @@ wretched_heal_events.2 = {
 		}
 		custom_tooltip = {
 			text = va_wretched_addiction_down_tt
-			c:WRETCHED_BLOODELFES ?= { va_wretched_addiction_down_effect = yes }
+			c:WRETCHED_BLOOD_ELVES ?= { va_wretched_addiction_down_effect = yes }
 		}
 	}
 
@@ -85,7 +85,7 @@ wretched_heal_events.2 = {
 		}
 		custom_tooltip = {
 			text = va_wretched_addiction_down_tt
-			c:WRETCHED_BLOODELFES ?= { va_wretched_addiction_down_effect = yes }
+			c:WRETCHED_BLOOD_ELVES ?= { va_wretched_addiction_down_effect = yes }
 		}
 	}
 }
@@ -99,12 +99,12 @@ wretched_heal_events.3 = {
 	flavor = wretched_heal_events.3.f
 
 	event_image = {
-		video = "unspecific_sick_in_hospital" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "unspecific_sick_in_hospital"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_skull.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_skull.dds"
 
 	duration = 3
 
@@ -148,12 +148,12 @@ wretched_heal_events.4 = {
 	flavor = wretched_heal_events.4.f
 
 	event_image = {
-		video = "unspecific_vandalized_storefront" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "unspecific_vandalized_storefront"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_protest.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_protest.dds"
 
 	duration = 3
 

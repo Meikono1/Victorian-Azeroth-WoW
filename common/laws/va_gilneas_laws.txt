@@ -1,0 +1,51 @@
+﻿# Gilneas: Greymane-Wall als eigene Handelspolitik, bis zum Mauerfall gesperrt (VA-075, Mauerfall VA-082).
+# Vorbild: Vanilla law_sakoku (01_trade_policy.txt). Sperre der übrigen Handels- und Migrationsgesetze in va_gilneas_law_locks.txt.
+# Werte sind Vorschläge (Kono prüft): Abwehr +, praktisch kein Handel, keine aggressiven Spiele.
+
+va_law_greymane_wall = {
+	group = lawgroup_trade_policy
+	parent = law_isolationism # erbt die Haltungen der IGs zum Isolationismus
+
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/law_icons/isolationism.dds"
+
+	progressiveness = -50
+
+	# Nur sichtbar, solange die Mauer steht; danach verschwindet es aus der Liste
+	is_visible = {
+		has_law = law_type:va_law_greymane_wall
+	}
+
+	# Nur über History bzw. Script, nie vom Spieler
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_cannot_enact_tt
+			always = no
+		}
+	}
+
+	modifier = {
+		country_authority_mult = 0.5
+		country_influence_mult = -0.50
+		country_tech_spread_mult = -0.20
+		state_trade_capacity_mult = -1
+		country_disallow_trade_bool = yes
+		country_leverage_resistance_mult = 1.0
+		country_support_separatism_resistance_mult = 0.5
+		country_disallow_aggressive_plays_bool = yes
+		unit_defense_mult = 0.25
+	}
+
+	# Wie law_sakoku: Mit dem Fall der Mauer lockern sich auch die Grenzkontrollen
+	on_deactivate = {
+		if = {
+			limit = {
+				has_law = law_type:law_closed_borders
+			}
+			activate_law = law_type:law_migration_controls
+		}
+	}
+
+	ai_will_do = {
+		always = no
+	}
+}

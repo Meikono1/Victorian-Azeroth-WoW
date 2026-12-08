@@ -7,7 +7,7 @@ Stand: 2026-10-30, Idee von Kono. Umsetzung in VA-019 bis VA-022.
 | Land | Tag | Rolle |
 |---|---|---|
 | Silvermoon | `SILVERMOON` | Hauptspieler. Vertreibt Deathholme, zerstört Zul'Aman, heilt die Wretched und die Todesschneise, löst das Mana-Problem |
-| Wretched | `WRETCHED_BLOODELFES` | Mana-süchtig und krank. Arbeitet mit Silvermoon und geht per Eventreihe in Silvermoon auf |
+| Wretched | `WRETCHED_BLOOD_ELVES` | Mana-süchtig und krank. Arbeitet mit Silvermoon und geht per Eventreihe in Silvermoon auf |
 | Zul'Jarra (Amani) | `AMANI_TRIBE` | Zul'jins Klan, will das Amani-Reich wieder aufbauen. Heißt Zul'Jarra, bis er als `AMANI_EMPIRE` zum Königreich wird |
 | Deathholme | `DEATHHOLME` | Hält aus, verdirbt das Land und unterwirft sich nach ~100 Jahren dem Lichkönig (nur wenn Northrend steht) |
 | Murlocs, Nachtelfen | `GRIMSCALE_MURLOCS`, `DARNASSUS_OUTPOST_EK` … | vorerst irrelevant |

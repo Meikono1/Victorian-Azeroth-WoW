@@ -23,12 +23,12 @@ dead_scar_events.1 = {
 	flavor = dead_scar_events.1.f
 
 	event_image = {
-		video = "europenorthamerica_russian_serfs" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "europenorthamerica_russian_serfs"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_map.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_map.dds"
 
 	duration = 3
 
@@ -51,12 +51,12 @@ dead_scar_events.2 = {
 	flavor = dead_scar_events.2.f
 
 	event_image = {
-		video = "unspecific_ruler_speaking_to_people" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "unspecific_ruler_speaking_to_people"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_map.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_map.dds"
 
 	duration = 3
 

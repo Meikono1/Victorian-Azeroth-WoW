@@ -169,3 +169,14 @@ worgen_heritage = {
 	type = heritage
 	trait_group = heritage_group_worgan
 }
+
+# Vashj'ir (VA-084)
+makrura_heritage = {
+	type = heritage
+	trait_group = heritage_group_makrura
+}
+
+faceless_heritage = {
+	type = heritage
+	trait_group = heritage_group_faceless
+}

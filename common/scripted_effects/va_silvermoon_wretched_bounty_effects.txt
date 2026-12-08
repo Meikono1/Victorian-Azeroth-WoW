@@ -80,7 +80,7 @@ va_silvermoon_wretched_bounty_pulse_effect = {
 	# Alle drei durch Kopfgeld gefallen: Zerfall (Führungslos, Variante c)
 	if = {
 		limit = {
-			exists = c:WRETCHED_BLOODELFES
+			exists = c:WRETCHED_BLOOD_ELVES
 			NOT = { has_variable = va_wretched_united }
 			has_variable = va_wretched_thaelis_slain
 			has_variable = va_wretched_aldaron_slain
@@ -124,7 +124,7 @@ va_silvermoon_wretched_hunt_success_effect = {
 
 # WANTED: Thaelis the Hungerer (Quest 8468)
 va_silvermoon_wretched_slay_thaelis_effect = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		random_scope_character = {
 			limit = { has_template = va_wretched_thaelis }
 			kill_character = yes
@@ -137,7 +137,7 @@ va_silvermoon_wretched_slay_thaelis_effect = {
 
 # Wretched Ringleader (Quest 9076): Aldaron fällt, der Hafen von Sunsail ist wieder frei
 va_silvermoon_wretched_slay_aldaron_effect = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		random_scope_character = {
 			limit = { has_template = va_wretched_aldaron }
 			kill_character = yes
@@ -154,7 +154,7 @@ va_silvermoon_wretched_slay_aldaron_effect = {
 
 # Felendren the Banished (Quest 8335)
 va_silvermoon_wretched_slay_felendren_effect = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		random_scope_character = {
 			limit = { has_template = va_wretched_felendren }
 			kill_character = yes
@@ -173,7 +173,7 @@ va_silvermoon_wretched_slay_felendren_effect = {
 # Country-Scope Silvermoon: Zerfall der Wretched (Kono 2026-11-03, Variante c). Übernahme ohne Pakt, Land verwüstet (Devastation 50),
 # Sucht im Land nach letzter Stufe, kein Legitimitätsmalus. JE endet über va_wretched_united, Folgen in va_silvermoon_wretched_complete_effect.
 va_silvermoon_wretched_leaderless_effect = {
-	c:WRETCHED_BLOODELFES = {
+	c:WRETCHED_BLOOD_ELVES = {
 		every_scope_state = {
 			state_region = { set_variable = { name = va_wretched_homeland } }
 		}
@@ -182,7 +182,7 @@ va_silvermoon_wretched_leaderless_effect = {
 	va_silvermoon_wretched_stop_healing_effect = yes
 	set_variable = { name = va_wretched_united }
 	set_variable = { name = va_wretched_leaderless }
-	annex = c:WRETCHED_BLOODELFES
+	annex = c:WRETCHED_BLOOD_ELVES
 	every_scope_state = {
 		limit = {
 			state_region = { has_variable = va_wretched_homeland }

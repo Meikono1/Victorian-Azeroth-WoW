@@ -1,0 +1,90 @@
+﻿# Gilneas: Drei Fraktionen ringen um den Umgang mit dem Fluch – Greymane (Krone), Godfrey (Adel), Crowley (Northgate) (VA-077).
+# Vorbild: Vanilla je_divided_monarchists (01_french_monarchism.txt: drei Balken, Schalter, Status-Text, random_events im Monatspuls).
+# Läuft bis zum Mauerfall. Wendepunkte (Biss, Heilmittel, Ultimatum, Machtgriff, Verrat) hängen sich mit VA-079 bis VA-082 an die Balken.
+
+je_gilneas_factions = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	group = je_group_historical_content
+
+	is_shown_in_lobby = {
+		c:GILNEAS ?= THIS
+	}
+
+	activation_description = {
+		always = yes
+	}
+
+	# Kommt über va_global_gilneas.txt; die Variable verhindert, dass es sich bei anderen Ländern selbst aktiviert
+	possible = {
+		has_variable = va_gilneas_factions_active
+	}
+
+	scripted_progress_bar = va_gilneas_greymane_bar
+	scripted_progress_bar = va_gilneas_godfrey_bar
+	scripted_progress_bar = va_gilneas_crowley_bar
+
+	scripted_button = va_gilneas_royal_decree_button
+	scripted_button = va_gilneas_call_hunt_button
+	scripted_button = va_gilneas_northgate_petition_button
+
+	# Wer führt, und sitzt diese Seite an der Macht?
+	status_desc = {
+		first_valid = {
+			triggered_desc = {
+				desc = je_gilneas_factions_status_greymane_rules
+				trigger = {
+					va_gilneas_greymane_leads_trigger = yes
+					va_gilneas_greymane_rules_trigger = yes
+				}
+			}
+			triggered_desc = {
+				desc = je_gilneas_factions_status_greymane_hollow
+				trigger = { va_gilneas_greymane_leads_trigger = yes }
+			}
+			triggered_desc = {
+				desc = je_gilneas_factions_status_godfrey_in_power
+				trigger = {
+					va_gilneas_godfrey_leads_trigger = yes
+					ig:ig_landowners ?= { is_in_government = yes }
+				}
+			}
+			triggered_desc = {
+				desc = je_gilneas_factions_status_godfrey_rising
+				trigger = { va_gilneas_godfrey_leads_trigger = yes }
+			}
+			triggered_desc = {
+				desc = je_gilneas_factions_status_crowley_in_power
+				trigger = {
+					va_gilneas_crowley_leads_trigger = yes
+					ig:ig_rural_folk ?= { is_in_government = yes }
+				}
+			}
+			triggered_desc = {
+				desc = je_gilneas_factions_status_crowley_rising
+				trigger = { va_gilneas_crowley_leads_trigger = yes }
+			}
+			triggered_desc = {
+				desc = je_gilneas_factions_status_deadlock
+				trigger = { always = yes }
+			}
+		}
+	}
+
+	# Wiederkehrende Events: Bauernklagen, Adelsforderungen, Hofintrigen (im Schnitt gut eines pro Jahr)
+	# TODO: Schwellen der Balken lösen Wendepunkte aus (Machtgriff, Verrat) mit VA-081/VA-082
+	on_monthly_pulse = {
+		random_events = {
+			200 = 0
+			10 = gilneas_faction_events.1
+			10 = gilneas_faction_events.2
+			10 = gilneas_faction_events.3
+		}
+	}
+
+	# TODO: Ausgänge (Einigung, Machtgriff, Mauerfall) mit VA-080 bis VA-082
+
+	weight = 3900
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

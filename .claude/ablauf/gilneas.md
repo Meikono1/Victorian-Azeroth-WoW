@@ -12,8 +12,8 @@ Gilneas liegt kurz vor dem Kataklysmus abgeschottet hinter dem Greymane-Wall. Ar
 - **Startgesetze nach dem Vorbild Japan** (Kono, 2026-11-14; Vanilla `jap - japan.txt`: `law_sakoku`, `law_closed_borders`):
   - Handelspolitik: **eigenes Gesetz `va_law_greymane_wall`** mit `parent = law_isolationism`, wie Vanilla `law_sakoku`, und bis zum Mauerfall gesperrt (Kono, 2026-11-14, entschieden). Protektionismus entfällt, weil er in derselben Gruppe `lawgroup_trade_policy` liegt.
   - Migration: `law_closed_borders`.
-  - Wirtschaftssystem (das Industrie-Gesetz) beim Anlegen der History festlegen; die übrigen Japan-Gesetze dort einzeln prüfen.
-- Der alte Platzhalter `je_infected_gilnean` wird durch `je_gilneas_curse` ersetzt.
+  - Wirtschaftssystem und übrige Japan-Gesetze: geprüft (VA-075).
+- Startzustand gescriptet (VA-075, 2026-11-14), alter Platzhalter `je_infected_gilnean` entfernt.
 
 ## Startzustand (Kono)
 
@@ -48,7 +48,7 @@ Drei Fraktionen, ausgebaut nach Vanilla `je_divided_monarchists` (Frankreich). Z
 
 ### Fluch (`je_gilneas_curse`)
 
-- Der Fluch erfasst Stadt für Stadt: Balken je State, 12–18 Monate (Vorschlag), Fortschritt als Variable an der **State-Region**.
+- Der Fluch erfasst Stadt für Stadt; gescriptet mit Front-Balken und Karten-Modus (VA-076).
 - **Nicht alle werden Worgen** (Kono): Je State wird nur ein Teil der `gilnean`-Pops zu `alpha_pack` (wilde, geistlose Worgen). Die Obergrenze je State ist offen.
 - Wiederkehrende Events: Bisse, Vermisste, Bestien in den Gassen.
 - Vorschlag (aus Video-Lore): Eventkette **„Starlight-Slasher-Morde“**. Erst werden die Northgate-Rebellen verdächtigt (Crowley −, Paranoia +), dann kommt das Gerücht auf, ein Kult nehme den Fluch freiwillig an. Wahl: Rebellen beschuldigen, Kult jagen (Godfrey +) oder vertuschen (Greymane +, Paranoia später stärker).
@@ -63,15 +63,9 @@ Drei Fraktionen, ausgebaut nach Vanilla `je_divided_monarchists` (Frankreich). Z
 - **Sinkt durch:** Zensur- und Polizeigesetze, die Event-Wahl „vertuschen“, Fortschritt des Heilmittels, gelungene Rituale.
 - **Wirkung:** Hohe Paranoia stärkt Godfrey und macht es der Krone unmöglich, weiter zu leugnen. Niedrige Paranoia stärkt Greymane.
 
-### Fraktionsbalken (`je_gilneas_factions`, Vorschlag)
+### Fraktionsbalken (`je_gilneas_factions`)
 
-| Balken | Füllt sich durch | Leert sich durch |
-|---|---|---|
-| **Greymane** | Legitimität; niedrige Paranoia; Mauer hält; Schalter „Königliches Dekret“; Liam an seiner Seite | Godfrey überflügelt ihn; hohe Paranoia; Greymane gebissen (danach kein Einfluss mehr zurückzugewinnen) |
-| **Godfrey** | hohe Paranoia; viele `alpha_pack`; Einfluss und Zustimmung `ig_landowners`; Polizei- und Ordnungsgesetze; Isolationismus bleibt (Vorschlag: Mauer und Abschottung waren sein Rat); Schalter „Jagd ausrufen“ | viele `tal_dorens`; gelungene Rituale; Einigung Crowley–Greymane (verliert viel Macht) |
-| **Crowley** | Anteil verfluchter Pops; Einfluss `ig_rural_folk`; bauernfreundliche Agrar- und Pachtgesetze; Nachtelfen; Crowley frei | hohe Paranoia; Jagden; Crowley im Kerker |
-
-Status-Text wie im Vorbild: Wer führt, und sitzt diese Seite an der Macht? Je Fraktion ein Schalter und wiederkehrende Events (Bauernklagen, Adelsforderungen, Hofintrigen).
+Gescriptet (VA-077, 2026-11-30): drei Balken 0–100, Status „wer führt, sitzt er an der Macht“, Schalter „Royal Decree“, „Call a Hunt“, „Hear the Northgate Petition“, Events Bauernklagen, Adelsforderungen, Hofintrigen. Faktoren und Werte: [Ticket VA-077](../tickets/VA-077-gilneas-fraktionen.md).
 
 ### Nachtelfen (`je_gilneas_night_elves`)
 
@@ -196,6 +190,7 @@ flowchart TD
 - Schwellen für Paranoia, Machtgriff und Verrat sowie die Gewichtung `alpha_pack` gegen `tal_dorens`.
 - Obergrenze Worgen je State (Vorschlag 30–50 %) und wie viele beim Licht bleiben.
 - Wen Sylvanas' Pfeil trifft: Zufall oder nur Bedingungen?
+- Blei für ein autarkes Gilneas gibt es nur in Shadowfang Keep (Kono 2026-12-08, [VA-087](../tickets/archiv/VA-087-gilneas-rohstoffe-autarkie.md)): ein Weg dorthin (Eroberung, Arugal) muss spielbar sein.
 - Welche Nachtelfen kommen (eigener Tag?), und welches Land bekommen sie (Provinzen in Gilneas oder Tal'doren als eigener State)?
 - Höchstzahl der Opfer bei der Ausrottung.
 

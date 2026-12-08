@@ -1,0 +1,32 @@
+﻿# Balken des Worgen-Fluchs in Gilneas (VA-076). Vorbild: Vanilla bulgaria_military_progress_bar (00_je_progress_bars.txt, Balken ohne *_progress),
+# Hausstil va_amani_bars.txt. Werte setzt va_gilneas_curse_pulse_effect per set_bar_progress.
+
+# Ausbreitung im gerade befallenen State (Monate bis überrannt). Welcher State: Karten-Modus des JE.
+va_gilneas_curse_bar = {
+	name = "va_gilneas_curse_bar"
+	desc = "va_gilneas_curse_bar_desc"
+
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+
+	start_value = 0
+	min_value = 0
+	max_value = va_gilneas_curse_months_per_state
+}
+
+# Paranoia 0–100
+va_gilneas_paranoia_bar = {
+	name = "va_gilneas_paranoia_bar"
+	desc = "va_gilneas_paranoia_bar_desc"
+
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+
+	start_value = 0
+	min_value = 0
+	max_value = 100
+}

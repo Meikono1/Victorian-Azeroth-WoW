@@ -1,0 +1,217 @@
+﻿# Fraktionsbalken in Gilneas: Greymane (Krone), Godfrey (Adel), Crowley (Northgate) (VA-077).
+# Vorbild: Vanilla divided_monarchists_orleanist_progress_bar (00_victoria_progress_bars.txt, progress_condition je Faktor).
+# Scope in monthly_progress ist das Land. Füllen/Leeren nach Tabelle „Fraktionsbalken“ in .claude/ablauf/gilneas.md. Alle Werte sind Vorschläge (Kono prüft).
+# Schalter und Events schieben die Balken per add_progress (va_gilneas_faction_progress_effect).
+
+va_gilneas_greymane_bar = {
+	name = "va_gilneas_greymane_bar"
+	desc = "va_gilneas_greymane_bar_desc"
+
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_default.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_default_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_default_glow_line.dds"
+
+	monthly_progress = {
+		# Legitimität um 50 ausbalanciert, wie im Vorbild
+		add = {
+			desc = "va_gilneas_greymane_from_legitimacy"
+			value = government_legitimacy
+			divide = 100
+			subtract = 0.5
+		}
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_rumors }
+			add = { desc = "va_gilneas_greymane_from_low_paranoia" value = 0.5 }
+		}
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_witch_hunt }
+			add = { desc = "va_gilneas_greymane_from_high_paranoia" value = -1 }
+		}
+		progress_condition = {
+			limit = { has_law = law_type:va_law_greymane_wall }
+			add = { desc = "va_gilneas_greymane_from_wall" value = 0.25 }
+		}
+		progress_condition = {
+			limit = {
+				any_scope_character = { has_template = liam_greymane }
+			}
+			add = { desc = "va_gilneas_greymane_from_liam" value = 0.25 }
+		}
+		progress_condition = {
+			limit = { va_gilneas_godfrey_leads_trigger = yes }
+			add = { desc = "va_gilneas_greymane_from_godfrey_ahead" value = -0.5 }
+		}
+		# Biss kommt mit VA-079; danach kein Einfluss mehr zurückzugewinnen
+		progress_condition = {
+			limit = { has_variable = va_gilneas_greymane_bitten }
+			add = { desc = "va_gilneas_greymane_from_bitten" value = -1 }
+		}
+		progress_condition = {
+			limit = { va_gilneas_greymane_leads_trigger = yes }
+			add = { desc = "va_gilneas_faction_from_envy" value = -0.5 }
+		}
+	}
+
+	start_value = 50
+	min_value = 0
+	max_value = 100
+}
+
+va_gilneas_godfrey_bar = {
+	name = "va_gilneas_godfrey_bar"
+	desc = "va_gilneas_godfrey_bar_desc"
+
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+
+	monthly_progress = {
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_rumors }
+			add = { desc = "va_gilneas_godfrey_from_low_paranoia" value = -0.25 }
+		}
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_fear }
+			add = { desc = "va_gilneas_godfrey_from_fear" value = 0.5 }
+		}
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_witch_hunt }
+			add = { desc = "va_gilneas_godfrey_from_witch_hunt" value = 1 }
+		}
+		# 40 % wilde Worgen → +0,8
+		add = {
+			desc = "va_gilneas_godfrey_from_alpha_pack"
+			value = va_country_alpha_pack_share
+			multiply = 2
+		}
+		add = {
+			desc = "va_gilneas_godfrey_from_clout"
+			value = ig:ig_landowners.ig_clout
+			multiply = 2
+		}
+		progress_condition = {
+			limit = {
+				ig:ig_landowners ?= { is_in_government = yes }
+			}
+			add = { desc = "va_gilneas_godfrey_from_government" value = 0.5 }
+		}
+		progress_condition = {
+			limit = {
+				OR = {
+					has_law = law_type:law_secret_police
+					has_law = law_type:law_militarized_police
+				}
+			}
+			add = { desc = "va_gilneas_godfrey_from_police" value = 0.25 }
+		}
+		# Mauer und Abschottung waren Godfreys Rat (Vorschlag im Ablauf)
+		progress_condition = {
+			limit = { has_law = law_type:va_law_greymane_wall }
+			add = { desc = "va_gilneas_godfrey_from_wall" value = 0.25 }
+		}
+		add = {
+			desc = "va_gilneas_godfrey_from_tal_dorens"
+			value = va_country_tal_dorens_share
+			multiply = -3
+		}
+		# Einigung Crowley–Greymane kommt mit VA-080
+		progress_condition = {
+			limit = { has_variable = va_gilneas_crowley_greymane_pact }
+			add = { desc = "va_gilneas_godfrey_from_pact" value = -1 }
+		}
+		progress_condition = {
+			limit = { va_gilneas_godfrey_leads_trigger = yes }
+			add = { desc = "va_gilneas_faction_from_envy" value = -0.5 }
+		}
+	}
+
+	start_value = 40
+	min_value = 0
+	max_value = 100
+}
+
+va_gilneas_crowley_bar = {
+	name = "va_gilneas_crowley_bar"
+	desc = "va_gilneas_crowley_bar_desc"
+
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
+
+	monthly_progress = {
+		# 40 % Verfluchte → +0,8
+		add = {
+			desc = "va_gilneas_crowley_from_cursed"
+			value = va_country_alpha_pack_share
+			add = va_country_tal_dorens_share
+			multiply = 2
+		}
+		add = {
+			desc = "va_gilneas_crowley_from_clout"
+			value = ig:ig_rural_folk.ig_clout
+			multiply = 2
+		}
+		progress_condition = {
+			limit = {
+				ig:ig_rural_folk ?= { is_in_government = yes }
+			}
+			add = { desc = "va_gilneas_crowley_from_government" value = 0.5 }
+		}
+		progress_condition = {
+			limit = {
+				OR = {
+					has_law = law_type:law_peasant_proprietorship
+					has_law = law_type:law_homesteading
+				}
+			}
+			add = { desc = "va_gilneas_crowley_from_farmer_laws" value = 0.5 }
+		}
+		progress_condition = {
+			limit = {
+				OR = {
+					has_law = law_type:law_manorialism
+					has_law = law_type:law_latifundias
+					has_law = law_type:law_expanded_latifundias
+				}
+			}
+			add = { desc = "va_gilneas_crowley_from_landlord_laws" value = -0.5 }
+		}
+		# Nachtelfen kommen mit VA-078
+		progress_condition = {
+			limit = { has_variable = va_gilneas_night_elves_arrived }
+			add = { desc = "va_gilneas_crowley_from_night_elves" value = 0.5 }
+		}
+		progress_condition = {
+			limit = { has_variable = va_gilneas_crowley_imprisoned }
+			add = { desc = "va_gilneas_crowley_from_prison" value = -0.25 }
+		}
+		progress_condition = {
+			limit = { NOT = { has_variable = va_gilneas_crowley_imprisoned } }
+			add = { desc = "va_gilneas_crowley_from_free" value = 0.5 }
+		}
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_fear }
+			add = { desc = "va_gilneas_crowley_from_fear" value = -0.25 }
+		}
+		progress_condition = {
+			limit = { has_modifier = va_gilneas_paranoia_witch_hunt }
+			add = { desc = "va_gilneas_crowley_from_witch_hunt" value = -0.75 }
+		}
+		# Gesetzt vom Schalter „Jagd ausrufen“ für 180 Tage
+		progress_condition = {
+			limit = { has_variable = va_gilneas_hunt_active }
+			add = { desc = "va_gilneas_crowley_from_hunt" value = -0.5 }
+		}
+		progress_condition = {
+			limit = { va_gilneas_crowley_leads_trigger = yes }
+			add = { desc = "va_gilneas_faction_from_envy" value = -0.5 }
+		}
+	}
+
+	start_value = 20
+	min_value = 0
+	max_value = 100
+}

@@ -9,7 +9,7 @@ va_mana_shortage_counter_effect = {
 	if = {
 		limit = {
 			va_country_mana_dependent_trigger = yes
-			NOT = { c:WRETCHED_BLOODELFES ?= this }
+			NOT = { c:WRETCHED_BLOOD_ELVES ?= this }
 		}
 		if = {
 			limit = { NOT = { has_variable = va_mana_shortage_months } }
@@ -39,7 +39,7 @@ va_mana_shortage_counter_effect = {
 			limit = { var:va_mana_shortage_months >= 24 }
 			set_variable = { name = va_mana_shortage_months value = 0 }
 			if = {
-				limit = { exists = c:WRETCHED_BLOODELFES }
+				limit = { exists = c:WRETCHED_BLOOD_ELVES }
 				trigger_event = { id = mana_uprising_events.3 popup = yes }
 			}
 			else_if = {
@@ -85,7 +85,7 @@ va_mana_uprising_create_wretched_effect = {
 		}
 	}
 	create_country = {
-		tag = WRETCHED_BLOODELFES
+		tag = WRETCHED_BLOOD_ELVES
 		origin = ROOT
 		state = scope:va_uprising_state
 		on_created = {
@@ -101,7 +101,7 @@ va_mana_uprising_create_wretched_effect = {
 		va_silvermoon_wretched_reset_effect = yes
 		add_journal_entry = { type = je_silvermoon_wretched }
 	}
-	c:WRETCHED_BLOODELFES ?= { save_scope_as = va_uprising_wretched }
+	c:WRETCHED_BLOOD_ELVES ?= { save_scope_as = va_uprising_wretched }
 	create_diplomatic_play = {
 		target_country = scope:va_uprising_wretched
 		type = dp_annex_war

@@ -1,0 +1,108 @@
+﻿# Werte zum Worgen-Fluch in Gilneas (VA-076). Vorbild: Hausstil va_undead_values.txt (every_scope_pop mit total_size).
+# Alle Zahlen sind Vorschläge (Kono prüft).
+
+# Monate, bis der Fluch einen State überrannt hat (Ablauf: 12–18). 7 States nacheinander ≈ 8,75 Jahre, Ablauf: bis etwa Jahr 10.
+va_gilneas_curse_months_per_state = 15
+
+# Höchstanteil wilder Worgen (alpha_pack) je befallenem State (Ablauf: 30–50 %)
+va_gilneas_worgen_cap = 0.4
+
+# State-Scope: Anteil alpha_pack an der State-Bevölkerung (0 bis 1)
+va_state_alpha_pack_share = {
+	value = 0
+	if = {
+		limit = { state_population > 0 }
+		every_scope_pop = {
+			limit = { culture = cu:alpha_pack }
+			add = total_size
+		}
+		divide = state_population
+	}
+}
+
+# State-Scope: Ziel-Anteil alpha_pack. Überrannt = Höchstanteil, Front = anteilig nach Monaten.
+va_gilneas_state_worgen_target = {
+	value = 0
+	if = {
+		limit = {
+			state_region = { has_variable = va_gilneas_curse_overrun }
+		}
+		value = va_gilneas_worgen_cap
+	}
+	else_if = {
+		limit = {
+			state_region = {
+				has_variable = va_gilneas_curse_front
+				has_variable = va_gilneas_curse_months
+			}
+		}
+		value = state_region.var:va_gilneas_curse_months
+		divide = va_gilneas_curse_months_per_state
+		multiply = va_gilneas_worgen_cap
+	}
+}
+
+# Country-Scope: Anteil alpha_pack bzw. tal_dorens an der Gesamtbevölkerung (0 bis 1)
+va_country_alpha_pack_share = {
+	value = 0
+	if = {
+		limit = { total_population > 0 }
+		every_scope_pop = {
+			limit = { culture = cu:alpha_pack }
+			add = total_size
+		}
+		divide = total_population
+	}
+}
+
+va_country_tal_dorens_share = {
+	value = 0
+	if = {
+		limit = { total_population > 0 }
+		every_scope_pop = {
+			limit = { culture = cu:tal_dorens }
+			add = total_size
+		}
+		divide = total_population
+	}
+}
+
+# Country-Scope: Paranoia 0–100 (Ablauf „Paranoia“)
+# Grundwert = Worgen-Anteil, wilde zählen viel stärker als intelligente (Kono); dazu die Summe aus Ereignissen; Zensur und Polizei dämpfen.
+va_gilneas_paranoia_value = {
+	value = 0
+	add = {
+		value = va_country_alpha_pack_share
+		multiply = 150 # 40 % wilde Worgen im Land → 60
+	}
+	add = {
+		value = va_country_tal_dorens_share
+		multiply = 40
+	}
+	if = {
+		limit = { has_variable = va_gilneas_paranoia_events }
+		add = var:va_gilneas_paranoia_events
+	}
+	if = {
+		limit = { has_law = law_type:law_censorship }
+		subtract = 5
+	}
+	else_if = {
+		limit = { has_law = law_type:law_outlawed_dissent }
+		subtract = 10
+	}
+	if = {
+		limit = { has_law = law_type:law_secret_police }
+		subtract = 10
+	}
+	if = {
+		limit = { has_law = law_type:law_militarized_police }
+		subtract = 5
+	}
+	min = 0
+	max = 100
+}
+
+# Stufengrenzen: Gerüchte < 33 ≤ Angst < 66 ≤ Hexenjagd
+va_gilneas_paranoia_fear_threshold = 33
+va_gilneas_paranoia_witch_hunt_threshold = 66

@@ -662,3 +662,141 @@ Tickets: VA-049, VA-024, VA-016, VA-066, VA-021. Lint vor Freigabe: 0 neue Fehle
 - **Schritte:** Kampagne als Silvermoon, Wretched-JE: Bedrohung auf 100 bringen (laufen lassen ohne Pakt/Mana, oder per Kopfgeld-Fehlschlägen). Im Folgemonat prüfen.
 - **Erwartet:** Popup „The Wretched March (AI WRITTEN)“. Wretched starten einen Diplomatic Play „Frenzy of the Wretched (AI WRITTEN)“ um Silvermoons Teil von Ruins of Silvermoon oder Sunsail Anchorage, der zum Krieg wird. Wretched haben drei Modifier „Wretched Frenzy“ (zusammen +30 % Angriff/Verteidigung), nach 6 Monaten zwei, nach 1 Jahr einer, nach 2 Jahren keiner. Bedrohung fällt auf 70; erneut erst nach 5 Jahren. Bei Sieg Silvermoons mit Annexion: wie bisher `.16` und Bruderkrieg-Folgen.
 - **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono (per Konsole): Buff kommt und läuft ab, Krieg erklärt. KI-Silvermoon gewinnt klar (Line Infantry gegen Bauern-Milizen); als Spieler mit Aufrüstung gewinnbar – so gewollt.
+
+## Runde 23 – Gilneas-Startzustand (Stand 2026-11-14)
+
+Ticket: VA-075. Lint vor Freigabe: 0 neue Fehler (2026-11-14).
+
+### T-135 Greymane-Wall als Gesetz (VA-075)
+- **Schritte:** Als `GILNEAS` starten, Politik → Gesetze → Handelspolitik und Migration öffnen; Merkantilismus/Protektionismus/Freihandel/Isolationismus/Grenzkontrollen anklicken.
+- **Erwartet:** Aktiv „Greymane Wall (AI WRITTEN)“ mit Modifiern (u. a. Handelskapazität −100 %, keine Handelszentren, keine aggressiven Spiele, Abwehr +25 %), Migration „Closed Borders“. Alle anderen Handels- und Migrationsgesetze nicht einführbar mit Grund „Not possible while the Greymane Wall stands. (AI WRITTEN)“. Bei einem anderen Land sind die Gesetze normal einführbar und die Mauer nicht sichtbar.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-15 (Kono): Gesetz und alle Modifier wie erwartet, Migration Closed Borders, Revoke-Hinweis auf Migration Controls. Sperre greift bei Gilneas; bei einem anderen Land war Merkantilismus einführbar (Gegenprobe).
+
+### T-136 JE „Behind the Greymane Wall“ und Figuren (VA-075)
+- **Schritte:** Als `GILNEAS` starten: Journal öffnen; Charaktere und Interessengruppen ansehen.
+- **Erwartet:** JE „Behind the Greymane Wall (AI WRITTEN)“ angepinnt, nur bei Gilneas. Godfrey führt die Landbesitzer, Krennan Aranas die Intelligenzija, Landbevölkerung hat „Northgate Grudge (AI WRITTEN)“ (Zustimmung −3, politische Stärke −25 %). Altes JE „The Worgen Curse“ ist weg.
+- **Ergebnis:** [x] OK  [x] Fehler – Notiz: 2026-11-15 (Kono): JE angepinnt, Godfrey (46) führt die Landbesitzer, Genn (55) König, Krennan in der Intelligenzija (Ideologie „Radikal“, zufällig). Crowley busy, ließ sich aber zum General machen (busy sperrt die UI nicht). Krennan führt die Intelligenzija. Fix (Kono): Crowley gibt es zum Start nicht mehr, er entsteht erst bei der Freilassung (VA-080). Groll an der Landbevölkerung vorhanden (−25 % politische Stärke, −3 Zustimmung). Nachtest 2026-11-15 (Kono): kein Crowley mehr, OK.
+
+### T-137 error.log: Gilneas-Startzustand (Claude)
+- **Schritte:** Nach T-135 und T-136 Claude Bescheid geben.
+- **Erwartet:** Keine Zeilen zu `va_gilneas_laws.txt`, `va_gilneas_law_locks.txt` (INJECT in `law_mercantilism`, `law_protectionism`, `law_free_trade`, `law_isolationism`, `law_canton_system`, `law_no_migration_controls`, `law_migration_controls`), `va_gilneas_wall.txt`, `je_gilneas_greymane_wall`, `va_gilneas_modifiers.txt`, `va_gilneas_characters.txt`, `va_global_gilneas.txt`, `va_gilneas_l_english.yml`, `va_eastern_kingdom.txt`, `va_eastern_kingdom_countries.txt` (GILNEAS); keine Verweise mehr auf `je_infected_gilnean`, `je_group_gilneas_infection`, `gilneas_infection_unrest`.
+- **Ergebnis:** [x] OK  [x] Fehler – Notiz: 2026-11-15 (Claude): `je_gilneas_greymane_wall` ohne `activation_description` → ergänzt, erneut prüfen. Hinweise „set but never used“ für `va_gilneas_crowley_imprisoned`/`va_gilneas_northgate_cannons` erwartet bis VA-076/VA-080. Keine Zeilen zu den Gesetzen und INJECTs. Altbefund `region_gilneas` (Hauptstadt-Provinz `x75B459` in keinem State) → auf City-Hub `x033466` gesetzt, erneut prüfen. Nachtest 2026-11-15 01:09 (Claude): beide Meldungen weg, keine Zeilen zu den Dateien der Runde; übrig nur die erwarteten „set but never used“ und der bekannte HQ-Befund `GILNEAS_EXPEDITION` (VA-063).
+
+## Erledigte Testfälle aus noch offenen Runden (ausgelagert 2026-12-01, VA-074)
+
+### Aus: Runde 6 – Nord- und Mittel-EK: Start-Gebäude aufgefüllt (Stand 2026-10-30)
+
+#### T-025 error.log: Gebäude Nord- und Mittel-EK (Claude)
+
+- **Schritte:** Nach T-024 und T-026 Claude Bescheid geben.
+
+- **Erwartet:** Keine neuen Fehler aus `common/history/buildings/26_north_eastern_kingdoms.txt` und `27_center_eastern_kingdoms.txt`, kein „Tried to create building … already exists“ außer dem bekannten Archerus-Fischkai (VA-024). Kein „must have invented Shaft Mining“ mehr bei Deathholme (Zeile 1147/1158 im Log vom 30.10., behoben). Keine ungültigen Produktionsmethoden.
+
+- **Ergebnis:** [ ] OK  [x] Fehler – Notiz: Log 30.10. 14:23 (Stand mit Süd-EK): einziger Fehler Deathholme-Minen (26:1147/1158), behoben. Sonst nichts aus `history/buildings` oder `state_regions`, auch kein „already exists“. Nächster Lauf bestätigt den Fix.
+
+### Aus: Runde 15 – Wretched Schritt 2–4 (Stand 2026-11-03)
+
+#### T-071 Sucht-Stufen (VA-021)
+- **Schritte:** Neue Kampagne als Silvermoon. `play WRETCHED_BLOODELFES`, Modifier ansehen, zurück. Pakt anbieten (bzw. Konsole), 12 Monate Protektorat ohne Mana-Knappheit bei den Wretched laufen lassen. Gegenprobe: Wretched 12 Monate im Mana-Entzug.
+- **Erwartet:** Wretched starten mit „Desperate Hunger (AI WRITTEN)“ (Stufe 3) statt „Wretched Addiction“. Nach 12 Monaten versorgtem Protektorat „Gnawing Hunger“ (Stufe 2), nie tiefer ohne Heilung. 12 Monate Entzug: eine Stufe höher.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: Start „Desperate Hunger“, später „Gnawing Hunger“. Gegenprobe 12 Monate Entzug nicht getestet (kein Release-Blocker).
+
+#### T-072 Heilen in drei Etappen und Rückfall (VA-021)
+- **Schritte:** Protektorat, „Begin the Healing“. Balken bis 20, 40, 60 laufen lassen (Konsole/Zeit). Einmal Mana bei den Wretched 3 Monate knapp machen (Entzug).
+- **Erwartet:** Start: Wretched „Supervised Withdrawal (AI WRITTEN)“. Bei 20: „The First to Recover“, Bedrohung −10, Sucht −1, Silvermoon „Growing Hope“ (Legitimität +5), Wretched „Clarity“. Bei 40: „Their Eyes Grow Clear“ mit Waldläufer (−15.000, „Healed Rangers“) oder Arbeiter („Healed Workers“), Sucht −1, Silvermoon „Families Reunited“, Wretched „Longing for Home“. Bei 60: „The Wretched Healed“, alle Etappen-Modifier weg. Nach 3 Monaten Entzug: „Relapse“ mit Notlieferung (−50.000) oder Balken −6.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: „The First to Recover“ (Sucht −1), Arbeiter-Wahl bei 40, Heilung bei 60 fertig. Rückfall nicht getestet. 60 Monate fühlen sich lang an (Balance, später).
+
+#### T-073 Eingliedern nach Sucht-Stufe (VA-021)
+- **Schritte:** Je ein Spielstand mit Wretched auf Stufe 3 und Stufe 2 (siehe T-071), jeweils „Absorb the Wretched“.
+- **Erwartet:** Stufe 3: States 10 J. „Wretched Addicts“, Silvermoon 10 J. „The Wretched Absorbed“ (Legitimität −10). Stufe 2: 6 J. Addicts, 6 J. Absorbed mit −5. Stufe 1: keine Addicts, 5 J. Legitimität −5. Nach etwa 2 Jahren „Plunder of the Mana Stores“ (hart: 1 J. „Mana Stores Guarded“; versorgen: −25.000, ein State verliert Addicts).
+- **Ergebnis:** [ ] OK  [x] Fehler – Notiz: 2026-11-12, Kono: Stufe 3 (Pakt, gleich eingliedern) OK: 10 J. „The Wretched Absorbed“, −10, +25 % Radikale. Fehler: 2 Monate vor Heil-Ende dasselbe statt Stufe 1. Ursache: Entzugs-Zähler der Wretched lief während der Heilung weiter und hob die Sucht wieder an (Mana fehlte zu Beginn). Fix: in der Heilung kein Anstieg, Zähler auf 0 (`va_silvermoon_wretched_addiction_pulse_effect`). Erneut: heilen bis nach Etappe 40, dann eingliedern → 5 J. „Absorbed (light)“, keine Addicts.
+
+#### T-074 Anführer und Kopfgeld (VA-021)
+- **Schritte:** Neue Kampagne. Wretched-Charaktere ansehen (Herrscher, Generäle, Agitatoren). Als Silvermoon die drei Kopfgeld-Schalter ansehen, einen drücken, bis Erfolg oder 12 Monate laufen lassen.
+- **Erwartet:** Herrscher „Thaelis the Hungerer (AI WRITTEN)“, General „Aldaron the Reckless“, Agitator „Felendren the Banished“. Drei Schalter (WANTED Thaelis −30.000, Aldaron −25.000, Felendren −20.000), nur einer zugleich, gesperrt bei Krieg oder Protektorat. Erfolg: Popup, Anführer tot, Bedrohung −20, ggf. nach 2 Monaten „The Wretched Take Revenge“ (+10). Aldaron: „Harbor Overrun“ endet. Felendren: Wahl Splitter. 12 Monate ohne Erfolg: „The Hunt Has Failed“, Bedrohung +10, Schalter 1 Jahr gesperrt.
+- **Ergebnis:** [ ] OK  [x] Fehler – Notiz: 2026-11-12, Kono: Thaelis und Aldaron OK (Popup, Tod, Rache-Raub „Enraged by the death …“). Felendren-Schalter fehlte. Ursache vermutlich: Agitator landet im Exil-Pool. Fix: `va_wretched_felendren_alive_trigger` und `va_silvermoon_wretched_slay_felendren_effect` suchen auch im Exil. Felendren erneut testen. Idee Nachricht an die Wretched → VA-071.
+
+#### T-077 error.log: Wretched Schritt 2–4 (Claude)
+- **Schritte:** Nach T-071 bis T-076 Claude Bescheid geben.
+- **Erwartet:** Keine Zeilen zu `va_wretched_addiction_effects.txt`, `va_silvermoon_wretched_bounty_effects.txt`, `va_mana_uprising_effects.txt`, `va_mana_effects.txt`, `va_wretched_heal_events.txt`, `va_wretched_bounty_events.txt`, `va_mana_uprising_events.txt`, `va_wretched_characters.txt`, `va_eastern_kingdom.txt` (Charaktere), `has_template`, `kill_character`, `create_country`, `dp_annex_war`, `add_devastation`, `va_wretched_*_trigger`.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Claude: 48× va_wretched_last_level nicht gesetzt (va_silvermoon_wretched_effects.txt, aus JE-Fehlschlag Eroberung und Nachspiel-Puls). Fix: va_silvermoon_wretched_addicts_aftermath_effect ruft zuerst va_silvermoon_wretched_store_level_effect. Nächstes Log erneut prüfen. Zweites Log 2026-11-12 (Sitzung 2): va_wretched_last_level weg; neu 1582× va_wretched_heal_stage nicht gesetzt (va_wretched_addiction_effects.txt:90/95, aus dem Tooltip von „Begin the Healing“). Fix: has_variable vor var-Vergleich. Nächstes Log erneut prüfen. Drittes Log 2026-11-12 17:16: heal_stage-Zeilen nur noch vom Start vor dem Fix; neu 80× va_wretched_last_level (va_silvermoon_wretched_effects.txt:135, Tooltip des JE-Outcomes „anders untergegangen“). Fix: has_variable vor allen vier Vergleichen, ohne Variable Stufe 3. Nächstes Log erneut prüfen. Abschluss 2026-11-13 (Claude): error.log 22:39 ohne Zeilen zu den gelisteten Wretched-, Mana- und Figuren-Dateien.
+
+### Aus: Runde 21 – Amani-Reihe V1 (Stand 2026-11-10)
+
+#### T-111 Amani-JEs zum Start (VA-022)
+- **Vorher:** Neue Kampagne als Zul'Jarra (`AMANI_TRIBE`).
+- **Schritte:** Journal öffnen; alle vier JEs lesen (Gather the Tribes, Malacrass and the Loa, The Siege of Zul'Aman, Restore the Amani Empire), Schalter und Balken ansehen, Modifier „Besieged“ im Länder-Tooltip.
+- **Erwartet:** Vier JEs mit Texten „(AI WRITTEN)“, keine Loc-Keys im Klartext. Gather the Tribes: Schalter „Summon the Shadowpine“ und „Send Envoys to Zul'Mashar“, Balken Shadowpine Oaths. Loa: vier Ritual-Schalter, Balken Ritual Preparations. error.log ohne Zeilen zu `va_amani*`.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: vier JEs sichtbar, Texte ok.
+
+#### T-112 Stämme sammeln (VA-022)
+- **Vorher:** Spielstand aus T-111.
+- **Schritte:** „Summon the Shadowpine“ drücken, Monate laufen lassen (Balken +1/Monat, im Krieg Stillstand mit Tooltip). Nach 24 Monaten: Event „The Shadowpine Come Home“, Shadowpine-States gehören Zul'Jarra. „Send Envoys to Zul'Mashar“: Antwort abwarten (annehmen → Marionette, ablehnen → Anspruch auf Zul'Mashar, Schalter 1 Jahr gesperrt). Zur Abkürzung Mossflayer per Konsole annektieren oder Zul'Mashar erobern.
+- **Erwartet:** Mit beiden Stämmen Event „One Banner“, Modifier Tribes United (Prestige +25, 10 J.), JE erfüllt.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: Shadowpine eingegliedert, Gesandte → Mossflayer als Marionette, „One Banner“ kam. Zu leicht: Eingliederung gefühlt nach 1 Jahr, viele Gebäude auf einmal → Tribut 50.000, Autorität −50, 36 Monate (va_amani_buttons/_bars/_modifiers). Nachtest T-131.
+
+#### T-114 Belagerung, Reich, Rache, Schatzjäger (VA-022)
+- **Vorher:** Spielstand aus T-112 (Stämme geeint) und T-113 (mind. zwei Loa).
+- **Schritte:** Zul'Aman und Tor'Watha halten und ganz Sanctum of Sun einnehmen (Anteile von Shadowpine, Tranquillien und Nachtelfen-Außenposten; Anspruch kommt mit dem JE) → Belagerungs-JE erfüllt. Gegenprobe: nur Shadowpine eingegliedert → Belagerung läuft weiter. Dann prüfen, ob „Restore the Amani Empire“ erfüllt und „Vengeance for Zul'Aman“ mit Ansprüchen auf die Ghostlands erscheint. Schatzjäger: ein paar Jahre unter Isolationismus laufen lassen oder `event amani_treasure_events.1` bis `.3` per Konsole.
+- **Erwartet:** Events „The Siege Is Broken“ und „The Amani Empire Rises“, Modifier Besieged weg. Rache-JE mit Ansprüchen auf Tranquillien, Suncrown Village, East Sanctum, Windrunner Village. Schatzjäger-Events mit zwei Optionen, Texte „(AI WRITTEN)“. Gegenprobe: Zul'Aman und Tor'Watha verlieren → Belagerung scheitert, die übrigen Amani-JEs verschwinden.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: Siege Is Broken, Amani Empire Rises, Rache-JE mit Tranquillien und Suncrown Village → „The Debt Is Paid“; Schatzjäger 1–3 feuern. Wunsch: Belohnung nur Prestige fühlt sich schwach an, Formable Amani-Reich fehlt (VA-017). Schatzjäger-Autorität 10 → 75. Gegenprobe (Zul'Aman verlieren) nicht getestet.
+
+#### T-115 error.log: Amani-Reihe (Claude)
+- **Schritte:** Nach T-111 bis T-114 Claude Bescheid geben.
+- **Erwartet:** Keine Zeilen zu `va_amani.txt`, `va_amani_buttons.txt`, `va_amani_bars.txt`, `va_amani_effects.txt`, `va_amani_triggers.txt`, `va_amani_modifiers.txt`, `va_on_actions_amani.txt`, `va_amani_events.txt`, `va_amani_loa_events.txt`, `va_amani_treasure_events.txt`, `va_amani_l_english.yml`, `va_global_quel_thalas.txt`.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Claude: keine Zeilen zu den Amani-Dateien außer 184× „Scoped object of type country is not valid (Country 4294967295)“ an den visible-Blöcken von va_amani_buttons.txt, nur im Observe-Modus (Oberfläche prüft Schalter ohne Spielerland). Harmlos.
+
+#### T-132 Formable Amani-Reich (VA-017)
+- **Vorher:** Neue Dateien `common/country_formation/va_formable_countries.txt`, `common/coat_of_arms/coat_of_arms/va_amani_coat_of_arms.txt`; geändert `VA_eastern_kingdom.txt` (Länderdefinition), `va_countries_l_english.yml`, `va_amani_l_english.yml`, `va_amani.txt`.
+- **Schritte:** Spielstand nach „The Amani Empire Rises“ (T-114) oder neue Kampagne als Zul'Jarra und `je_amani_empire` per Konsole abschließen. Event-Text lesen. Danach Nation bilden (Formation-Knopf im Länderfenster), vorher Tooltip mit den Bedingungen ansehen. Gegenprobe vor dem Reichs-JE: Formation gesperrt.
+- **Erwartet:** Event „The Amani Empire Rises“ nennt die Formation. Formation zeigt sechs States (Zul'Aman, Tor'Watha, Dawnstar Spire, Sanctum of Sun, Suncrown Village, Zul'Mashar), 66 % nötig, Bedingungen „We have restored the Amani Empire“ und „Silvermoon has not broken the Amani …“ (gesperrt nach silvermoon_events.3). Nach dem Bilden heißt das Land „Amani Empire“, Rang Imperium, Wappen mit Zul'jins Maske in Gold auf dunkelgrün. error.log ohne Zeilen zu `va_formable_countries.txt`, `AMANI_EMPIRE`, `va_amani_coat_of_arms.txt`.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-13, Kono: vorher gesperrt, nach dem Reichs-JE bildbar, Farbe gefällt, Claims auf die Formation-States. Danach erweitert (Northpass Tower, East Sanctum, Sunsail Anchorage, Duskwither Spire, 5 von 10 nötig), Wappen getauscht (Reich: grün mit Adler-Loa, bisher Zul'Jarra; Zul'Jarra: türkis mit Zul'jins Maske), fehlende Ländernamen Quel'Thalas (SILVERMOON_ADJ im Return-State-Tooltip) ergänzt. Kultur und eigenes Wappen-Emblem später.
+
+#### T-133 Eigenes Event-Bild „The Wretched Healed“ (VA-027)
+- **Vorher:** Neu `gfx/event_pictures/va_eversong_road_home.dds`; geändert `events/va_wretched_events.txt`.
+- **Schritte:** Kampagne als Silvermoon, Konsole `event wretched_events.5`.
+- **Erwartet:** Event zeigt die Eversong-Zeichnung (rot-goldene Bäume, Türme von Silvermoon) statt des Paradevideos, nicht verzerrt und nicht schwarz. error.log ohne Zeilen zu `va_eversong_road_home.dds` oder `wretched_events.5`.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-13, Kono: Bild gut zu sehen.
+
+#### T-134 Mana-Nerf: Ley Line Tap und Bedarf nach Lebensstandard (VA-019)
+- **Vorher:** geändert `common/production_methods/va_mana_production_methods.txt`, `common/script_values/va_mana_values.txt`. Neue Kampagne als Silvermoon.
+- **Schritte:** Ley Line Tap in Sunwell öffnen (Ausstoß, Belegschaft). Mana-Markt ansehen (Angebot/Nachfrage, Preis). JE „The Mana Hunger“: Stufe zum Start. State-Tooltip „Mana Upkeep“ in Silvermoon City lesen. 5–10 Jahre laufen lassen, Maßnahmen nutzen, Taps ausbauen.
+- **Erwartet:** Arcane Conduits 24 Mana je Stufe (Start 2 Stufen = 48), 7.000 Arbeitsplätze je Stufe mit 1.750 Akademikern. Silvermoon startet im Mana-Entzug; mit Rationierung, Fauna-Entzug und Disenchantment wird es erträglicher, aber erst nach mehreren neuen Stufen Knappheit oder stabil. Ley Line Tap nicht mehr das profitabelste Gebäude (Gewinn je Arbeiter etwa Tabakniveau). Mana Upkeep steigt in States mit hohem Lebensstandard. error.log ohne Zeilen zu `va_mana_values.txt`, `standard_of_living`, `va_mana_production_methods.txt`.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-13, Kono: Werte sehen sehr gut aus. Claude: error.log 22:39 ohne Zeilen zu va_mana_values.txt, standard_of_living, va_mana_production_methods.txt (if im every_scope_pop wird angenommen).
+
+### Aus: Runde 22 – Quel'Thalas: Bevölkerung und Figuren (Stand 2026-11-10)
+
+#### T-127 Nachtest Kosten: Loa-Ritual und Korridor (VA-022, VA-047)
+- **Schritte:** (1) Als Zul'Jarra ein Loa-Ritual starten: Modifier „Loa Ritual“ zieht laufend −100 Autorität (vorher −25). (2) Als Silvermoon „Launch Logistics Operation“ im Korridor-JE: Bürokratie −50 (vorher −25), Autorität weiter −25.
+- **Erwartet:** Werte wie genannt, Kosten spürbar, aber tragbar.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: (2) Korridor OK (Kosten, richtige Provinzen). (1) Loa-Ritual −100 Autorität OK.
+
+#### T-130 Lor'themar als Regent, Namen für Elven/Magical Lowlands (VA-068, VA-069)
+- **Schritte:** Neue Kampagne als Silvermoon. Herrscher und Regierungsform ansehen. Kultur Sin'dorei/Quel'dorei: Sprache und Traditionen ansehen.
+- **Erwartet:** Regierungsform „Regency of Quel'Thalas (AI WRITTEN)“, Titel „Regent Lord (AI WRITTEN) Lor'themar Theron“ statt König. Sprache „Elven (AI WRITTEN)“, Tradition „Magical Lowlands“, „Marshland“ mit Namen.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-11-12, Kono: Regent Lord, Land heißt weiter Silvermoon; Elven/Magical Lowlands schon in T-116 bestätigt.
+
+#### T-118 error.log: Bevölkerung, Figuren, Mana-Aufstand (Claude)
+- **Schritte:** Nach T-116, T-117, T-119 bis T-130 Claude Bescheid geben; wenn möglich auch T-076 (Mana-Aufstand) erneut.
+- **Erwartet:** Keine Zeilen zu `va_mana_buildings.txt`, `26_north_eastern_kingdoms.txt` (Gebäude), `va_north_eastern_kingdoms.txt` (Pops), `va_quel_thalas_characters.txt`, `va_eastern_kingdom.txt` (außer bekanntem Murloc „Deeb“), `va_quel_thalas_characters_l_english.yml`, `va_quel_thalas_character_triggers.txt`, `va_quel_thalas_character_effects.txt`, `va_silvermoon_corridor_bars.txt`, `va_silvermoon_wretched_bounty_effects.txt`, `va_wretched_addiction_effects.txt`, `va_dead_scar.txt`, `va_silvermoon_modifiers.txt`, `va_eastern_kingdom_countries.txt` (Techs Deathholme/Grimscale), `va_mana_values.txt`, `va_mana_effects.txt`, `va_mana_relief_effects.txt`, `va_mana_buttons.txt`, `va_mana_modifiers.txt`, `va_mana.txt`, `va_mana_upkeep`, `state_buy_orders_mana_add`, `va_mana_uprising_effects.txt`, `va_silvermoon_wretched_effects.txt` (`va_wretched_last_level`, Fix 2026-11-12; `va_silvermoon_wretched_frenzy_effect`, `dp_conquer_state`), `va_silvermoon_wretched_triggers.txt`, `wretched_events.17`, `va_wretched_frenzy_1–3` (vorher: `Unexpected token: handle_annexation_as_civil_war`, behoben 2026-11-10).
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: Zwischenstand 2026-11-12 (Claude): keine Zeilen zu den gelisteten Dateien. Abschluss 2026-11-13 (Claude): error.log 22:39 ohne Zeilen zu den gelisteten Wretched-, Mana- und Figuren-Dateien.
+
+## Runde 29 – JE-Balken überlappen nicht mehr, Gilneas-Rohstoffe (Stand 2026-12-08)
+
+Kono-Fund 2026-12-08: Balken überlappen leicht. Balkentexte jetzt Kurzform „Name: Wert / Ziel“ wie Vanilla; Ursache der Überlappung: Standard-Looks `default*` sind 30 px hoch; alle VA-Balken jetzt mit Texturen-Look (45 px Rahmen wie Vanilla-Legitimisten). Lint vor Freigabe: 0 neue Fehler (2026-12-08).
+
+### T-156 Balkentexte einzeilig (Balken-Loc)
+- **Schritte:** JEs „A Worgen Curse“, „A Kingdom Divided“ (Gilneas), „The Wretched“, Logistik-Korridor (Silvermoon) und Amani-Stämme/Loa ansehen.
+- **Erwartet:** Je Balken eine Zeile, z. B. „Greymane: 50.0 / 100 (AI WRITTEN)“, Zahl stimmt mit dem Balken überein. Fluch-JE-Text nennt jetzt Karten-Modus und Paranoia-Schwellen 33/66.
+- **Erwartet zusätzlich:** Zwischen den Balken sichtbarer Abstand wie bei den Monarchisten (Frankreich); Farben unverändert (blau, rot, grün).
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-12-08 Kono: Abstand und Texte OK (Gilneas-Texte später überarbeiten, VA-077).
+
+### T-158 Tags umbenannt, Länder-Adjektive (VA-088)
+- **Schritte:** Neues Spiel starten (alte Spielstände passen nicht mehr). Wretched-JE in Silvermoon öffnen; Länder Witherbark, Stranglethorn-Naga, Illidari ansehen; Tooltip/Diplomatie mit Adjektiv (z. B. gegen Gilneas).
+- **Erwartet:** Spiel lädt, Länder vorhanden mit Flagge, Wretched-JE läuft wie bisher. Adjektive wie „Gilnean“, „Forsaken“ statt `TAG_ADJ`. error.log ohne `Failed to find country` zu den neuen Tags (Claude wertet aus).
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-12-08 Kono: Start und ein Monat ohne Auffälligkeiten. Claude: error.log 13:55 ohne alte Tags und ohne Fehler zu den neuen; Hafen-/HQ-Meldungen und doppeltes `je_mana_hunger` gab es schon vorher unter den alten Namen (VA-023).
+
+### T-157 Gilneas-Rohstoffe (VA-087)
+- **Schritte:** State-Fenster Shadowfang Keep, Koroth Den, Pyrewood Village, Strahnbrad und Ruins of Alterac öffnen, Reiter Ressourcen.
+- **Erwartet:** Shadowfang Keep: Blei 40, Eisen 17, Kohle 34. Koroth Den: Schwefel 25. Pyrewood Village: Schwefel 20. Strahnbrad: Blei 35, Kupfer 20. Ruins of Alterac: Kohle 40, Eisen 55. Emberstone und Dun Garok unverändert.
+- **Ergebnis:** [x] OK  [ ] Fehler – Notiz: 2026-12-08 Kono: Werte stimmen.

@@ -3,28 +3,28 @@
 # Sucht-Stufen am Land der Wretched (Variable va_wretched_addiction_level, va_wretched_refresh_addiction_effect).
 # 3 = verzweifelt (Spielstart), 2 = süchtig, 1 = gezügelt.
 va_wretched_addiction_3 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	state_standard_of_living_add = -2
 	state_mortality_mult = 0.1
 	building_throughput_add = -0.1
 }
 
 va_wretched_addiction_2 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	state_standard_of_living_add = -1
 	state_mortality_mult = 0.05
 	building_throughput_add = -0.05
 }
 
 va_wretched_addiction_1 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	state_mortality_mult = 0.02
 	building_throughput_add = -0.02
 }
 
 # Ehemaliges Wretched-Land nach Eingliedern, Eroberung oder Zerfall (va_silvermoon_wretched_addicts_aftermath_effect), Dauer nach Sucht-Stufe
 va_wretched_addicts = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	state_standard_of_living_add = -2
 	state_mortality_mult = 0.1
 	state_turmoil_effects_mult = 0.25
@@ -33,24 +33,24 @@ va_wretched_addicts = {
 
 # Heil-Etappen am Land der Wretched (va_silvermoon_wretched_heal_stage_effect)
 va_wretched_supervised_withdrawal = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
 	state_mortality_mult = -0.05
 	building_throughput_add = -0.1
 }
 
 va_wretched_clarity = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
 	state_standard_of_living_add = 1
 }
 
 va_wretched_homesick = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_radicals_from_political_movements_mult = -0.25
 }
 
 # Mana-Aufstand (VA-021, mana_uprising_events.1 b): Wachen gegen Hungernde, 2 Jahre
 va_mana_crackdown = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
 	country_authority_add = -50
 	state_turmoil_effects_mult = 0.1
 }
@@ -59,19 +59,19 @@ va_mana_crackdown = {
 # laufen nach 6 / 12 / 24 Monaten aus (+30 % → +20 % → +10 % → 0). Vergabe: va_silvermoon_wretched_frenzy_effect.
 # Vorbild: Stufung wie va_mana_fauna_drained/depleted/recovering, Werte wie va_amani_loa_akilzon_bound.
 va_wretched_frenzy_1 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
 	unit_army_offense_mult = 0.1
 	unit_army_defense_mult = 0.1
 }
 
 va_wretched_frenzy_2 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
 	unit_army_offense_mult = 0.1
 	unit_army_defense_mult = 0.1
 }
 
 va_wretched_frenzy_3 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
 	unit_army_offense_mult = 0.1
 	unit_army_defense_mult = 0.1
 }

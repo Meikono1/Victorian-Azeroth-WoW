@@ -1,0 +1,42 @@
+﻿# Gilneas: Modifier des Startzustands (VA-075). Vorbild: Vanilla leader_imprisoned (02_event_modifiers.txt).
+
+# Northgate-Groll: Crowley sitzt in Stoneward Prison, seine Bauern grollen der Krone (auf ig_rural_folk, bis Crowley frei ist, VA-080)
+va_gilneas_northgate_grudge = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	interest_group_pol_str_mult = -0.25
+	interest_group_approval_add = -3
+}
+
+# Paranoia-Stufen (VA-076), genau eine aktiv, gesetzt von va_gilneas_paranoia_update_effect. Werte sind Vorschläge.
+# Hohe Paranoia stärkt Godfrey (Landbesitzer) und schwächt Crowleys Bauern.
+va_gilneas_paranoia_rumors = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	interest_group_ig_landowners_pol_str_mult = 0.05
+}
+
+va_gilneas_paranoia_fear = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
+	interest_group_ig_landowners_pol_str_mult = 0.15
+	interest_group_ig_rural_folk_pol_str_mult = -0.10
+	political_movement_radicalism_add = 0.05
+}
+
+va_gilneas_paranoia_witch_hunt = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
+	interest_group_ig_landowners_pol_str_mult = 0.30
+	interest_group_ig_rural_folk_pol_str_mult = -0.20
+	political_movement_radicalism_add = 0.15
+}
+
+# Fraktionen (VA-077), auf ig_landowners für 12 Monate. Werte sind Vorschläge.
+# Königliches Dekret, abgelehnte Forderung oder Rüge bei Hof: Der Adel fühlt sich übergangen
+va_gilneas_decree_snub = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	interest_group_approval_add = -2
+}
+
+# Die Krone hört Northgates Bittschrift an
+va_gilneas_petition_snub = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	interest_group_approval_add = -1
+}

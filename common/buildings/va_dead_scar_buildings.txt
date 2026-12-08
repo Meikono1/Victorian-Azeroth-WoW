@@ -3,7 +3,7 @@
 # Kosten laufen über das Gebäude: Löhne aus dem Staatshaushalt, Mana vom Markt, Bürokratie über die PM.
 building_va_scar_ward = {
 	building_group = bg_va_dead_scar_healing
-	icon = "gfx/interface/icons/building_icons/building_government_administration.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/building_icons/building_government_administration.dds"
 	city_type = city
 	levels_per_mesh = 1
 
@@ -26,7 +26,7 @@ building_va_scar_ward = {
 # Vorbild: Vanilla building_power_bloc_statue (08_monuments.txt, ohne Arbeitsplätze) und building_logging_camp (terrain_manipulator).
 building_va_dead_scar = {
 	building_group = bg_va_dead_scar
-	icon = "gfx/interface/icons/building_icons/building_government_administration.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/building_icons/building_government_administration.dds"
 	city_type = city
 	residence_points_per_level = 0 # wie Vanilla building_barracks; generates_residences aus buildings.md kennt das Spiel nicht (error.log 04.11.)
 	terrain_manipulator = va_dead_scar

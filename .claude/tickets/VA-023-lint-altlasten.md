@@ -20,3 +20,5 @@
 | Warnung: Script-Datei ohne UTF-8-BOM | 71 | Projektregel verlangt BOM, Spiel lädt sie aber |
 
 ## Notizen
+- 2026-12-08 error.log (Gilneas-Start): offen ohne eigenes Ticket: Arugal (`SHADOWFANG_KEEP`) ist Herrscher und IG-Anführer der Landbesitzer (unter Dictatorial/Hereditary nicht erlaubt); Port-Hub `x27851E` von `STATE_SHADOWFANG_KEEP` enthält den Hafen-Anker nicht (liegt in `xB37659`); `GILNEAS_EXPEDITION` findet keine Hafen-Position für das HQ Blasted Lands; Charakter in `va_eastern_kingdom.txt:67` ohne gültige Kultur (Murloc-Kultur `murloc` fehlt).
+- 2026-12-08 error.log (nach Tag-Umbenennung, alle schon vorher vorhanden): `c:GM_ISLAND` in `va_kalimdor_countries.txt:244` gibt es nicht; `je_mana_hunger` doppelt bei `ECLIPSE_POINT`, `FALCON_WATCH`, `HALAA`, `HIGHVALE_HIGH_ELVES`, `ILLIDARI`, `ILLIDARI_POINT`, `SHADOW_RIDGE`; Hafen-Anker/HQ ohne Hafen bei `NESTLEWOOD_OWLKIN` (Azuremyst), `STRANGLETHORN_NAGA` (Cape of Stranglethorn), `STATE_NESTLEWOOD_HILLS`, `STATE_WITHERBARK_VILLAGE`.

@@ -1,4 +1,4 @@
-# VA-030: Vashj'ir – Provinzen neu zeichnen und Ressourcen setzen
+﻿# VA-030: Vashj'ir – Provinzen neu zeichnen und Ressourcen setzen
 
 - **Status:** offen
 - **Typ:** grafik
@@ -42,4 +42,19 @@ Stand 2026-10-30 (Analyse Claude):
 - Nazjatar (Naga in Vashj'ir) hungert weiterhin.
 - Kono: Die Region ist besonders fischreich und soll **einzigartige Gebäude** bekommen. Fischerei hier also eigens gestalten (z. B. eigenes Naga-Fischerei-/Seetang-Gebäude), nicht nur Vanilla-Fischkai. Bis dahin sind die Platzhalter-Gebäude der einzige Schutz vor dem Verhungern.
 
+- 2026-11-30: Länderaufteilung nach Lore-Orten geplant (VA-084, `ablauf/vashjir.md`, Bild `regionen/va_vashjir_vorschlag.png`). Die 11 States bleiben wie sie sind (Kono); Länder bekommen ganze States. Die Ressourcen hier gelten weiter.
+- 2026-12-01 (später): Kono hat Exklaven, Streupixel und State-Listen bereinigt. Claude hat 23 Hubs auf echte Provinzen gesetzt (Liste im Probelauf des Hub-Skripts, Stand im Diff von `27_va_center_eastern_kingdoms.txt`), Hafen, `naval_exit_id` und `bg_fishing` der Grotte entfernt und die Vashj'ir-History nur mit echten Provinzen neu geschrieben (VA-084). **Noch offen:** die 375 geparkten Provinzen stehen weiter als Farbe in `provinces.png` (x 4858–4942, y 3057–3113) und in `province_terrains.txt`; vollständig löschen, sobald Kono `provinces.png` freigibt. Ressourcen sind weiter Platzhalter.
+- 2026-12-01 – Kono hat `provinces.png` neu gezeichnet (Prüfung Claude): Es gibt keine neuen oder verlorenen Farben, und die State-Dateien sind unverändert (nur Zeilenenden). Die States sind jetzt sauber und zusammenhängend; Shimmering Grotto ist umschlossen. Offen:
+  1. **375 Vashj'ir-Provinzen sind „geparkt“**: 3–6 Pixel große Punkte im Meer bei x 4858–4942, y 3057–3113. Echte Provinzen je State: Abyssal 99, Shimmering 81, L'Ghorek 85, Nespirah 73, Korthun 55, Vashj'ir 79, Promontory 48, Gnaw 48, Bielaran 70 (62 + Exklave), Immortal Coil 67, Smuggler's 29. Sie müssen vollständig gelöscht werden (Farbe und alle Referenzen, Skill `va-karte`).
+  2. **Hubs auf geparkten Provinzen** (neu setzen): Shimmering alle fünf, Abyssal city/mine/wood/port, Smuggler's mine/wood/port, Gnaw city/farm, Nespirah city/mine/wood, Korthun wood, L'Ghorek mine/port, Promontory city/wood/port.
+  3. **Zwei Exklaven** neben Immortal Coil, vermutlich für Immortal Coil gedacht: `VASHJ_IR` x09E013 x1D70D6 x606670 x831B22 xA584D8 xB0EFE1 xDEE349 xF34906 xF75F57; `BIELARAN_RIDGE` x020E48 x06F5C3 x0FB42B xB79E15 xB872F2 xC731FB xD3A673 xEDA7AA.
+  4. Einzelne Streupixel (je 1 px, nur über Eck mit der eigenen Provinz verbunden), Pixel x/y in `provinces.png`: x9A16B8 5371/2448, x5A1FD1 4980/2691, x3C89DD 5478/2569, x4B8CE6 5528/2610, x1F2D6C 5292/2722, x411551 5507/2479, x03B4B2 5466/2332.
+- 2026-11-30: Shimmering Grotto ist nach dem Neuzeichnen evtl. ganz von anderen States umschlossen. Ohne Meeresnachbarn gibt es keinen Hafen und auch keinen Vanilla-Fischkai bzw. keine Walfangstation (`potential = { is_sea_adjacent = yes }`). Der Markt läuft dann über Land zur Hauptstadt. Dann `port`-Hub und `naval_exit_id` aus der State-Region und Hafen/Fischkai aus der Gebäude-History entfernen. Nahrung kommt über das eigene Naga-Fischerei-Gebäude, das ohne Küste baubar sein soll (z. B. `potential` über Terrain `va_underwater`). Kono entscheidet beim Zeichnen.
 - 2026-10-30 (Kono): Vashj'ir zeichnet Kono selbst neu. Ohne Gebirge und Gelände geht das schnell, es läuft nebenbei zu Kalimdor (VA-038).
+
+### 2026-12-01 – Ressourcen nach Lore (Ideen, Kono entscheidet)
+
+- Werte-Vorschlag angenommen (Kono): Fisch 20–30 je Küsten-State (Makrura-Riffe oben), Ackerland 10–15 (Grotte mehr), Holz fast weg, Eisen/Blei in der Tiefe (Abyssal Breach, Gesichtslose), Walfang in 1–2 äußeren States (Gnaw's, Bielaran).
+- Statt Reis eigene Gebäude (Kono unsicher bei Reis): Seetang-Farm in eigener Gruppe `bg_kelp_farms` als Acker-Ressource; Unterwasser-Subsistenz `building_subsistence_kelp_gardens` (Gruppe `bg_subsistence_agriculture`) als `subsistence_building` aller Vashj'ir-States.
+- Neue Ressource **Perlen** (neues Gut, Luxus; Kono). Weitere Ideen: Tangwälder statt Holzfäller (Gruppe `bg_logging`, liefert Holz), Muschel-/Krebszucht der Makrura (statt Ranch), Schiffswracks bergen (Werkzeug/Eisen/Gold, Lore: versunkene Flotten bei Smuggler's Scar), Schwefelschlote an der Abyssal Maw, Seeseide aus Muschelfäden (Gut Seide), Korallen (Farbstoff), Highborne-Ruinen bergen (Gold, Kunst), Leviathan-/Krakenjagd statt Walfang (Öl). Gezeiten-Essenz der Elementare könnte Mana (VA-019) liefern; Leere-Relikte der Gesichtslosen später als Event-Gut.
+- Vorbild neben Vanilla: Mod „Realms of Exether“ (Workshop 3279217222, nur lesen): `common/buildings/12_roe_subsistence.txt` (`building_subsistence_lichen_farms`), `09_roe_misc_resource.txt` (`building_underground_wharf`: Gruppe `bg_fishing` mit eigenem `potential`, also Fisch ohne Küste; `building_wishstone_reef`, `building_ship_graveyard` mit neuen Gütern), `common/goods/roe_goods.txt`. Eigenes Gut im Mod bisher nur `mana` (`common/goods/va_goods.txt`, VA-019) als Muster für Perlen.

@@ -1,0 +1,29 @@
+﻿# Trigger zu den Fraktionen in Gilneas (VA-077). Vorbild: Vanilla je_divided_monarchists (01_french_monarchism.txt, Balkenvergleich im status_desc).
+# Country-Scope. Eine Fraktion führt, wenn ihr Balken höher steht als beide anderen.
+
+va_gilneas_greymane_leads_trigger = {
+	je:je_gilneas_factions ?= {
+		"scripted_bar_progress(va_gilneas_greymane_bar)" > "scripted_bar_progress(va_gilneas_godfrey_bar)"
+		"scripted_bar_progress(va_gilneas_greymane_bar)" > "scripted_bar_progress(va_gilneas_crowley_bar)"
+	}
+}
+
+va_gilneas_godfrey_leads_trigger = {
+	je:je_gilneas_factions ?= {
+		"scripted_bar_progress(va_gilneas_godfrey_bar)" > "scripted_bar_progress(va_gilneas_greymane_bar)"
+		"scripted_bar_progress(va_gilneas_godfrey_bar)" > "scripted_bar_progress(va_gilneas_crowley_bar)"
+	}
+}
+
+va_gilneas_crowley_leads_trigger = {
+	je:je_gilneas_factions ?= {
+		"scripted_bar_progress(va_gilneas_crowley_bar)" > "scripted_bar_progress(va_gilneas_greymane_bar)"
+		"scripted_bar_progress(va_gilneas_crowley_bar)" > "scripted_bar_progress(va_gilneas_godfrey_bar)"
+	}
+}
+
+# Die Krone liegt bei einem menschlichen Genn Greymane (Biss: VA-079, setzt va_gilneas_greymane_bitten)
+va_gilneas_greymane_rules_trigger = {
+	ruler ?= { has_template = genn_greymane }
+	NOT = { has_variable = va_gilneas_greymane_bitten }
+}

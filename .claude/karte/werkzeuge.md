@@ -6,8 +6,9 @@ Teil der Code-Karte, Index: [`KARTE.md`](../KARTE.md). Pflege wie dort.
 
 | Skript | Zweck | Schreibt? |
 |---|---|---|
-| `va_lint.py [--regions NN …]` | Prüfung vor jeder Testrunde (BOM, Loc, Verweise, Duplikate, States) | nein |
+| `va_lint.py [--regions NN …]` | Prüfung vor jeder Testrunde (BOM, Loc, Verweise, Duplikate außer `history`, `defines`, `on_actions`, `coat_of_arms`, `named_colors`, States) | nein |
 | `va_errlog.py [--mod] [--top N] [--filter TEXT] [--by-file]` | error.log zusammenfassen; `--mod` nur Quelldateien aus dem Repo (9.581 → 967 Einträge) | nein |
+| `va_rename_tags.py ALT=NEU … [--apply]` | Länder-Tags im ganzen Repo umbenennen (ganze Tags, Großschreibung, Endungen wie `_ADJ` mit; Archive ausgenommen; VA-088) | mit `--apply` |
 | `va_check_states.py NN` | State-Region gegen Karte, History, Pops, Gebäude, Länder | nein |
 | `va_region_overview.py NN [--md DATEI]` | Regionsübersicht je State (Besitzer, Pops, Ackerland, Gebäude) | nur `--md` |
 | `va_events.py`, `va_common_folders.py <ordner>` | Vanilla-Dateien als Erde/allgemein/WoW einstufen, Stubs anlegen | mit `--stubs`/`--apply-copies` |
@@ -26,5 +27,6 @@ Teil der Code-Karte, Index: [`KARTE.md`](../KARTE.md). Pflege wie dort.
 | `va_gen_earth_overrides.py [--apply]` | Vanilla-Dateien mit Erde-States in oft geprüften Bedingungen entschärft übernehmen (Liste `FILES`: Monumente, Kanäle, Machtblock-Namen, Pan-Bewegungen, Erde-Regierungsformen, Errungenschaften, Flaggen; erkennt States, `sr:` und `c:`-Tags; Schlüssel als Pfad `flag_definition/trigger` für zweite Ebene) | mit `--apply` |
 | `va_release_stats.py [--ref R] [--save V] [--compare V]` | Inhaltszahlen je Release (JEs, Events, Modifier, Texte, Wörter, AI WRITTEN …; zählt nur Namen, die Vanilla nicht kennt). Stände in `.claude/releases/version_*.json`, Basis `2025-12` | mit `--save` |
 | `va_pop_report.py` | Startbevölkerung Vanilla gegen Mod → `.claude/regionen/bevoelkerung_vanilla_vs_mod.md` | ja |
+| `va_vashjir_vorschlag.py <repo> <png>` | Vorschaukarte Vashj'ir: Länder je State (`STATE_COUNTRY`), Lore-Orte → `regionen/va_vashjir_vorschlag.png` (VA-084) | nur das PNG |
 | `va_doku_check.py [--all]` | Größe der Projekt-Doku gegen die Grenzen prüfen (VA-074); Exit 1 bei Überschreitung | nein |
 | `va_script.py` | Bibliothek: Paradox-Script-Parser, wirksame Datei (Mod über Vanilla) | – |

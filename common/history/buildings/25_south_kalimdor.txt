@@ -59,12 +59,12 @@
 		}
 	}
 	s:STATE_DARKCLOUD_PINNACLE={
-		region_state:GRIMMTOTEM={
+		region_state:GRIMTOTEM={
 			create_building={
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:GRIMMTOTEM"
+						country="c:GRIMTOTEM"
 						levels=1
 					}
 				}
@@ -117,12 +117,12 @@
 		}
 	}
 	s:STATE_LOST_RIGGER_COVE={
-		region_state:SOUTHSEE_FREEBOOTERS={
+		region_state:SOUTHSEA_FREEBOOTERS={
 			create_building={
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:SOUTHSEE_FREEBOOTERS"
+						country="c:SOUTHSEA_FREEBOOTERS"
 						levels=1
 					}
 				}

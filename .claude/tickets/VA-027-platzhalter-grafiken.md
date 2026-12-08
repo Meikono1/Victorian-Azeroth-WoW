@@ -7,7 +7,7 @@
 
 ## Beschreibung
 
-Sammelticket: Bilder, die Kono generieren soll. Im Script ist jeder Platzhalter mit `# TODO: eigenes …` markiert. Die Liste unten wird beim TODO-Durchgang (Ablaufplan, Checkliste Upload) aus dem Code nachgezogen. Fertige Bilder legt Kono als PNG ins Repo oder nennt den Pfad; Claude wandelt sie in DDS um, legt sie unter `gfx/…` ab, trägt die Pfade ein und entfernt das TODO.
+Sammelticket: Bilder, die Kono generieren soll. Seit 2026-12-01 (Kono) bleibt ein fehlendes Bild leer statt Vanilla-Ersatz: das Spiel zeigt das rote Symbol und meldet es im error.log, im Script steht `# TODO: Bild fehlt bewusst … (VA-027)`. Ältere Platzhalter sind mit `# TODO: eigenes …` markiert. Die Liste unten wird beim TODO-Durchgang (Ablaufplan, Checkliste Upload) aus dem Code nachgezogen. Fertige Bilder legt Kono als PNG ins Repo oder nennt den Pfad; Claude wandelt sie in DDS um, legt sie unter `gfx/…` ab, trägt die Pfade ein und entfernt das TODO.
 
 **Format der Vanilla-Vorbilder** (gemessen 2026-10-30): RGBA mit transparentem Hintergrund, DDS unkomprimiert mit Mipmaps. Umwandlung: `python -I .claude/tools/va_icon.py <quelle.png> <ziel.dds> [--size N]`; Quell-PNGs nach `.claude/grafik_quellen/` (nicht in den Mod-Root, sonst landen sie im Upload). Stil wie Vanilla: gemalt, leichte Schrägansicht, kräftige Kontur, kein Text.
 
@@ -15,13 +15,13 @@ Sammelticket: Bilder, die Kono generieren soll. Im Script ist jeder Platzhalter 
 
 | Was | Quelle | Datei | Rechte |
 |---|---|---|---|
+| State-Bild Unterwasser (`va_underwater` in `common/terrain/va_terrain.txt`) | `.claude/grafik_quellen/underwater.jpg` (1920×1080, auf 2,04:1 beschnitten) | `gfx/state_pictures/va_underwater.dds` (1020×500, 2026-12-01) | WoW-Screenshot (Vashj'ir), von Kono bereitgestellt; Bildrechte Blizzard |
 | Event-Bild „The Wretched Healed“ (`wretched_events.5`, `events/va_wretched_events.txt`) | `.claude/grafik_quellen/photo_2020-04-29_23-17-00.jpg` (1280×914) | `gfx/event_pictures/va_eversong_road_home.dds` (2026-11-13) | Zeichnung eines Freundes von Kono, Nutzung im Mod erlaubt (Kono 2026-11-13). Fremde Bilder (z. B. JJcanvas) nur mit Erlaubnis des Künstlers. |
 
 ## Offene Grafiken
 
 | Was | Wo im Script | Platzhalter | Größe | Ziel-Datei (Vorschlag) | Ticket |
 |---|---|---|---|---|---|
-| Produktionsmethode „Focus Crystals“ | `common/production_methods/va_mana_production_methods.txt:5` | Spitzhacke/Schaufel | 104×104 | `gfx/interface/icons/production_method_icons/va_focus_crystals.dds` | VA-019 |
 | Produktionsmethoden „Arcane Conduits“, „Runic Resonators“, „No Attunement“, „Arcane Sigils“ | `common/production_methods/va_mana_production_methods.txt` | Pumpe, Kondensationspumpe, keine Sprengstoffe, Nitroglyzerin | 104×104 | `gfx/interface/icons/production_method_icons/va_arcane_conduits.dds`, `va_runic_resonators.dds`, `va_no_attunement.dds`, `va_arcane_sigils.dds` | VA-019 |
 | Modifier-Icon „The Dead Scar“ | `common/static_modifiers/va_quel_thalas_modifiers.txt:4` | Feuer (negativ) | wie Vanilla `modifier_fire_negative.dds` | `gfx/interface/icons/timed_modifier_icons/va_dead_scar.dds` | VA-019 |
 | Modifier-Icons „Arcane Abundance“, „Mana Scarcity“, „Mana Withdrawal“ | `common/static_modifiers/va_mana_modifiers.txt` | Glühbirne (pos./neg.), Feuer (neg.) | wie Vanilla `timed_modifier_icons` | `gfx/interface/icons/timed_modifier_icons/va_mana_*.dds` | VA-019 |
@@ -43,6 +43,11 @@ Bildideen (Vorschlag): Ley Line Tap = Kristallturm über leuchtender blauviolett
 
 - Später (eigene Aufgabe, wenn gewünscht): Stadtgrafiken je Volk (Zwerge, Elfen, Orcs) über die Trigger in `common/scripted_triggers/00_gfx_buildings_graphics_triggers.txt` (TODO dort). Braucht 3D-Assets, nicht nur Bilder.
 
-- Ohne TODO-Markierung, aber mit Erde-Platzhaltern: Gilneas-Events (`events/gilneas_events/infection_events.txt`, 9× `event_image` mit Erde-Videos wie Amerikanischer Bürgerkrieg) und JE-Icons in `VA_gilneas_infection.txt`. Erst angehen, wenn der Inhalt mit VA-007 überarbeitet ist (`VA_silvermoon.txt` mit VA-020 erledigt); dann TODOs setzen und hier eintragen.
+- Gilneas (VA-075/076, 2026-11-15; alte Infektions-Dateien gelöscht): Icon Gesetz `va_law_greymane_wall` (vorerst `isolationism.dds`), JE-Icons `je_gilneas_greymane_wall` (`event_military.dds`) und `je_gilneas_curse` (`event_skull.dds`), Modifier-Icons der Paranoia-Stufen. Bildidee: Mauer im Nebel, Wolfsschatten über Gilneas City.
 - 2026-11-06 (VA-062): Icon für `va_deathholme_scourge_tide` (vorerst `modifier_fist_positive.dds`) und eigenes Schneisen-Material statt `DYNAMIC-Devastation_Mud_01` (`common/terrain/va_terrain.txt`).
 - 2026-11-06: Gebäude-Icon „Ley Line Tap“ eingebaut: Konos Bild (256×256, transparent; lag als `Mana Produktion.png` im Mod-Root, verschoben nach `.claude/grafik_quellen/va_ley_line_tap.png`) mit `va_icon.py` → `gfx/interface/icons/building_icons/va_ley_line_tap.dds`. Zeile aus der Tabelle entfernt. PM-Icon „Focus Crystals“ bleibt vorerst Platzhalter (Kono). Test T-107.
+- 2026-12-01 (VA-084, ohne Bild, rotes Symbol): Tech-Icon `va_deep_sea_diving` (Taucherhelm mit Luftschlauch), State-Trait-Icons `va_state_trait_makrura_reefs` (Krebsschere im Riff) und `va_state_trait_faceless_corruption` (Tentakel und Auge in dunklem Wasser).
+- 2026-12-01 (VA-085, ohne Bild, rotes Symbol): Gut-Icon `pearls` (Perle in offener Muschel), Gebäude-Icons Seetanggärten, Seetangfelder, Muschelzucht, Tangwald, Perlenbänke, Korallenriff, Krakenjagd. PM-Icons bleiben Vanilla (Kono 2026-12-01).
+- 2026-12-01 (Kono): State-Bilder Unterwasser und Todesschneise wieder Vanilla (Feuchtgebiet, Wüste), großes rotes Symbol stört. Unterwasser danach mit Konos Screenshot eingebaut, Todesschneise bleibt offen.
+- 2026-12-01 (Kono): Produktionsmethoden behalten Vanilla-Bilder, 14 PM-Bilder (Mana 6, Todesschneise 2, Vashj'ir 6) wiederhergestellt, ohne TODO.
+- 2026-12-01 (Kono: alle umstellen): 216 alte Ersatzbilder entfernt (zwei versehentlich mit erfasste eigene Bilder wiederhergestellt: Ley Line Tap, Event-Bild Eversong Road; die Disenchantment-Werkstatt nutzte das Ley-Line-Icon nur als Ersatz und zeigt jetzt Rot) (Gebäude, PMs, JEs, Gesetz, Modifier, Event-Bilder und -Icons, 2 State-Bilder in `va_terrain.txt`). Jede Stelle trägt `# TODO: Bild fehlt bewusst … Vorher: <alter Wert>`, Liste per `grep -rn "Bild fehlt bewusst" common events`. Nicht umgestellt: 3D-Modell Dark Portal (`entity_constructed`), Baustil- und Kleidungs-Trigger (keine Bilder).

@@ -211,14 +211,14 @@
 		effect_starting_politics_traditional = yes
 	}
 
-	c:ILLIDARY ?= {
+	c:ILLIDARI ?= {
 		effect_starting_technology_tier_4_tech = yes
 		effect_starting_politics_traditional = yes
 		# VA-014: Startgesetz, auf das das Spiel sonst selbst zurückfällt (error.log 03.11.)
 		activate_law = law_type:law_local_police
 	}
 
-	c:ILLIDARY_POINT ?= {
+	c:ILLIDARI_POINT ?= {
 		effect_starting_technology_tier_4_tech = yes
 		effect_starting_politics_traditional = yes
 		# VA-014: Startgesetz, auf das das Spiel sonst selbst zurückfällt (error.log 03.11.)

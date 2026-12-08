@@ -147,3 +147,12 @@ heritage_group_wild = {
 heritage_group_worgan = {
 	type = heritage
 }
+
+# Vashj'ir (VA-084)
+heritage_group_makrura = {
+	type = heritage
+}
+
+heritage_group_faceless = {
+	type = heritage
+}

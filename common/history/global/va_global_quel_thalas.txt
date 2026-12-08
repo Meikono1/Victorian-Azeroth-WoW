@@ -42,7 +42,7 @@ GLOBAL = {
 		add_journal_entry = { type = je_silvermoon_zul_aman }
 		add_journal_entry = { type = je_silvermoon_corridor } # VA-047
 		if = {
-			limit = { exists = c:WRETCHED_BLOODELFES }
+			limit = { exists = c:WRETCHED_BLOOD_ELVES }
 			add_journal_entry = { type = je_silvermoon_wretched } # VA-021
 		}
 	}
@@ -56,7 +56,7 @@ GLOBAL = {
 	}
 
 	# Mana-Sucht der Wretched (VA-021), Stufe 3 von 3, endet mit der Vereinigung
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		va_wretched_init_addiction_effect = yes
 	}
 }

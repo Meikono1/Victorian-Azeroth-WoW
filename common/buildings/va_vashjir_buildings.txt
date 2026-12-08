@@ -1,0 +1,145 @@
+﻿# Unterwasser-Gebäude für Vashj'ir (VA-085). Vorbilder: Vanilla building_subsistence_fishing_village (12_subsistence.txt),
+# building_rye_farm, building_livestock_ranch (02_agro.txt), building_logging_camp, building_fishing_wharf, building_whaling_station (09_misc_resource.txt).
+# Verfügbar nur dort, wo die State Region sie in arable_resources/capped_resources führt (nur Vashj'ir), daher kein potential.
+# Muster für Fisch ohne Küste: Mod „Realms of Exether“ building_underground_wharf.
+
+# Seetanggärten: Subsistenz aller Vashj'ir-States (subsistence_building), Bauern arbeiten hier.
+building_subsistence_kelp_gardens = {
+	building_group = bg_subsistence_agriculture
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+
+	production_method_groups = {
+		pmg_base_building_subsistence_kelp_gardens
+		pmg_home_workshops_building_subsistence_fishing_village
+		pmg_serfdom_building_subsistence_fishing_village
+	}
+
+	buildable = no
+	expandable = no
+	downsizeable = no
+	can_switch_owner = no
+	min_raise_to_hire = 0.30
+	slaves_role = peasants
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_farming.dds"
+}
+
+# Seetangfelder: Acker-Ressource, liefert Getreide (Seetang). PMs wie die Roggenfarm.
+building_kelp_farm = {
+	building_group = bg_staple_crops
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+
+	city_type = farm
+	levels_per_mesh = 50
+
+	unlocking_technologies = {
+		enclosure
+	}
+
+	production_method_groups = {
+		pmg_base_building_rye_farm
+		pmg_secondary_building_rye_farm
+		pmg_harvesting_process_building_rye_farm
+	}
+
+	required_construction = construction_cost_low
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_farming.dds"
+}
+
+# Muschel- und Krebszucht: Acker-Ressource statt Ranch, liefert Fisch; Zusatzgruppe Seeseide liefert Seide.
+building_shellfish_farm = {
+	building_group = bg_ranching
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+
+	city_type = farm
+	levels_per_mesh = 50
+
+	unlocking_technologies = {
+		enclosure
+	}
+
+	production_method_groups = {
+		pmg_base_building_shellfish_farm
+		pmg_sea_silk_building_shellfish_farm
+	}
+
+	required_construction = construction_cost_low
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_farming.dds"
+}
+
+# Tangwälder statt Holzfällerlager: gedeckelte Ressource, liefert Holz. PMs wie das Holzfällerlager, ohne Gelände-Manipulator.
+building_kelp_forest = {
+	building_group = bg_logging
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+	city_type = wood
+	required_construction = construction_cost_low
+	levels_per_mesh = 50
+
+	production_method_groups = {
+		pmg_base_building_logging_camp
+		pmg_hardwood
+		pmg_equipment
+		pmg_transportation_building_logging_camp
+	}
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_farming.dds"
+}
+
+# Perlenbänke: gedeckelte Ressource, liefert das Luxusgut Perlen.
+building_pearl_beds = {
+	building_group = bg_fishing
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+	city_type = port
+	levels_per_mesh = 5
+	required_construction = construction_cost_low
+
+	production_method_groups = {
+		pmg_base_building_pearl_beds
+	}
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_fishing.dds"
+}
+
+# Korallenriffe: gedeckelte Ressource, liefert Farbstoff.
+building_coral_reef = {
+	building_group = bg_fishing
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+	city_type = port
+	levels_per_mesh = 5
+	required_construction = construction_cost_low
+
+	production_method_groups = {
+		pmg_base_building_coral_reef
+	}
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_fishing.dds"
+}
+
+# Krakenjagd statt Walfang: gedeckelte Ressource, PMs wie die Walfangstation (Öl, Fleisch).
+building_kraken_hunt = {
+	building_group = bg_whaling
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+	city_type = port
+	levels_per_mesh = 1
+	required_construction = construction_cost_low
+
+	unlocking_technologies = {
+		navigation
+	}
+
+	production_method_groups = {
+		pmg_base_building_whaling_station
+		pmg_refrigeration_building_whaling_station
+	}
+	ownership_type = self
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_fishing.dds"
+}

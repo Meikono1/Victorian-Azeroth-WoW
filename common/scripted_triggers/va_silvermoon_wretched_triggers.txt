@@ -4,8 +4,8 @@
 va_silvermoon_wretched_partner_trigger = {
 	custom_tooltip = {
 		text = va_silvermoon_wretched_partner_tt
-		exists = c:WRETCHED_BLOODELFES
-		c:WRETCHED_BLOODELFES = { is_subject_of = ROOT }
+		exists = c:WRETCHED_BLOOD_ELVES
+		c:WRETCHED_BLOOD_ELVES = { is_subject_of = ROOT }
 	}
 }
 
@@ -13,8 +13,8 @@ va_silvermoon_wretched_partner_trigger = {
 va_silvermoon_wretched_mana_supplied_trigger = {
 	custom_tooltip = {
 		text = va_silvermoon_wretched_mana_supplied_tt
-		exists = c:WRETCHED_BLOODELFES
-		c:WRETCHED_BLOODELFES.market_capital.market = {
+		exists = c:WRETCHED_BLOOD_ELVES
+		c:WRETCHED_BLOOD_ELVES.market_capital.market = {
 			mg:mana = { market_goods_pricier < 0.25 }
 		}
 	}
@@ -30,22 +30,22 @@ va_silvermoon_wretched_sunsail_open_trigger = {
 
 # Anführer der Wretched leben noch (Vorlagen in common/character_templates/va_wretched_characters.txt, VA-021 Schritt 3).
 va_wretched_thaelis_alive_trigger = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		any_scope_character = { has_template = va_wretched_thaelis }
 	}
 }
 
 va_wretched_aldaron_alive_trigger = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		any_scope_character = { has_template = va_wretched_aldaron }
 	}
 }
 
 # Agitator: kann zum Start oder später im Exil landen (Kono-Test T-074 2026-11-12: Schalter fehlte), daher auch der Exil-Pool.
 va_wretched_felendren_alive_trigger = {
-	exists = c:WRETCHED_BLOODELFES
+	exists = c:WRETCHED_BLOOD_ELVES
 	OR = {
-		c:WRETCHED_BLOODELFES = {
+		c:WRETCHED_BLOOD_ELVES = {
 			any_scope_character = { has_template = va_wretched_felendren }
 		}
 		any_character_in_exile_pool = { has_template = va_wretched_felendren }
@@ -65,11 +65,11 @@ va_silvermoon_wretched_hunting_trigger = {
 va_silvermoon_wretched_can_hunt_trigger = {
 	custom_tooltip = {
 		text = va_silvermoon_wretched_free_tt
-		c:WRETCHED_BLOODELFES ?= { is_subject = no }
+		c:WRETCHED_BLOOD_ELVES ?= { is_subject = no }
 	}
 	custom_tooltip = {
 		text = va_silvermoon_wretched_peace_tt
-		NOT = { c:WRETCHED_BLOODELFES ?= { has_war_with = ROOT } }
+		NOT = { c:WRETCHED_BLOOD_ELVES ?= { has_war_with = ROOT } }
 	}
 	custom_tooltip = {
 		text = va_silvermoon_wretched_no_hunt_tt
@@ -84,11 +84,11 @@ va_silvermoon_wretched_frenzy_target_trigger = {
 	OR = {
 		AND = {
 			state_region = s:STATE_RUINS_OF_SILVERMOON
-			c:WRETCHED_BLOODELFES ?= { any_scope_state = { state_region = s:STATE_RUINS_OF_SILVERMOON } }
+			c:WRETCHED_BLOOD_ELVES ?= { any_scope_state = { state_region = s:STATE_RUINS_OF_SILVERMOON } }
 		}
 		AND = {
 			state_region = s:STATE_SUNSAIL_ANCHORAGE
-			c:WRETCHED_BLOODELFES ?= { any_scope_state = { state_region = s:STATE_SUNSAIL_ANCHORAGE } }
+			c:WRETCHED_BLOOD_ELVES ?= { any_scope_state = { state_region = s:STATE_SUNSAIL_ANCHORAGE } }
 		}
 	}
 }

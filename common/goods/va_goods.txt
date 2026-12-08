@@ -12,3 +12,15 @@ mana = {
 	consumption_tax_cost = 150
 	obsession_chance = 0.5 # niedrig: feste Obsession nur bei sin_dorei/quel_dorei (va_elfen_cultures.txt), andere Kulturen sollen sie kaum entwickeln
 }
+
+# Perlen aus den Perlenbänken von Vashj'ir (VA-085). Vorbild: Vanilla porcelain (Luxusgut).
+pearls = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+	cost = 60
+	category = luxury
+
+	obsession_chance = 1.0
+	prestige_factor = 8
+	convoy_cost_multiplier = 0.5
+	traded_quantity = 3.5
+}

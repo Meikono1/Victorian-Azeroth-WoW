@@ -15,14 +15,15 @@ Ablauf: `.claude/ablauf/gilneas.md`. Reihenfolge: VA-075 → VA-076 und VA-077 �
 
 | Ticket | Inhalt |
 |---|---|
-| VA-075 | Startzustand: Mauer-Gesetz, Gesetze, Crowley im Kerker, Platzhalter-JE raus |
-| VA-076 | `je_gilneas_curse` und Paranoia |
+| VA-075 | Startzustand: Mauer-Gesetz, Gesetze, Crowley im Kerker, Platzhalter-JE raus (erledigt 2026-11-15, archiv) |
+| VA-076 | `je_gilneas_curse` und Paranoia (gescriptet, wartet auf Spieltest) |
 | VA-077 | `je_gilneas_factions` (Greymane, Godfrey, Crowley) |
 | VA-078 | Nachtelfen, Ritual von Tal'doren, Religion |
 | VA-079 | Greymanes Biss und Liam |
 | VA-080 | Crowley frei, Heilmittel, Crowleys Ultimatum |
 | VA-081 | Godfreys Machtgriff, Aussprache, Verrat |
 | VA-082 | Mauerfall und Forsaken-Krieg |
+| VA-083 | Fluch-Events (aus VA-076 abgespalten) |
 
 Dieses Ticket ist erledigt, wenn alle Teiltickets erledigt sind. Die ursprüngliche Aufgabe (Loc der alten Platzhalter) geht in VA-075 auf.
 

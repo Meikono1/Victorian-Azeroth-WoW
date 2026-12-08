@@ -12,8 +12,9 @@ Teil der Code-Karte, Index: [`KARTE.md`](../KARTE.md). Pflege wie dort.
 | Herrscher | `common/history/characters/va_eastern_kingdom.txt`; Vorlagen `common/character_templates/va_*_charakters.txt`, Standardvorlage `00_default_template.txt` (bewusster Override) |
 | Subjekte, Diplomatie | `common/history/diplomacy/va_subject_relationships.txt` (übrige `va_*` leer) |
 | Machtblöcke (VA-065) | `common/history/power_blocs/00_power_blocs.txt` (Blöcke, Start-Leverage Horde/Allianz), Start-Verteidigungspakte `common/history/treaties/00_historical_treaties.txt`, Anführer-Modifier `common/static_modifiers/va_power_bloc_modifiers.txt` (`va_warchief_of_the_horde`, gesetzt in `va_kalimdor_countries.txt`), Loc `va_power_blocs_l_english.yml`. Anführer muss Major Power sein, Austritt ab Leverage-Vorteil ≤ 30 |
-| Kulturen | `common/cultures/va_<volk>_cultures.txt` (34 Dateien), Start-Fervor `common/history/cultures/va_cultures.txt` |
+| Kulturen | `common/cultures/va_<volk>_cultures.txt` (35 Dateien; Vashj'ir-Völker `va_vashjir_cultures.txt`, VA-084), Start-Fervor `common/history/cultures/va_cultures.txt` |
 | Kultur-Merkmale | `common/discrimination_traits/va_*.txt` (Heritage, Sprache, Tradition), Gruppen `common/discrimination_trait_groups/va_*.txt` |
+| State-Traits, eigene Techs | `common/state_traits/va_vashjir_traits.txt` (Kolonisierungssperren, VA-084), `common/technology/technologies/va_vashjir_technologies.txt` (`va_deep_sea_diving`), Loc `va_vashjir_l_english.yml` |
 | Religionen | `common/religions/religion.txt` (Name von Vanilla, Inhalt WoW) |
 | Pflicht-Modifier je Kultur/Religion | `common/static_modifiers/va_culture_modifiers.txt` (93 KB), `va_religion_modifiers.txt`, Typen `common/modifier_type_definitions/va_culture_religion_modifier_types.txt` (alles generiert, nur greppen) |
 | Rassen-Trigger | `common/scripted_triggers/va_racial_triggers.txt` (`is_elven`, `is_dwarven`, …) |
@@ -24,6 +25,7 @@ Teil der Code-Karte, Index: [`KARTE.md`](../KARTE.md). Pflege wie dort.
 ## Wirtschaft und KI
 | Was | Dateien |
 |---|---|
+| Vashj'ir-Wirtschaft (VA-085) | Gut `pearls` (`common/goods/va_goods.txt`, Nachfrage `va_pop_needs.txt`), Gebäude `common/buildings/va_vashjir_buildings.txt` (Seetanggärten, Seetangfelder, Muschelzucht, Tangwald, Perlenbänke, Korallenriff, Krakenjagd), PMGs/PMs `va_vashjir_production_method*.txt`, Modifier-Typen `va_vashjir_modifier_types.txt` |
 | Eigene Gebäude | `common/buildings/20_Victorian_Azeroth.txt` (`building_feliron_mine`, `building_eternium_mine`), `va_monument_buildings.txt` (`building_dark_portal`, PMG in `production_method_groups/va_monument_production_method_groups.txt`), `va_mana_buildings.txt`, `va_dead_scar_buildings.txt`, Gruppen `va_building_groups.txt` (`bg_feliron_mining`, `bg_eternium_mining`, …), Loc `va_buildings_l_english.yml` |
 | Vanilla-Gebäude/PMs | Alte Vollkopien `common/buildings/01_…13_*.txt`, `production_methods/[01]*`, `production_method_groups/[01]*`, `building_groups/00_building_groups.txt` sind zum Löschen freigegeben (VA-043, Kono löscht); danach gilt Vanilla 1.13. History und `map_data` nutzen die echten 1.13-Namen; Vanilla-Aliase (`building_textile_mills`) gelten dort nicht |
 | KI | `common/ai_strategies/va_default_strategy.txt`, `common/history/ai/va_ai_strategy.txt`, `va_ai_triggers.txt` (REPLACE) |

@@ -1,4 +1,4 @@
-# Journal Entries: Darstellungsmöglichkeiten (Stand 1.15.0)
+﻿# Journal Entries: Darstellungsmöglichkeiten (Stand 1.15.0)
 
 Ausgewertet 2026-11-09 aus Vanilla `common/journal_entries/` (184 Dateien), `journal_entries.md`, `scripted_buttons.md`, `scripted_progress_bars.md`, `gui/journal_entry.gui`, `gui/journal.gui`, `gui/outliner_ongoing_types.gui` und der Script-Doku. Zahlen in Klammern = Häufigkeit in Vanilla; was VA davon nutzt, steht in Abschnitt 8.
 
@@ -75,9 +75,9 @@ Outliner zeigt nur die Zahl möglicher Buttons, nicht die Buttons selbst.
 
 ## 5. Script-Balken (`common/scripted_progress_bars/`)
 
-- Fertige Looks: `default = yes` (blau), `default_green`, `default_bad` (rot).
+- Fertige Looks: `default = yes` (blau), `default_green`, `default_bad` (rot), in VA nicht nutzen (siehe Texte unten).
 - Eigener Look (16): `progress_texture`, `background_texture`, `glow_texture`, `glow_line_texture` aus `gfx/interface/progressbar/progressbar_<farbe>*.dds` (`default`, `gold`, `green`, `bad`, `white`), `color = { r g b a }` tönt alles (mit `progressbar_white`), `marker = yes` (Schieber „zwischen zwei Polen“, 12), `left_icon`/`right_icon` (nur im Panel; Vorbilder `tokugawa_marker`, `qing_dynasty_marker`, `greatgame_lion/bear_marker`, `twospains_*_marker`).
-- Texte: `desc` links, `second_desc` rechts im Balken (14).
+- Texte: `desc` links, `second_desc` rechts im Balken (14). Nur eine kurze Zeile mit Wert (Vanilla: „Orleanists: x %“), Erklärungen in den JE-Text. Fertige Looks (`default*`) sind 30 px hoch und kleben bei mehreren Balken aneinander (`spacing = 2`); eigener Texturen-Look läuft über `IsDynamic` im 45 px hohen Widget und hat Abstand. VA nutzt seit 2026-12-08 nur den Texturen-Look.
 - `is_inverted = yes`: Ziel ist, den Wert niedrig zu halten.
 - `min_value`/`max_value` dürfen Script-Werte sein.
 - **`progress_condition` statt `if`** in `weekly/monthly/yearly_progress`: erscheint in der aufklappbaren Vorwärts/Rückwärts-Liste mit Haken bzw. leerem Kästchen, auch wenn nicht erfüllt → zeigt dem Spieler, was fehlt. Nur mit `desc`. Kein `format =` darin.
@@ -102,7 +102,7 @@ Screenshots nach `.claude/screenshots/je/` legen, dann Abschnitt 2 bestätigen b
 
 ## 8. Was VA heute nutzt
 
-Ohne Erde-Hüllen nutzt VA: `icon`, `group`, `scripted_button` (17), `scripted_progress_bar` (8), `status_desc` (4), `timeout` (4), `weight` (7), Pinning (6), Farbe nur `gold_positive`. **Ungenutzt:** eigene Kopf-Keys und Ausgangsfarben, `event_outcome_*_desc`, `progress_condition`, eigene Balken-Looks/Marker/Icons, Button-`icon`/`cost`/`autocomplete`, `progressbar`/`current_value`, `scaling_modifiers_while_active`, Karten-Modus, `is_shown_in_lobby`, themed Gruppen mit Illustration, Widgets.
+Ohne Erde-Hüllen nutzt VA: `icon`, `group`, `scripted_button` (17), `scripted_progress_bar` (8), `status_desc` (4), `timeout` (4), `weight` (7), Pinning (6), Farbe nur `gold_positive`, `progress_condition` und Schalter-`cooldown` seit VA-077 (`va_gilneas_faction_*`). **Ungenutzt:** eigene Kopf-Keys und Ausgangsfarben, `event_outcome_*_desc`, eigene Balken-Looks/Marker/Icons, Button-`icon`/`cost`/`autocomplete`, `progressbar`/`current_value`, `scaling_modifiers_while_active`, Karten-Modus, `is_shown_in_lobby`, themed Gruppen mit Illustration, Widgets.
 
 ## 9. Abweichungen der Vanilla-Doku
 

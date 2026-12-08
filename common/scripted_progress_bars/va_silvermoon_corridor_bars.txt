@@ -5,7 +5,10 @@ va_silvermoon_corridor_bar = {
 	name = "va_silvermoon_corridor_bar"
 	desc = "va_silvermoon_corridor_bar_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {

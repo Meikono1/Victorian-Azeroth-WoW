@@ -137,8 +137,8 @@ names_v = read_names(van_game / "localization/english")
 names_m = read_names(repo / "localization")
 names_m = {**names_v, **names_m}
 
-qt = {"SILVERMOON", "TRANQUILLIEN", "DEATHHOLME", "WRETCHED_BLOODELFES", "AMANI_TRIBE", "SHADOWPINE_TRIBE",
-      "MOSSFLAYER_TROLLS", "DARNASSUS_OUTPOST_EK", "GRIMSCALE_MURLOCS", "HIGHVALE_HIGHELFES"}
+qt = {"SILVERMOON", "TRANQUILLIEN", "DEATHHOLME", "WRETCHED_BLOOD_ELVES", "AMANI_TRIBE", "SHADOWPINE_TRIBE",
+      "MOSSFLAYER_TROLLS", "DARNASSUS_OUTPOST_EK", "GRIMSCALE_MURLOCS", "HIGHVALE_HIGH_ELVES"}
 
 doc = [
     "# Bevölkerung zum Spielstart: Vanilla gegen Victorian Azeroth",

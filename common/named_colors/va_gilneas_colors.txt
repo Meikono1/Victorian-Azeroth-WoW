@@ -1,0 +1,6 @@
+﻿# Kartenfarben für je_gilneas_curse (VA-076). Vorbild: Vanilla 01_journal_entry_map_colors.txt.
+colors = {
+	va_gilneas_curse_overrun_red = hsv360{ 357 80 55 }
+	va_gilneas_curse_front_orange = hsv360{ 28 85 90 }
+	va_gilneas_curse_clean_grey = hsv360{ 210 10 60 }
+}

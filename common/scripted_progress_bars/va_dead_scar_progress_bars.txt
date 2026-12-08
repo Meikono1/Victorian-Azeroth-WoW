@@ -6,7 +6,10 @@ va_dead_scar_bar_sunwell_plateau = {
 	name = "va_dead_scar_bar_sunwell_plateau"
 	desc = "va_dead_scar_bar_sunwell_plateau_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {
@@ -52,7 +55,10 @@ va_dead_scar_bar_ruins_of_silvermoon = {
 	name = "va_dead_scar_bar_ruins_of_silvermoon"
 	desc = "va_dead_scar_bar_ruins_of_silvermoon_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {
@@ -98,7 +104,10 @@ va_dead_scar_bar_west_sanctum = {
 	name = "va_dead_scar_bar_west_sanctum"
 	desc = "va_dead_scar_bar_west_sanctum_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {
@@ -144,7 +153,10 @@ va_dead_scar_bar_east_sanctum = {
 	name = "va_dead_scar_bar_east_sanctum"
 	desc = "va_dead_scar_bar_east_sanctum_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {
@@ -190,7 +202,10 @@ va_dead_scar_bar_tranquillien = {
 	name = "va_dead_scar_bar_tranquillien"
 	desc = "va_dead_scar_bar_tranquillien_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {

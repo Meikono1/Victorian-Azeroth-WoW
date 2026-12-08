@@ -19,7 +19,7 @@
   va_amani_mossflayer_peace_tt: "We are not at war with da Mossflayer"
   va_amani_mossflayer_cooldown_tt: "A year has passed since our last envoys"
   va_amani_shadowpine_bar: "Shadowpine Oaths"
-  va_amani_shadowpine_bar_desc: "How many Shadowpine chieftains have sworn to Zul'jin. At 36 the Shadowpine join our realm."
+  va_amani_shadowpine_bar_desc: "Shadowpine Oaths: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]#! / 36"
   va_amani_shadowpine_bar_progress_desc: "Chieftains swearing their oaths"
   va_amani_shadowpine_bar_stalled_desc: "At war: no chieftain leaves his village"
 
@@ -42,7 +42,7 @@
   va_amani_not_bankrupt_tt: "We are not bankrupt"
   va_amani_loa_wrath_up_tt: "Da wrath of the Loa grows... But da Power of Loa belongs to Amani!"
   va_amani_loa_bar: "Ritual Preparations"
-  va_amani_loa_bar_desc: "Progress of the current ritual. At 24 Malacrass is ready and we must decide the fate of the Loa."
+  va_amani_loa_bar_desc: "Ritual Preparations: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]#! / 24"
   va_amani_loa_bar_progress_desc: "Malacrass prepares the ritual"
   va_amani_loa_bar_stalled_desc: "At war: the ritual rests"
 

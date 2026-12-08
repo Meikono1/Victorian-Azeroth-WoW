@@ -1,0 +1,148 @@
+﻿# Wiederkehrende Events der Fraktionen in Gilneas: Bauernklagen, Adelsforderungen, Hofintrigen (VA-077).
+# Vorbild: Vanilla french_pretenders_pulse (events/french_pretenders_pulse.txt, random_events aus je_divided_monarchists), Hausstil va_amani_events.txt.
+# Ausgelöst vom Monatspuls in je_gilneas_factions (va_gilneas_factions.txt). Werte sind Vorschläge.
+namespace = gilneas_faction_events
+
+# Bauernklagen: Northgate-Bauern bringen eine Klage vor
+gilneas_faction_events.1 = {
+	type = country_event
+
+	title = gilneas_faction_events.1.t
+	desc = gilneas_faction_events.1.d
+	flavor = gilneas_faction_events.1.f
+
+	event_image = {
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "europenorthamerica_rich_and_poor"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_protest.dds"
+
+	duration = 3
+
+	cooldown = { months = 24 }
+
+	trigger = {
+		has_journal_entry = je_gilneas_factions
+	}
+
+	# Anhören: Crowleys Leute fassen Mut, die Krone wirkt nachgiebig
+	option = {
+		name = gilneas_faction_events.1.a
+		default_option = yes
+		va_gilneas_faction_progress_effect = { FACTION = crowley CHANGE = plus_10 VALUE = 10 }
+		va_gilneas_faction_progress_effect = { FACTION = greymane CHANGE = minus_5 VALUE = -5 }
+		ai_chance = {
+			base = 40
+		}
+	}
+
+	# An Stoneward erinnern: Godfrey nickt zufrieden
+	option = {
+		name = gilneas_faction_events.1.b
+		va_gilneas_faction_progress_effect = { FACTION = crowley CHANGE = minus_5 VALUE = -5 }
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = plus_5 VALUE = 5 }
+		ai_chance = {
+			base = 60
+		}
+	}
+}
+
+# Adelsforderungen: Die Lords verlangen härtere Maßnahmen
+gilneas_faction_events.2 = {
+	type = country_event
+
+	title = gilneas_faction_events.2.t
+	desc = gilneas_faction_events.2.d
+	flavor = gilneas_faction_events.2.f
+
+	event_image = {
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "europenorthamerica_capitalists_meeting"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_scales.dds"
+
+	duration = 3
+
+	cooldown = { months = 24 }
+
+	trigger = {
+		has_journal_entry = je_gilneas_factions
+	}
+
+	# Nachgeben: Godfrey gewinnt, die Angst wächst
+	option = {
+		name = gilneas_faction_events.2.a
+		default_option = yes
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = plus_10 VALUE = 10 }
+		va_gilneas_paranoia_change_effect = { CHANGE = plus_5 VALUE = 5 }
+		ai_chance = {
+			base = 50
+		}
+	}
+
+	# Ablehnen: Die Krone behauptet sich, der Adel grollt
+	option = {
+		name = gilneas_faction_events.2.b
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = minus_5 VALUE = -5 }
+		va_gilneas_faction_progress_effect = { FACTION = greymane CHANGE = plus_5 VALUE = 5 }
+		ig:ig_landowners ?= {
+			add_modifier = { name = va_gilneas_decree_snub months = 12 }
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+}
+
+# Hofintrigen: Godfreys Leute flüstern bei Hof, der König sei schwach
+gilneas_faction_events.3 = {
+	type = country_event
+
+	title = gilneas_faction_events.3.t
+	desc = gilneas_faction_events.3.d
+	flavor = gilneas_faction_events.3.f
+
+	event_image = {
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "votp_conspiring"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	duration = 3
+
+	cooldown = { months = 24 }
+
+	trigger = {
+		has_journal_entry = je_gilneas_factions
+		ruler ?= { has_template = genn_greymane }
+	}
+
+	# Öffentlich zurechtweisen
+	option = {
+		name = gilneas_faction_events.3.a
+		default_option = yes
+		va_gilneas_faction_progress_effect = { FACTION = greymane CHANGE = plus_5 VALUE = 5 }
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = minus_5 VALUE = -5 }
+		ig:ig_landowners ?= {
+			add_modifier = { name = va_gilneas_decree_snub months = 12 }
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+
+	# Gewähren lassen
+	option = {
+		name = gilneas_faction_events.3.b
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = plus_5 VALUE = 5 }
+		ai_chance = {
+			base = 50
+		}
+	}
+}

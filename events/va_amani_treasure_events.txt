@@ -11,12 +11,12 @@ amani_treasure_events.1 = {
 	flavor = amani_treasure_events.1.f
 
 	event_image = {
-		video = "middleeast_jungle_expedition" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "middleeast_jungle_expedition"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_skull.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_skull.dds"
 
 	duration = 3
 
@@ -50,12 +50,12 @@ amani_treasure_events.2 = {
 	flavor = amani_treasure_events.2.f
 
 	event_image = {
-		video = "africa_diplomats_negotiating" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "africa_diplomats_negotiating"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_trade.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_trade.dds"
 
 	duration = 3
 
@@ -97,12 +97,12 @@ amani_treasure_events.3 = {
 	flavor = amani_treasure_events.3.f
 
 	event_image = {
-		video = "unspecific_vandalized_storefront" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "unspecific_vandalized_storefront"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_skull.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_skull.dds"
 
 	duration = 3
 

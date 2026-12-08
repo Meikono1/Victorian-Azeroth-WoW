@@ -49,7 +49,7 @@ _SUED_EK = {
     "NESINGWARY_EXPEDITION": {"all": 0.8, "building_livestock_ranch": 1.5},
     # Gnolle, Oger, Worgen: Stämme und Banden, wenig Wirtschaft
     "RIVERPAW_PACK": {"all": 0.6},
-    "REDGRIDGE_PACK": {"all": 0.6},
+    "REDRIDGE_PACK": {"all": 0.6},
     "SPLINTERFIST_CLAN": {"all": 0.6},
     "MOSHOGG_OGRE": {"all": 0.6},
     "DREADMAUL_OGRES": {"all": 0.6, "mines": 1.2},
@@ -60,7 +60,7 @@ _SUED_EK = {
     # Wasservölker: Fisch statt Acker
     "BLOODSAIL_PIRATES": {"all": 0.8, "fish": 1.8, "food": 0.6},
     "BLOODWASH_NAGA": {"all": 0.6, "fish": 2.0, "food": 0.5},
-    "STRANGLETHRON_NAGA": {"all": 0.6, "fish": 2.0, "food": 0.5},
+    "STRANGLETHORN_NAGA": {"all": 0.6, "fish": 2.0, "food": 0.5},
     "MARSHFIN_MURLOC": {"all": 0.5, "fish": 2.5, "food": 0.3},
     "MURKGILL_TRIBE": {"all": 0.5, "fish": 2.5, "food": 0.3},
 }
@@ -72,7 +72,7 @@ _ZENTRAL_KALIMDOR = {
     # Tauren: Hirtenvolk der Ebenen, achten die Erde (wenig Bergbau)
     "THUNDERBLUFF": {"all": 1.2, "building_livestock_ranch": 1.6, "mines": 0.5, "wood": 0.8},
     "CLIFFWALKER": {"all": 0.8, "building_livestock_ranch": 1.4, "mines": 0.6},
-    "GRIMMTOTEM": {"all": 0.7, "building_livestock_ranch": 1.3},
+    "GRIMTOTEM": {"all": 0.7, "building_livestock_ranch": 1.3},
     "BLACKHOOF": {"all": 0.7, "building_livestock_ranch": 1.3},
     "DIREHORN": {"all": 0.7, "building_livestock_ranch": 1.3},
     # Allianz-Hafenstadt der Kul Tiraner unter Jaina
@@ -95,7 +95,7 @@ _ZENTRAL_KALIMDOR = {
     "SLUDGEWERKS": {"all": 0.8, "food": 0.6, "mines": 1.5, "plantation": 0.5},
     "FRAZZLECRAZ": {"all": 0.7, "mines": 1.5, "food": 0.6},
     # Zwerge von Bael Modan (Minen über den Kulturfaktor)
-    "BEAL_DUN": {"all": 0.8},
+    "BAEL_DUN": {"all": 0.8},
     # Zentauren: Nomaden, Herden statt Äcker
     "MAROUDINE": {"all": 0.6, "building_livestock_ranch": 1.5},
     "GELKIS": {"all": 0.6, "building_livestock_ranch": 1.5},
@@ -106,7 +106,7 @@ _ZENTRAL_KALIMDOR = {
     "RAZORMANE": {"all": 0.6},
     "PALEMANE_GNOLL": {"all": 0.6},
     "BOULDERSLIDE_KOBOLD": {"all": 0.5, "mines": 1.5},
-    "WITCHWING_HARPIE": {"all": 0.4},
+    "WITCHWING_HARPIES": {"all": 0.4},
     "DUSTWIND_HARPY": {"all": 0.4},
     "WINDFURY_HARPY": {"all": 0.4},
     "HATEFURY_SATYRS": {"all": 0.4},

@@ -34,7 +34,7 @@ building_leyline_tap = {
 # Vorbild: Vanilla building_coal_mine (03_mines.txt, ownership_type), nicht baubar wie building_va_scar_ward.
 building_va_disenchantment = {
 	building_group = bg_va_disenchantment
-	icon = "gfx/interface/icons/building_icons/va_ley_line_tap.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/building_icons/va_ley_line_tap.dds"
 	city_type = city
 	residence_points_per_level = 0 # wie building_va_dead_scar
 	levels_per_mesh = 1

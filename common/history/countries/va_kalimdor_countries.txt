@@ -4,7 +4,7 @@
 		effect_starting_politics_traditional = yes
 	}
 
-	c:BEAL_DUN ?= {
+	c:BAEL_DUN ?= {
 		effect_starting_politics_reactionary = yes
 		effect_starting_politics_traditional = yes
 		# VA-014: Startgesetz, auf das das Spiel sonst selbst zurückfällt (error.log 03.11.)
@@ -236,7 +236,7 @@
 		effect_starting_politics_traditional = yes
 	}
 
-	c:GRIMMTOTEM ?= {
+	c:GRIMTOTEM ?= {
 		effect_starting_technology_tier_4_tech = yes
 		effect_starting_politics_traditional = yes
 	}
@@ -366,7 +366,7 @@
 		effect_starting_politics_traditional = yes
 	}
 
-	c:NESSTLEWOOD_OWLKIN ?= {
+	c:NESTLEWOOD_OWLKIN ?= {
 		effect_starting_technology_tier_4_tech = yes
 		effect_starting_politics_traditional = yes
 	}
@@ -462,7 +462,7 @@
 		effect_starting_politics_traditional = yes
 	}
 
-	c:SOUTHSEE_FREEBOOTERS ?= {
+	c:SOUTHSEA_FREEBOOTERS ?= {
 		effect_starting_technology_tier_4_tech = yes
 		effect_starting_politics_traditional = yes
 	}
@@ -582,7 +582,7 @@
 		effect_starting_politics_traditional = yes
 	}
 
-	c:WITCHWING_HARPIE ?= {
+	c:WITCHWING_HARPIES ?= {
 		effect_starting_technology_tier_4_tech = yes
 		effect_starting_politics_traditional = yes
 	}

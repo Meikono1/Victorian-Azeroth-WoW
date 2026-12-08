@@ -4,7 +4,7 @@
 
 # Ziel 1: Die Stämme sammeln. Shadowpine (Marionette) eingliedern, Mossflayer unterwerfen.
 je_amani_tribes = {
-	icon = "gfx/interface/icons/event_icons/waving_flag.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/waving_flag.dds"
 
 	group = je_group_historical_content
 
@@ -106,7 +106,7 @@ je_amani_tribes = {
 
 # Ziel 2: Malacrass und die Loa. Vier Rituale nacheinander, je Loa die Wahl binden oder ehren (amani_loa_events.1–4).
 je_amani_loa = {
-	icon = "gfx/interface/icons/event_icons/event_fire.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_fire.dds"
 
 	group = je_group_historical_content
 
@@ -188,7 +188,7 @@ je_amani_loa = {
 # Ziel 3: Die Belagerung. Gegenstück zu je_silvermoon_zul_aman.
 # V1: va_amani_besieged gilt, solange das JE läuft; die Abfrage von Silvermoons Eindämmung folgt mit dem Umbau von je_silvermoon_zul_aman.
 je_amani_siege = {
-	icon = "gfx/interface/icons/event_icons/event_military.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_military.dds"
 
 	group = je_group_historical_content
 
@@ -274,7 +274,7 @@ je_amani_siege = {
 # Dach-Ziel: Das Amani-Reich wiederherstellen. Fasst die drei Ziele zusammen.
 # Die Variable va_amani_empire_restored schaltet das Formable AMANI_EMPIRE frei (common/country_formation/va_formable_countries.txt, VA-017).
 je_amani_empire = {
-	icon = "gfx/interface/icons/event_icons/event_map.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_map.dds"
 
 	group = je_group_historical_content
 
@@ -332,7 +332,7 @@ je_amani_empire = {
 
 # Nach der Reichsgründung: Rache an Quel'Thalas. Ansprüche auf die Ghostlands, Ziel Tranquillien und Suncrown Village.
 je_amani_vengeance = {
-	icon = "gfx/interface/icons/event_icons/event_skull.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_skull.dds"
 
 	group = je_group_historical_content
 

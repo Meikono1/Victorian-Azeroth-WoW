@@ -9,7 +9,7 @@
 	capital = STATE_TEMPLE_OF_AHN_QIRAJ
 }
 
-BEAL_DUN = {
+BAEL_DUN = {
 	color = { 165 111 63 }
 	
 	country_type = recognized
@@ -504,7 +504,7 @@ GREYMIST_MURLOC = {
 	capital = STATE_SHATTERSPEAR_WAR_CAMP
 }
 
-GRIMMTOTEM = {
+GRIMTOTEM = {
 	color = { 131 71 245 }
 	
 	country_type = recognized
@@ -779,7 +779,7 @@ NAZZIVUS = {
 	capital = STATE_NAZZIVIAN
 }
 
-NESSTLEWOOD_OWLKIN = {
+NESTLEWOOD_OWLKIN = {
 	color = { 141 81 21 }
 	
 	country_type = recognized
@@ -988,7 +988,7 @@ SLUDGEWERKS = {
 	capital = STATE_SLUDGEWERKS
 }
 
-SOUTHSEE_FREEBOOTERS = {
+SOUTHSEA_FREEBOOTERS = {
 	color = { 52 228 159 }
 	
 	country_type = recognized
@@ -1252,7 +1252,7 @@ WINTERFALL_WILD = {
 	capital = STATE_MAZTHORIL
 }
 
-WITCHWING_HARPIE = {
+WITCHWING_HARPIES = {
 	color = { 136 207 117 }
 	
 	country_type = recognized

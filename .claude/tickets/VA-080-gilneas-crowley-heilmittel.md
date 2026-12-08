@@ -16,6 +16,7 @@ Teil des Sammeltickets VA-007 (Gilneas). Ablauf und Entscheidungen: [../ablauf/g
 ## Offen
 
 - Zahlen beim Scripten festlegen. Braucht VA-076 bis VA-078.
+- Freilassung: Crowley existiert zum Start nicht (Kono 2026-11-15, VA-075). Hier `create_character = { template = va_gil_darius_crowley }` bei Gilneas, Variable `va_gilneas_crowley_imprisoned` und Modifier `va_gilneas_northgate_grudge` an `ig_rural_folk` entfernen.
 
 ## Notizen
 

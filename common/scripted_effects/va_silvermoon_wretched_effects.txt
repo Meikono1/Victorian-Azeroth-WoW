@@ -5,14 +5,14 @@
 # Country-Scope (Silvermoon), Schalter "Eingliedern": sofort, Folgen nach Sucht-Stufe im on_complete.
 # Wretched-Land an der State-Region markieren, damit die Sucht-Folgen nach dem Zusammenlegen der States wissen, wohin.
 va_silvermoon_wretched_absorb_effect = {
-	c:WRETCHED_BLOODELFES = {
+	c:WRETCHED_BLOOD_ELVES = {
 		every_scope_state = {
 			state_region = { set_variable = { name = va_wretched_homeland } }
 		}
 	}
 	va_silvermoon_wretched_store_level_effect = yes
 	va_silvermoon_wretched_stop_healing_effect = yes
-	annex_with_incorporation = c:WRETCHED_BLOODELFES
+	annex_with_incorporation = c:WRETCHED_BLOOD_ELVES
 	set_variable = { name = va_wretched_united }
 	set_variable = { name = va_wretched_absorbed }
 }
@@ -20,7 +20,7 @@ va_silvermoon_wretched_absorb_effect = {
 # Country-Scope (Silvermoon), Heilbalken voll: Vereinigung ohne Folgen.
 va_silvermoon_wretched_heal_complete_effect = {
 	va_silvermoon_wretched_stop_healing_effect = yes
-	annex_with_incorporation = c:WRETCHED_BLOODELFES
+	annex_with_incorporation = c:WRETCHED_BLOOD_ELVES
 	set_variable = { name = va_wretched_united }
 	add_modifier = {
 		name = va_silvermoon_wretched_restored
@@ -174,11 +174,11 @@ va_silvermoon_wretched_addicts_aftermath_effect = {
 va_silvermoon_wretched_store_level_effect = {
 	if = {
 		limit = {
-			c:WRETCHED_BLOODELFES ?= { has_variable = va_wretched_addiction_level }
+			c:WRETCHED_BLOOD_ELVES ?= { has_variable = va_wretched_addiction_level }
 		}
 		set_variable = {
 			name = va_wretched_last_level
-			value = c:WRETCHED_BLOODELFES.var:va_wretched_addiction_level
+			value = c:WRETCHED_BLOOD_ELVES.var:va_wretched_addiction_level
 		}
 	}
 	else_if = {
@@ -190,7 +190,7 @@ va_silvermoon_wretched_store_level_effect = {
 # Country-Scope aus je_silvermoon_wretched (immediate): Ansprüche auf das Wretched-Land (Phase 2c, wie je_silvermoon_deathholme)
 # und die State-Regionen der Wretched als Heimat markieren (für die Folgen nach Eroberung oder Eingliedern).
 va_silvermoon_wretched_start_effect = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		every_scope_state = {
 			state_region = {
 				set_variable = { name = va_wretched_homeland }
@@ -205,14 +205,14 @@ va_silvermoon_wretched_war_effect = {
 	if = {
 		limit = {
 			NOT = { has_modifier = va_silvermoon_kinslaying_war }
-			c:WRETCHED_BLOODELFES ?= { has_war_with = ROOT }
+			c:WRETCHED_BLOOD_ELVES ?= { has_war_with = ROOT }
 		}
 		add_modifier = { name = va_silvermoon_kinslaying_war }
 	}
 	else_if = {
 		limit = {
 			has_modifier = va_silvermoon_kinslaying_war
-			NOT = { c:WRETCHED_BLOODELFES ?= { has_war_with = ROOT } }
+			NOT = { c:WRETCHED_BLOOD_ELVES ?= { has_war_with = ROOT } }
 		}
 		remove_modifier = va_silvermoon_kinslaying_war
 	}
@@ -223,7 +223,7 @@ va_silvermoon_wretched_war_effect = {
 va_silvermoon_wretched_raid_effect = {
 	if = {
 		limit = {
-			exists = c:WRETCHED_BLOODELFES
+			exists = c:WRETCHED_BLOOD_ELVES
 			NOT = { va_silvermoon_wretched_partner_trigger = yes }
 			NOT = { has_variable = va_wretched_raid_cooldown }
 			je:je_silvermoon_wretched ?= { "scripted_bar_progress(va_silvermoon_wretched_threat_bar)" >= 50 }
@@ -340,11 +340,11 @@ va_silvermoon_wretched_conquered_effect = {
 va_silvermoon_wretched_frenzy_effect = {
 	if = {
 		limit = {
-			exists = c:WRETCHED_BLOODELFES
+			exists = c:WRETCHED_BLOOD_ELVES
 			NOT = { va_silvermoon_wretched_partner_trigger = yes }
 			NOT = { has_variable = va_wretched_frenzy_cooldown }
-			NOT = { c:WRETCHED_BLOODELFES = { has_war_with = ROOT } }
-			c:WRETCHED_BLOODELFES = { is_diplomatic_play_committed_participant = no }
+			NOT = { c:WRETCHED_BLOOD_ELVES = { has_war_with = ROOT } }
+			c:WRETCHED_BLOOD_ELVES = { is_diplomatic_play_committed_participant = no }
 			je:je_silvermoon_wretched ?= { "scripted_bar_progress(va_silvermoon_wretched_threat_bar)" >= 100 }
 			any_scope_state = { va_silvermoon_wretched_frenzy_target_trigger = yes }
 		}
@@ -354,7 +354,7 @@ va_silvermoon_wretched_frenzy_effect = {
 		}
 		set_variable = { name = va_wretched_frenzy_cooldown years = 5 }
 		je:je_silvermoon_wretched ?= { add_progress = { value = -30 name = va_silvermoon_wretched_threat_bar } }
-		c:WRETCHED_BLOODELFES = {
+		c:WRETCHED_BLOOD_ELVES = {
 			add_modifier = { name = va_wretched_frenzy_1 months = 6 }
 			add_modifier = { name = va_wretched_frenzy_2 months = 12 }
 			add_modifier = { name = va_wretched_frenzy_3 months = 24 }

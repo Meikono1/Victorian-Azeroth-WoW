@@ -29,7 +29,7 @@
   je_silvermoon_corridor_status_war: "The operation stalls while we are at war."
   va_silvermoon_corridor_open_tt: "A land route links Silvermoon with Tranquillien"
   va_silvermoon_corridor_bar: "Logistics Operation"
-  va_silvermoon_corridor_bar_desc: "Months of work on the current stage. At 18 the stretch is secured."
+  va_silvermoon_corridor_bar_desc: "Logistics Operation: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]#! / 18 months"
   va_silvermoon_corridor_bar_progress_desc: "Operation underway"
   va_silvermoon_corridor_bar_stalled_desc: "#negative_value Stalled: we are at war#!"
   va_silvermoon_corridor_start_button: "Launch Logistics Operation"

@@ -82,7 +82,7 @@
 		}
 	}
 	s:STATE_MALAKA_JIN = {
-		region_state:GRIMMTOTEM = {
+		region_state:GRIMTOTEM = {
 			create_pop = {
 				culture = tauren
 				size = 1000000
@@ -96,7 +96,7 @@
 				size = 500000
 			}
 		}
-		region_state:WITCHWING_HARPIE = {
+		region_state:WITCHWING_HARPIES = {
 			create_pop = {
 				culture = harpy
 				size = 500000
@@ -346,7 +346,7 @@
 		}
 	}
 	s:STATE_STONETALON_PASS = {
-		region_state:GRIMMTOTEM = {
+		region_state:GRIMTOTEM = {
 			create_pop = {
 				culture = tauren
 				size = 330000
@@ -514,7 +514,7 @@
 		}
 	}
 	s:STATE_BAEL_MODAN = {
-		region_state:BEAL_DUN = {
+		region_state:BAEL_DUN = {
 			create_pop = {
 				culture = bronzebeard
 				size = 1000000

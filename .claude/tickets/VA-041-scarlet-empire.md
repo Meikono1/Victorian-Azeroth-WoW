@@ -73,6 +73,7 @@ Vic3 erobert normalerweise ganze State-Teile, nicht einzelne Provinzen. Möglich
 - Whitemane kolonisiert Stratholme. **Waffenlieferungen beschleunigen die Kolonisierung** (Modifier auf das Koloniewachstum, Namen in `docs\modifiers.log` prüfen).
 - **Hält Balnazzar 80 % von Stratholme, entsteht die Crimson League** (neues Land, Tag z. B. `CRIMSON_LEAGUE`). Sie besiedelt selbstständig weiter.
 - Während der Besiedelung schickt er dem Spieler immer wieder Ratschläge und Gegenstände, die die Scarlet Crusade verderben (Event-Kette mit verlockenden Optionen und versteckten Folgen). Der Spieler merkt das und muss entscheiden, ob er selbst besiedelt, ohne dass die Crimson League entsteht. **Wird noch ausgearbeitet.**
+- **Sperre nötig (Regel `CLAUDE.md`, Kono 2026-11-30):** Ohne Sperre kolonisieren alle Mächte Stratholme schon zu Spielbeginn. State-Trait mit `required_techs_for_colonization` und Fremden-Malus, für Scarlet z. B. Heimat oder ein Modifier, der den Malus aufhebt. Vorbild `state_trait_severe_malaria`, Mechanik im Skill `va-karte`. Gilt schon für den jetzigen Startstand.
 - Die 80 % sind als Anteil der Provinzen bzw. des Koloniefortschritts gedacht. Wie man das misst, an Vanilla prüfen (Koloniefortschritt, Provinzanzahl im State-Teil).
 
 **Lordaeron (Ziel `je_scarlet_empire`):**

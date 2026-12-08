@@ -1,7 +1,7 @@
 ﻿POWER_BLOCS = {
-	c:ILLIDARY = {
+	c:ILLIDARI = {
 		create_power_bloc = {
-			name = ILLIDARY_FORCES
+			name = ILLIDARI_FORCES
 
 			map_color = { 58 229 71 }
 
@@ -12,7 +12,7 @@
 			member = c:COILSCAR_POINT
 			member = c:DRAGONMAW_CLAN
 			member = c:ECLIPSE_POINT
-			member = c:ILLIDARY_POINT
+			member = c:ILLIDARI_POINT
 			member = c:SUNFURY
 			member = c:COILFANG_TRIBE
 

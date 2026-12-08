@@ -46,12 +46,12 @@
 				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
-		region_state:BLUEGILL_MORLOCS={
+		region_state:BLUEGILL_MURLOCS={
 			create_building={
 				building="building_rice_farm"
 				add_ownership={
 					country={
-						country="c:BLUEGILL_MORLOCS"
+						country="c:BLUEGILL_MURLOCS"
 						levels=1
 					}
 				}
@@ -62,7 +62,7 @@
 				building="building_tea_plantation"
 				add_ownership={
 					country={
-						country="c:BLUEGILL_MORLOCS"
+						country="c:BLUEGILL_MURLOCS"
 						levels=1
 					}
 				}
@@ -73,7 +73,7 @@
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:BLUEGILL_MORLOCS"
+						country="c:BLUEGILL_MURLOCS"
 						levels=1
 					}
 				}
@@ -84,7 +84,7 @@
 				building="building_trade_center"
 				add_ownership={
 					country={
-						country="c:BLUEGILL_MORLOCS"
+						country="c:BLUEGILL_MURLOCS"
 						levels=1
 					}
 				}
@@ -95,7 +95,7 @@
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:BLUEGILL_MORLOCS"
+						country="c:BLUEGILL_MURLOCS"
 						levels=1
 					}
 				}
@@ -481,12 +481,12 @@
 		}
 	}
 	s:STATE_VERMILLION_REDOUBT = {
-		region_state:VERMILLON_DRAGONFLIGHT={
+		region_state:VERMILLION_DRAGONFLIGHT={
 			create_building={
 				building="building_wheat_farm"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -497,7 +497,7 @@
 				building="building_livestock_ranch"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -508,7 +508,7 @@
 				building="building_fishing_wharf"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -519,7 +519,7 @@
 				building="building_cotton_plantation"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -530,7 +530,7 @@
 				building="building_logging_camp"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -541,7 +541,7 @@
 				building="building_coal_mine"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -552,7 +552,7 @@
 				building="building_sulfur_mine"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -563,7 +563,7 @@
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -574,7 +574,7 @@
 				building="building_trade_center"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -585,7 +585,7 @@
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -1715,12 +1715,12 @@
 				activate_production_methods={ "pm_wooden_buildings" }
 			}
 		}
-		region_state:VERMILLON_DRAGONFLIGHT={
+		region_state:VERMILLION_DRAGONFLIGHT={
 			create_building={
 				building="building_wheat_farm"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -1731,7 +1731,7 @@
 				building="building_sugar_plantation"
 				add_ownership={
 					country={
-						country="c:VERMILLON_DRAGONFLIGHT"
+						country="c:VERMILLION_DRAGONFLIGHT"
 						levels=1
 					}
 				}
@@ -1848,12 +1848,12 @@
 				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
-		region_state:BLUEGILL_MORLOCS={
+		region_state:BLUEGILL_MURLOCS={
 			create_building={
 				building="building_rye_farm"
 				add_ownership={
 					country={
-						country="c:BLUEGILL_MORLOCS"
+						country="c:BLUEGILL_MURLOCS"
 						levels=1
 					}
 				}
@@ -3663,51 +3663,29 @@
 			}
 		}
 	}
-	s:STATE_VASHJ_IR = {
+	s:STATE_VASHJ_IR={
 		region_state:VASHJ_IR={
 			create_building={
-				building="building_rye_farm"
+				building="building_government_administration"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
-						levels=3
+						levels=8
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
+				activate_production_methods={ "pm_horizontal_drawer_cabinets" }
 			}
 			create_building={
-				building="building_livestock_ranch"
+				building="building_construction_sector"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
-						levels=1
+						levels=2
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+				activate_production_methods={ "pm_wooden_buildings" }
 			}
 			create_building={
 				building="building_port"
@@ -3725,40 +3703,14 @@
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
-						levels=10
+						levels=6
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
 			}
 			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=15
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_horizontal_drawer_cabinets" }
-			}
-			create_building={
-				building="building_construction_sector"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_wooden_buildings" }
-			}
-		}
-	}
-	s:STATE_IMMORTAL_COIL={
-		region_state:VASHJ_IR={
-			create_building={
-				building="building_rye_farm"
+				building="building_kelp_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3769,7 +3721,7 @@
 				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
-				building="building_livestock_ranch"
+				building="building_shellfish_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3777,7 +3729,55 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+				activate_production_methods={ "pm_open_beds_building_shellfish_farm" "pm_no_sea_silk_building_shellfish_farm" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					country={
+						country="c:VASHJ_IR"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_kelp_forest"
+				add_ownership={
+					country={
+						country="c:VASHJ_IR"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+		}
+	}
+	s:STATE_IMMORTAL_COIL={
+		region_state:VASHJ_IR={
+			create_building={
+				building="building_kelp_farm"
+				add_ownership={
+					country={
+						country="c:VASHJ_IR"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
+			}
+			create_building={
+				building="building_shellfish_farm"
+				add_ownership={
+					country={
+						country="c:VASHJ_IR"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_beds_building_shellfish_farm" "pm_no_sea_silk_building_shellfish_farm" }
 			}
 			create_building={
 				building="building_fishing_wharf"
@@ -3791,7 +3791,7 @@
 				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
 			}
 			create_building={
-				building="building_logging_camp"
+				building="building_kelp_forest"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3817,18 +3817,7 @@
 	s:STATE_SMUGGLERS_SCAR={
 		region_state:VASHJ_IR={
 			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
-			}
-			create_building={
-				building="building_livestock_ranch"
+				building="building_kelp_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3836,7 +3825,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_fishing_wharf"
@@ -3848,35 +3837,13 @@
 				}
 				reserves=1
 				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
 	}
 	s:STATE_GNAWS_BONEYARD={
 		region_state:VASHJ_IR={
 			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
-			}
-			create_building={
-				building="building_livestock_ranch"
+				building="building_kelp_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3884,7 +3851,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_fishing_wharf"
@@ -3896,24 +3863,13 @@
 				}
 				reserves=1
 				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
 	}
 	s:STATE_SHIMMERING_GROTTO={
 		region_state:VASHJ_IR={
 			create_building={
-				building="building_rye_farm"
+				building="building_kelp_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3924,7 +3880,7 @@
 				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
-				building="building_livestock_ranch"
+				building="building_shellfish_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3932,21 +3888,10 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+				activate_production_methods={ "pm_open_beds_building_shellfish_farm" "pm_no_sea_silk_building_shellfish_farm" }
 			}
 			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
+				building="building_kelp_forest"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3961,18 +3906,18 @@
 	s:STATE_NESPIRAH={
 		region_state:VASHJ_IR={
 			create_building={
-				building="building_rye_farm"
+				building="building_kelp_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
-						levels=3
+						levels=2
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
-				building="building_livestock_ranch"
+				building="building_shellfish_farm"
 				add_ownership={
 					country={
 						country="c:VASHJ_IR"
@@ -3980,7 +3925,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+				activate_production_methods={ "pm_open_beds_building_shellfish_farm" "pm_no_sea_silk_building_shellfish_farm" }
 			}
 			create_building={
 				building="building_fishing_wharf"
@@ -3992,257 +3937,54 @@
 				}
 				reserves=1
 				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
-			}
-		}
-	}
-	s:STATE_BIELARAN_RIDGE={
-		region_state:VASHJ_IR={
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
 	}
 	s:STATE_ABYSSAL_BREACH={
-		region_state:VASHJ_IR={
+		region_state:TIDAL_COURT={
 			create_building={
-				building="building_rye_farm"
+				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:VASHJ_IR"
-						levels=3
+						country="c:TIDAL_COURT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_horizontal_drawer_cabinets" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:TIDAL_COURT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_kelp_farm"
+				add_ownership={
+					country={
+						country="c:TIDAL_COURT"
+						levels=1
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
-			}
-			create_building={
 				building="building_fishing_wharf"
 				add_ownership={
 					country={
-						country="c:VASHJ_IR"
+						country="c:TIDAL_COURT"
 						levels=1
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
-			}
-		}
-	}
-	s:STATE_KORTHUNS_END={
-		region_state:VASHJ_IR={
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
-			}
-		}
-	}
-	s:STATE_L_GHOREK={
-		region_state:VASHJ_IR={
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
-			}
-		}
-	}
-	s:STATE_PROMONTORY_POINT={
-		region_state:VASHJ_IR={
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					country={
-						country="c:VASHJ_IR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
 	}

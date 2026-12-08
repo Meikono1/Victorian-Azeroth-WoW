@@ -184,3 +184,14 @@ language_nazja = {
 	type = language
 	trait_group = language_group_naga
 }
+
+# Vashj'ir (VA-084)
+language_makrura = {
+	type = language
+	trait_group = language_group_makrura
+}
+
+language_shath_yar = {
+	type = language
+	trait_group = language_group_old_gods
+}

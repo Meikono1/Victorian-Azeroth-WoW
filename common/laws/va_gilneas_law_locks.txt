@@ -1,0 +1,67 @@
+﻿# Gilneas: Solange va_law_greymane_wall gilt, sind Handelspolitik und Migration gesperrt (VA-075).
+# Vorbild: Vanilla law_sakoku sperrt die Migrationsgesetze per disallowing_laws (02_migration.txt);
+# hier per INJECT eines can_enact, weil keines der Gesetze bisher ein can_enact hat (Stand 1.15).
+# Bei einem Patch prüfen: Bekommt eines davon ein eigenes can_enact, gibt es einen Konflikt.
+
+INJECT:law_mercantilism = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}
+
+INJECT:law_protectionism = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}
+
+INJECT:law_free_trade = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}
+
+INJECT:law_isolationism = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}
+
+INJECT:law_canton_system = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}
+
+INJECT:law_no_migration_controls = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}
+
+INJECT:law_migration_controls = {
+	can_enact = {
+		custom_tooltip = {
+			text = va_greymane_wall_locked_tt
+			NOT = { has_law = law_type:va_law_greymane_wall }
+		}
+	}
+}

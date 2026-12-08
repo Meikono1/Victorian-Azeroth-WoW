@@ -1,0 +1,97 @@
+﻿# Gilneas: Der Worgen-Fluch breitet sich State für State aus, Paranoia als Status (VA-076).
+# Vorbild: Vanilla je_acw_reincorporate (00_acw_entries.txt, map_color/map_tooltip mit State als Root), Hausstil va_amani.txt (status_desc, Balken).
+# Ausgänge kommen mit den Wendepunkten (VA-077 bis VA-082); Fluch-Events mit VA-083.
+
+je_gilneas_curse = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_skull.dds"
+
+	group = je_group_historical_content
+
+	is_shown_in_lobby = {
+		c:GILNEAS ?= THIS
+	}
+
+	activation_description = {
+		always = yes
+	}
+
+	# Kommt über va_global_gilneas.txt; die Variable verhindert, dass es sich bei anderen Ländern selbst aktiviert
+	possible = {
+		has_variable = va_gilneas_curse_active
+	}
+
+	status_desc = {
+		first_valid = {
+			triggered_desc = {
+				desc = je_gilneas_curse_status_witch_hunt
+				trigger = { has_modifier = va_gilneas_paranoia_witch_hunt }
+			}
+			triggered_desc = {
+				desc = je_gilneas_curse_status_fear
+				trigger = { has_modifier = va_gilneas_paranoia_fear }
+			}
+			triggered_desc = {
+				desc = je_gilneas_curse_status_rumors
+				trigger = { always = yes }
+			}
+		}
+	}
+
+	scripted_progress_bar = va_gilneas_curse_bar
+	scripted_progress_bar = va_gilneas_paranoia_bar
+
+	on_monthly_pulse = {
+		effect = {
+			va_gilneas_curse_pulse_effect = yes
+		}
+	}
+
+	# Karten-Modus: Root ist der State
+	map_color = {
+		if = {
+			limit = {
+				state_region = { has_variable = va_gilneas_curse_overrun }
+			}
+			value = "va_gilneas_curse_overrun_red"
+		}
+		else_if = {
+			limit = {
+				state_region = { has_variable = va_gilneas_curse_front }
+			}
+			value = "va_gilneas_curse_front_orange"
+		}
+		else_if = {
+			limit = {
+				owner ?= { has_journal_entry = je_gilneas_curse }
+			}
+			value = "va_gilneas_curse_clean_grey"
+		}
+	}
+
+	map_tooltip = {
+		if = {
+			limit = {
+				state_region = { has_variable = va_gilneas_curse_overrun }
+			}
+			custom_tooltip_no_bullet = "je_gilneas_curse_state_overrun"
+		}
+		else_if = {
+			limit = {
+				state_region = { has_variable = va_gilneas_curse_front }
+			}
+			custom_tooltip_no_bullet = "je_gilneas_curse_state_front"
+		}
+		else_if = {
+			limit = {
+				owner ?= { has_journal_entry = je_gilneas_curse }
+			}
+			custom_tooltip_no_bullet = "je_gilneas_curse_state_clean"
+		}
+	}
+
+	# TODO: Ausgänge (Einigung, Ausrottung, Wildes Rudel, Mauerfall) mit VA-077 bis VA-082
+
+	weight = 4000
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

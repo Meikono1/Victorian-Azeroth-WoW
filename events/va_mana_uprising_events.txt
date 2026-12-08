@@ -11,12 +11,12 @@ mana_uprising_events.1 = {
 	flavor = mana_uprising_events.1.f
 
 	event_image = {
-		video = "europenorthamerica_rich_and_poor" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "europenorthamerica_rich_and_poor"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_protest.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_protest.dds"
 
 	duration = 3
 
@@ -65,17 +65,17 @@ mana_uprising_events.2 = {
 	flavor = mana_uprising_events.2.f
 
 	event_image = {
-		video = "europenorthamerica_political_extremism" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "europenorthamerica_political_extremism"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_fire.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_fire.dds"
 
 	duration = 3
 
 	trigger = {
-		NOT = { exists = c:WRETCHED_BLOODELFES }
+		NOT = { exists = c:WRETCHED_BLOOD_ELVES }
 		any_scope_state = { is_capital = no }
 	}
 
@@ -98,17 +98,17 @@ mana_uprising_events.3 = {
 	flavor = mana_uprising_events.3.f
 
 	event_image = {
-		video = "europenorthamerica_rich_and_poor" # TODO: eigenes Bild (VA-027)
+		# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: video = "europenorthamerica_rich_and_poor"
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
-	icon = "gfx/interface/icons/event_icons/event_protest.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_protest.dds"
 
 	duration = 3
 
 	trigger = {
-		exists = c:WRETCHED_BLOODELFES
+		exists = c:WRETCHED_BLOOD_ELVES
 	}
 
 	option = {
@@ -126,7 +126,7 @@ mana_uprising_events.3 = {
 				je:je_silvermoon_wretched ?= { add_progress = { value = 30 name = va_silvermoon_wretched_threat_bar } }
 			}
 		}
-		c:WRETCHED_BLOODELFES ?= {
+		c:WRETCHED_BLOOD_ELVES ?= {
 			if = {
 				limit = { has_variable = va_wretched_addiction_level }
 				va_wretched_addiction_up_effect = yes

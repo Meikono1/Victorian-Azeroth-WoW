@@ -90,5 +90,7 @@
  warmwater_murloc: "Warmwater Murlocs"
  wildhammer: "Wildhammer"
  zombie: "Walking Scourge"
-
-
+  # Vashj'ir (VA-084)
+  gilgoblin: "Gilgoblin (AI WRITTEN)"
+  makrura: "Makrura (AI WRITTEN)"
+  faceless: "Faceless (AI WRITTEN)"

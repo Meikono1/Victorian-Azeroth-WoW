@@ -40,7 +40,7 @@ LOC_FOLDERS = {
 # Erzeugte Hüllen, die nie im Spiel erscheinen (va_gen_earth_je_stubs.py): keine Loc nötig
 LOC_SKIP = {"va_earth_je_stubs.txt"}
 # Ordner ohne sinnvolle Doppel-Prüfung (Wurzelblöcke wie STATES/POPS, Listen statt Objekte)
-NO_DUP = ("common/history", "common/defines", "common/on_actions", "common/coat_of_arms")
+NO_DUP = ("common/history", "common/defines", "common/on_actions", "common/coat_of_arms", "common/named_colors")  # named_colors: jede Datei hat einen Block colors = { } (VA-076)
 REF = re.compile(r"\b(cu|c|s|rel):([A-Za-z_][A-Za-z0-9_]*)(\s*\?=)?")
 LOC_LINE = re.compile(r"^\s+([A-Za-z0-9_.\-']+):\d*\s*\"")
 EVENT_KEYS = re.compile(r"^\s*(?:title|desc|flavor|name)\s*=\s*\"?([A-Za-z0-9_.]+\.[A-Za-z0-9_]+)\"?\s*$", re.M)

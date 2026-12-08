@@ -1,0 +1,99 @@
+﻿# Je Fraktion ein Schalter im JE je_gilneas_factions (VA-077).
+# Vorbild: Vanilla french_monarchy_orleanist_button (00_scripted_buttons.txt), cooldown wie je_colonial_administration_button_senegal (00_colonial_administration_buttons.txt).
+# Werte und ai_chance sind Vorschläge; KI-Feinschliff steht im Ablauf unter „Später ausarbeiten“.
+
+# Greymane: Die Krone leugnet den Fluch per Dekret. Stärkt die Krone, dämpft die Gerüchte, verärgert den Adel.
+va_gilneas_royal_decree_button = {
+	name = "va_gilneas_royal_decree_button"
+	desc = "va_gilneas_royal_decree_button_desc"
+
+	visible = {
+		has_journal_entry = je_gilneas_factions
+	}
+
+	cooldown = { days = 365 }
+
+	possible = {
+		custom_tooltip = {
+			text = va_gilneas_greymane_rules_tt
+			va_gilneas_greymane_rules_trigger = yes
+		}
+	}
+
+	ai_chance = {
+		value = 50
+	}
+
+	effect = {
+		va_gilneas_faction_progress_effect = { FACTION = greymane CHANGE = plus_10 VALUE = 10 }
+		va_gilneas_paranoia_change_effect = { CHANGE = minus_5 VALUE = -5 }
+		ig:ig_landowners ?= {
+			add_modifier = { name = va_gilneas_decree_snub months = 12 }
+		}
+	}
+}
+
+# Godfrey: Der Adel jagt die Worgen. Bremst die Front des Fluchs, schürt aber Paranoia und trifft Crowleys Bauern.
+# TODO: Greymane begleitet die Jagd (Biss-Risiko, Spielerwahl) mit VA-079
+va_gilneas_call_hunt_button = {
+	name = "va_gilneas_call_hunt_button"
+	desc = "va_gilneas_call_hunt_button_desc"
+
+	visible = {
+		has_journal_entry = je_gilneas_factions
+	}
+
+	cooldown = { days = 365 }
+
+	possible = {
+		custom_tooltip = {
+			text = va_gilneas_curse_front_exists_tt
+			any_scope_state = {
+				state_region = { has_variable = va_gilneas_curse_front }
+			}
+		}
+	}
+
+	ai_chance = {
+		value = 50
+	}
+
+	effect = {
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = plus_10 VALUE = 10 }
+		va_gilneas_faction_progress_effect = { FACTION = crowley CHANGE = minus_5 VALUE = -5 }
+		va_gilneas_paranoia_change_effect = { CHANGE = plus_5 VALUE = 5 }
+		va_gilneas_curse_push_back_effect = { MONTHS = 3 }
+		set_variable = { name = va_gilneas_hunt_active days = 180 }
+	}
+}
+
+# Crowley: Die Krone hört die Bittschrift der Northgate-Bauern an. Stärkt Crowleys Fraktion, verstimmt den Adel.
+va_gilneas_northgate_petition_button = {
+	name = "va_gilneas_northgate_petition_button"
+	desc = "va_gilneas_northgate_petition_button_desc"
+
+	visible = {
+		has_journal_entry = je_gilneas_factions
+	}
+
+	cooldown = { days = 365 }
+
+	possible = {
+		custom_tooltip = {
+			text = va_gilneas_no_witch_hunt_tt
+			NOT = { has_modifier = va_gilneas_paranoia_witch_hunt }
+		}
+	}
+
+	ai_chance = {
+		value = 25
+	}
+
+	effect = {
+		va_gilneas_faction_progress_effect = { FACTION = crowley CHANGE = plus_10 VALUE = 10 }
+		va_gilneas_faction_progress_effect = { FACTION = godfrey CHANGE = minus_5 VALUE = -5 }
+		ig:ig_landowners ?= {
+			add_modifier = { name = va_gilneas_petition_snub months = 12 }
+		}
+	}
+}

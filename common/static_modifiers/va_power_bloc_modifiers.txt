@@ -2,6 +2,6 @@
 
 # Orgrimmar führt die Horde: Prestige, damit Orgrimmar zum Start Major Power ist (Schwelle 55, Start 40)
 va_warchief_of_the_horde = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	country_prestige_add = 30
 }

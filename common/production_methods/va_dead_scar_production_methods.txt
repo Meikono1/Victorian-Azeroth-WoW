@@ -1,7 +1,7 @@
 ﻿# PM der Ritual Site (VA-046). Vorbild: Vanilla pm_horizontal_drawer_cabinets (07_government.txt), dort Bürokratie +50.
 # Hier umgekehrt: Bürokratie kostet, Mana und Papier werden verbraucht. Werte zum Abstimmen mit Kono (Kosten erhöht 2026-10-31).
 pm_ritual_circles_building_va_scar_ward = {
-	texture = "gfx/interface/icons/production_method_icons/horizontal_drawer_cabinets.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/horizontal_drawer_cabinets.dds"
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -25,5 +25,5 @@ pm_ritual_circles_building_va_scar_ward = {
 # PM der Todesschneise (VA-062): ohne Arbeiter, Inputs und Modifier; die Wirkung tragen die State-Modifier va_dead_scar*.
 # Vorbild: Vanilla pm_power_bloc_statue_sovereign_empire (08_monuments.txt), hier ganz leer.
 pm_blight_building_va_dead_scar = {
-	texture = "gfx/interface/icons/production_method_icons/horizontal_drawer_cabinets.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/horizontal_drawer_cabinets.dds"
 }

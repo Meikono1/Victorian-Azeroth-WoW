@@ -12,6 +12,13 @@
 		create_character = {
 			template = liam_greymane
 		}
+		# Godfrey und Krennan (VA-075). Crowley sitzt in Stoneward Prison und wird erst bei der Freilassung erzeugt (VA-080, Kono 2026-11-15)
+		create_character = {
+			template = va_gil_vincent_godfrey
+		}
+		create_character = {
+			template = va_gil_krennan_aranas
+		}
 	}
 	
 	c:KIRINTOR_EXPEDITION ?= {
@@ -63,7 +70,7 @@
 	}
 	
 	# Anführer der Wretched (VA-021): Herrscher, General, Agitator
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		create_character = {
 			template = va_wretched_thaelis
 		}

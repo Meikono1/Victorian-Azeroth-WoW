@@ -147,3 +147,12 @@ language_group_wild = {
 language_group_worgan = {
 	type = language
 }
+
+# Vashj'ir (VA-084)
+language_group_makrura = {
+	type = language
+}
+
+language_group_old_gods = {
+	type = language
+}

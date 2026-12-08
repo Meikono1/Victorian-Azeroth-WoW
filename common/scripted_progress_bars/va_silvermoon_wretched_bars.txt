@@ -5,7 +5,10 @@ va_silvermoon_wretched_bar = {
 	name = "va_silvermoon_wretched_bar"
 	desc = "va_silvermoon_wretched_bar_desc"
 
-	default_green = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
 
 	monthly_progress = {
 		if = {
@@ -51,12 +54,15 @@ va_silvermoon_wretched_threat_bar = {
 	name = "va_silvermoon_wretched_threat_bar"
 	desc = "va_silvermoon_wretched_threat_bar_desc"
 
-	default_bad = yes
+	# Eigener Look statt default*: wird im 45er-Rahmen gezeichnet, damit mehrere Balken Abstand haben (Vorbild divided_monarchists_legitimist_progress_bar)
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
 
 	monthly_progress = {
 		if = {
 			limit = {
-				exists = c:WRETCHED_BLOODELFES
+				exists = c:WRETCHED_BLOOD_ELVES
 				NOT = { va_silvermoon_wretched_partner_trigger = yes }
 				NOT = { va_silvermoon_wretched_mana_supplied_trigger = yes }
 			}

@@ -22,7 +22,7 @@
   va_silvermoon_wretched_heal_button: "Begin the Healing"
   va_silvermoon_wretched_heal_button_desc: "Send healers and Mana to the Wretched. Costs @money!100,000 now, @money!10,000 every month and Bureaucracy while it lasts. When the work is done they join us without strife. While Grand Magister Rommath oversees the work, patients relapse only after five months without Mana instead of three."
   va_silvermoon_wretched_bar: "Healing the Wretched"
-  va_silvermoon_wretched_bar_desc: "Months of healing. At 60 the Wretched are whole again and join us."
+  va_silvermoon_wretched_bar_desc: "Healing: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]#! / 60 months"
   va_silvermoon_wretched_bar_progress_desc: "Healers at work"
   va_silvermoon_wretched_bar_stalled_war_desc: "#negative_value Stalled: we are at war#!"
   va_silvermoon_wretched_bar_stalled_mana_desc: "#negative_value Stalled: Mana is scarce in the Wretched market#!"
@@ -60,7 +60,7 @@
   wretched_events.5.a: "Quel'Thalas is whole."
 
   va_silvermoon_wretched_threat_bar: "Wretched Threat"
-  va_silvermoon_wretched_threat_bar_desc: "How dangerous the Wretched are to our roads, harbors and academies. From 50 they raid our lands, from 80 the raids become more desperate."
+  va_silvermoon_wretched_threat_bar_desc: "Wretched Threat: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]#! / 100"
   va_silvermoon_wretched_threat_bar_hunger_desc: "#negative_value The Wretched are free and starving for Mana#!"
   va_silvermoon_wretched_threat_bar_healing_desc: "#positive_value Our healers calm the Wretched#!"
   va_wretched_threat_down_30_tt: "#bold Wretched Threat#! #positive_value -30#!"

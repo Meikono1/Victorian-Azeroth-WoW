@@ -4,7 +4,7 @@
 
 # Ziel 1: Deathholme vertreiben. Erfüllt, sobald Deathholme nicht mehr existiert.
 je_silvermoon_deathholme = {
-	icon = "gfx/interface/icons/event_icons/event_skull.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_skull.dds"
 
 	group = je_group_historical_content
 
@@ -57,7 +57,7 @@ je_silvermoon_deathholme = {
 # Ziel 2: Zul'Aman zerstören. Erfüllt mit vollem Besitz von Zul'Aman und Tor Watha.
 # Setzt va_amani_claims_shattered, damit das Amani-Formable (VA-017/VA-022) gesperrt werden kann.
 je_silvermoon_zul_aman = {
-	icon = "gfx/interface/icons/event_icons/event_military.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_military.dds"
 
 	group = je_group_historical_content
 
@@ -107,7 +107,7 @@ je_silvermoon_zul_aman = {
 # Ziel 3 (VA-047): Korridor nach Tranquillien. Drei Logistik-Etappen ohne Krieg oder Eroberung im Krieg.
 # Etappen, Provinzen und Abfragen: va_silvermoon_corridor_triggers.txt / _effects.txt. Vorbild Schalter + Balken: je_va_dead_scar (VA-046).
 je_silvermoon_corridor = {
-	icon = "gfx/interface/icons/event_icons/event_map.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_map.dds"
 
 	group = je_group_historical_content
 
@@ -207,7 +207,7 @@ je_silvermoon_corridor = {
 # Ziel 4 (VA-021): Die Wretched. Erst Mana-Pakt (Protektorat), dann Eingliedern (schnell, mit Folgen) oder Heilen (teuer, langsam, ohne Folgen).
 # Schalter, Balken, Effekte, Trigger: va_silvermoon_wretched_*.txt, Events: va_wretched_events.txt. Vorbild Union: Vanilla romania.2 (events/romania_events.txt).
 je_silvermoon_wretched = {
-	icon = "gfx/interface/icons/event_icons/event_portrait.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 
 	group = je_group_historical_content
 
@@ -255,7 +255,7 @@ je_silvermoon_wretched = {
 		flags = { hidden invalid_outcome }
 		conclusion_desc = je_standard_failure_conclusion_desc
 		trigger = {
-			NOT = { exists = c:WRETCHED_BLOODELFES }
+			NOT = { exists = c:WRETCHED_BLOOD_ELVES }
 			NOT = { has_variable = va_wretched_united }
 		}
 		effect = {

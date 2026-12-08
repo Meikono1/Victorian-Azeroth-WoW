@@ -11,9 +11,9 @@ va_underwater = {
 			weight = {
 				value = 1
 			}
-			# TODO: eigenes State-Bild Unterwasser (VA-027), bis dahin Vanilla-Feuchtgebiet
-			path = "gfx/state_pictures/wetland.dds"
-			effect = "vfx_entity_ui_state_wetland"
+			# Unterwasser-Bild: WoW-Screenshot Vashj'ir von Kono (.claude/grafik_quellen/underwater.jpg), 2026-12-01 (VA-027)
+			path = "gfx/state_pictures/va_underwater.dds"
+			# kein effect: vfx_entity_ui_state_wetland ließ Vögel durchs Unterwasserbild fliegen (Kono 2026-12-01)
 		}
 	}
 
@@ -35,7 +35,7 @@ va_dead_scar_land = {
 			weight = {
 				value = 1
 			}
-			# TODO: eigenes State-Bild Todesschneise (VA-027), bis dahin Vanilla-Wüste
+			# TODO: eigenes State-Bild Todesschneise (VA-027); Vanilla-Bild bleibt bis dahin (Kono 2026-12-01: großes rotes Symbol stört)
 			path = "gfx/state_pictures/desert.dds"
 			effect = "vfx_entity_ui_state_desert"
 		}

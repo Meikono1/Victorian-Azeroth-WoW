@@ -114,7 +114,7 @@
 		}
 	}
 	s:STATE_NEW_THALANAAR = {
-		region_state:GRIMMTOTEM = {
+		region_state:GRIMTOTEM = {
 			create_pop = {
 				culture = tauren
 				size = 500000
@@ -128,7 +128,7 @@
 		}
 	}
 	s:STATE_RAZORFEN_DOWNS = {
-		region_state:GRIMMTOTEM = {
+		region_state:GRIMTOTEM = {
 			create_pop = {
 				culture = tauren
 				size = 330000
@@ -148,7 +148,7 @@
 		}
 	}
 	s:STATE_DARKCLOUD_PINNACLE = {
-		region_state:GRIMMTOTEM = {
+		region_state:GRIMTOTEM = {
 			create_pop = {
 				culture = tauren
 				size = 1000000
@@ -170,7 +170,7 @@
 				size = 500000
 			}
 		}
-		region_state:SOUTHSEE_FREEBOOTERS = {
+		region_state:SOUTHSEA_FREEBOOTERS = {
 			create_pop = {
 				culture = kul_tiran
 				size = 500000
@@ -192,7 +192,7 @@
 				size = 500000
 			}
 		}
-		region_state:SOUTHSEE_FREEBOOTERS = {
+		region_state:SOUTHSEA_FREEBOOTERS = {
 			create_pop = {
 				culture = kul_tiran
 				size = 500000
@@ -200,7 +200,7 @@
 		}
 	}
 	s:STATE_LOST_RIGGER_COVE = {
-		region_state:SOUTHSEE_FREEBOOTERS = {
+		region_state:SOUTHSEA_FREEBOOTERS = {
 			create_pop = {
 				culture = kul_tiran
 				size = 1000000
@@ -250,7 +250,7 @@
 				size = 500000
 			}
 		}
-		region_state:SOUTHSEE_FREEBOOTERS = {
+		region_state:SOUTHSEA_FREEBOOTERS = {
 			create_pop = {
 				culture = kul_tiran
 				size = 500000

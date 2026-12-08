@@ -1,0 +1,40 @@
+﻿# PM-Gruppen der Vashj'ir-Gebäude (VA-085). Vorbilder: pmg_base_building_subsistence_fishing_village (12_subsistence.txt),
+# pmg_base_building_fishing_wharf (09_misc_resource.txt), pmg_base_building_livestock_ranch und pmg_sheep_ranch (02_agro.txt).
+
+pmg_base_building_subsistence_kelp_gardens = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		default_building_subsistence_kelp_gardens
+	}
+}
+
+pmg_base_building_shellfish_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_open_beds_building_shellfish_farm
+		pm_rope_culture_building_shellfish_farm
+	}
+}
+
+pmg_sea_silk_building_shellfish_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
+	production_methods = {
+		pm_no_sea_silk_building_shellfish_farm
+		pm_sea_silk_building_shellfish_farm
+	}
+}
+
+pmg_base_building_pearl_beds = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_pearl_diving_building_pearl_beds
+		pm_diving_bells_building_pearl_beds
+	}
+}
+
+pmg_base_building_coral_reef = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_coral_harvesting_building_coral_reef
+	}
+}

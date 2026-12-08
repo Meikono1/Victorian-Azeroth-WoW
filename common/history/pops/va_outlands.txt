@@ -2776,7 +2776,7 @@
 				size = 84800
 			}
 		}
-		region_state:ILLIDARY_POINT = {
+		region_state:ILLIDARI_POINT = {
 			create_pop = {
 				culture = orgrimmari
 				size = 36800
@@ -3082,7 +3082,7 @@
 				size = 12800
 			}
 		}
-		region_state:ILLIDARY = {
+		region_state:ILLIDARI = {
 			create_pop = {
 				culture = krokul
 				size = 284000
@@ -3140,7 +3140,7 @@
 		}
 	}
 	s:STATE_BLACK_TEMPLE = {
-		region_state:ILLIDARY = {
+		region_state:ILLIDARI = {
 			create_pop = {
 				culture = krokul
 				size = 248800

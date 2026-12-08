@@ -6,4 +6,3 @@
 
 ## Place flavour content above generic groups
 
-je_group_gilneas_infection = {}

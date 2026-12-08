@@ -4,21 +4,21 @@
 
 # Preis höchstens Grundpreis (≤ 40)
 va_mana_abundance = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds # TODO: eigenes Mana-Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
 	country_weekly_innovation_mult = 0.1
 	state_standard_of_living_add = 1
 }
 
 # Preis ab +25 % (≥ 50)
 va_mana_scarcity = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds # TODO: eigenes Mana-Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
 	state_standard_of_living_add = -1
 	state_radicals_and_loyalists_from_sol_change_mult = 0.1
 }
 
 # Preis ab +70 % (≥ 68, Maximum ist +75 %), Richtung Wretched (VA-021)
 va_mana_withdrawal = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Mana-Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	state_standard_of_living_add = -2
 	state_radicals_and_loyalists_from_sol_change_mult = 0.25
 	state_mortality_mult = 0.05
@@ -28,7 +28,7 @@ va_mana_withdrawal = {
 # Mana-Grundbedarf: State-Modifier mit multiplier = va_state_mana_upkeep (va_update_mana_upkeep_effect, monatlich aus je_mana_hunger).
 # Vorbild: Vanilla state_buy_orders_small_arms_add (static_modifiers/00_ip4_04_modifiers.txt).
 va_mana_upkeep = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds # TODO: eigenes Mana-Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
 	state_buy_orders_mana_add = 1
 }
 
@@ -36,74 +36,74 @@ va_mana_upkeep = {
 
 # Disenchantment: zerstörtes Kulturerbe, 2 Jahre
 va_mana_disenchant_shame = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	country_prestige_add = -10
 }
 
 # Rationierung, solange an
 va_mana_rationing = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds
 	state_standard_of_living_add = -1
 }
 
 # Fauna ausgesaugt: je Aussaugung drei gestaffelte State-Modifier à −10 % Agrar-Durchsatz (1,5 / 3 / 5 Jahre), vier Sätze zum Stapeln
 
 va_mana_fauna_drained_1 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_depleted_1 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_recovering_1 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_drained_2 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_depleted_2 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_recovering_2 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_drained_3 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_depleted_3 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_recovering_3 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_drained_4 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_depleted_4 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }
 
 va_mana_fauna_recovering_4 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
 	building_group_bg_agriculture_throughput_add = -0.1
 }

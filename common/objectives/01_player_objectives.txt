@@ -2,7 +2,7 @@
 	enabled_background = "gfx/interface/icons/objectives/egalitarian_society_illu.dds"
 	icon = "gfx/interface/icons/objectives/egalitarian_society.dds"
 	
-	recommended_tags = { ARGENT_CRUSADERS CULT_OF_DAMNED SCARLET_CRUSADERS_WHITEMANE SCARLET_CRUSADERS_ONSLAUGHT }	
+	recommended_tags = { ARGENT_CRUSADERS CULT_OF_THE_DAMNED SCARLET_CRUSADERS_WHITEMANE SCARLET_CRUSADERS_ONSLAUGHT }	
 	
 	objective_subgoals = {
 	}

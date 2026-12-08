@@ -1,0 +1,14 @@
+﻿# Tiefsee-Tauchen: Sperr-Tech für die Makrura-Riffe in Vashj'ir, die Naga haben sie zum Start (VA-084). Vorbild: Vanilla drydocks (20_military.txt).
+va_deep_sea_diving = {
+	era = era_2
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027)
+	category = military
+
+	unlocking_technologies = {
+		drydocks
+	}
+
+	ai_weight = {
+		value = 1
+	}
+}

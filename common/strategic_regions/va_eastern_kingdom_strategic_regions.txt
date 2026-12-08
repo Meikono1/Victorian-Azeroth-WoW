@@ -79,7 +79,7 @@ region_ghostlands = {
 }
 
 region_gilneas = {
-	capital_province = x75B459
+	capital_province = x033466 # City-Hub STATE_GILNEAS_CITY; x75B459 lag in keinem State (T-137)
 	map_color = { 70 48 242 }
 	states = { STATE_NORTHGATE_WOODS STATE_NORTHERN_HEADLANDS STATE_THE_HEADLANDS STATE_EMBERSTONE STATE_GILNEAS_CITY STATE_KOROTH_DEN STATE_STORMGLEN_VILLAGE }
 }

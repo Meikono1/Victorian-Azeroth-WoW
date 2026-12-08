@@ -48,7 +48,7 @@ va_wretched_addiction_up_effect = {
 # Country-Scope Silvermoon aus va_silvermoon_wretched_pulse_effect, monatlich.
 # Entzug im Markt der Wretched: alle 12 Monate Stufe +1. Pakt mit Versorgung: nach 12 Monaten Stufe −1, aber nicht unter 2 (Stufe 1 nur durch Heilung).
 va_silvermoon_wretched_addiction_pulse_effect = {
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		if = {
 			limit = { NOT = { has_variable = va_wretched_addiction_level } }
 			va_wretched_init_addiction_effect = yes
@@ -96,22 +96,22 @@ va_silvermoon_wretched_heal_stage_effect = {
 	if = {
 		limit = { has_variable = va_wretched_heal_stage var:va_wretched_heal_stage >= 3 }
 		add_modifier = { name = va_silvermoon_wretched_families }
-		c:WRETCHED_BLOODELFES ?= { add_modifier = { name = va_wretched_homesick } }
+		c:WRETCHED_BLOOD_ELVES ?= { add_modifier = { name = va_wretched_homesick } }
 	}
 	else_if = {
 		limit = { has_variable = va_wretched_heal_stage var:va_wretched_heal_stage >= 2 }
 		add_modifier = { name = va_silvermoon_wretched_hope }
-		c:WRETCHED_BLOODELFES ?= { add_modifier = { name = va_wretched_clarity } }
+		c:WRETCHED_BLOOD_ELVES ?= { add_modifier = { name = va_wretched_clarity } }
 	}
 	else = {
-		c:WRETCHED_BLOODELFES ?= { add_modifier = { name = va_wretched_supervised_withdrawal } }
+		c:WRETCHED_BLOOD_ELVES ?= { add_modifier = { name = va_wretched_supervised_withdrawal } }
 	}
 }
 
 va_silvermoon_wretched_clear_stage_modifiers_effect = {
 	if = { limit = { has_modifier = va_silvermoon_wretched_hope } remove_modifier = va_silvermoon_wretched_hope }
 	if = { limit = { has_modifier = va_silvermoon_wretched_families } remove_modifier = va_silvermoon_wretched_families }
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		if = { limit = { has_modifier = va_wretched_supervised_withdrawal } remove_modifier = va_wretched_supervised_withdrawal }
 		if = { limit = { has_modifier = va_wretched_clarity } remove_modifier = va_wretched_clarity }
 		if = { limit = { has_modifier = va_wretched_homesick } remove_modifier = va_wretched_homesick }
@@ -122,7 +122,7 @@ va_silvermoon_wretched_clear_stage_modifiers_effect = {
 va_silvermoon_wretched_relapse_check_effect = {
 	if = {
 		limit = {
-			c:WRETCHED_BLOODELFES ?= { has_modifier = va_mana_withdrawal }
+			c:WRETCHED_BLOOD_ELVES ?= { has_modifier = va_mana_withdrawal }
 		}
 		if = {
 			limit = { NOT = { has_variable = va_wretched_relapse_months } }

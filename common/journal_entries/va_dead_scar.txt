@@ -3,7 +3,7 @@
 # Vorbild: Vanilla je_expedition (00_antarctica.txt) für mehrere scripted_progress_bar, je_mana_hunger für den Monatstakt.
 # Regionsteile (Balken, Schalter, Monatsprüfung) erzeugt .claude/tools/va_gen_dead_scar.py.
 je_va_dead_scar = {
-	icon = "gfx/interface/icons/event_icons/event_map.dds" # TODO: eigenes Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_map.dds"
 
 	group = je_group_internal_affairs
 

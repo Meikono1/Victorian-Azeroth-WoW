@@ -19,24 +19,24 @@ Kono sagt **„nimm das nächste Ticket“** → oberstes Ticket dieser Liste ne
 
 | # | Ticket | Nächster Schritt |
 |---|---|---|
-| 1 | VA-075 | Gilneas-Startzustand: Mauer-Gesetz nach `law_sakoku`, Startgesetze, Crowley im Kerker |
-| 2 | VA-076 | Fluch-JE mit Balken je State und Paranoia-Variable |
-| 3 | VA-077 | Fraktions-JE nach `je_divided_monarchists` |
-| 4 | VA-078 | Nachtelfen-JE, Ritual, Religionswechsel |
-| 5 | VA-069 | Fehlende Namen für Sprachen, Traditionen, Erbe-Merkmale (Lint/error.log) |
-| 6 | VA-043 | Länderfarbe außerhalb 0–255 in `VA_outlands.txt` (Kleinigkeit) |
-| 7 | VA-023 | Lint-Altlasten abbauen (Lückenfüller) |
+| 1 | VA-083 | Fluch-Events: Bisse, Slasher-Kette, Vollmondjagd, Quarantäne |
+| 2 | VA-078 | Nachtelfen-JE, Ritual, Religionswechsel |
+| 3 | VA-079 | Greymanes Biss und Liam |
+| 4 | VA-069 | Fehlende Namen für Sprachen, Traditionen, Erbe-Merkmale (Lint/error.log) |
+| 5 | VA-043 | Länderfarbe außerhalb 0–255 in `VA_outlands.txt` (Kleinigkeit) |
+| 6 | VA-023 | Lint-Altlasten abbauen (Lückenfüller) |
 
-**Wartet auf Kono** (nicht von selbst nehmen): Spieltests im `TESTPROTOKOLL.md`; Karte neu zeichnen VA-038, VA-030, VA-037; `mod\warcraft` befüllen VA-072; Todesmeldung Sylvanas VA-067; Herrscher-Liste VA-016; Pop-Größe VA-055; Allianz-Markt VA-036.
+**Wartet auf Kono** (nicht von selbst nehmen): Spieltests im `TESTPROTOKOLL.md` (neu: VA-076 Runde 24, VA-077 Runde 25); Karte neu zeichnen VA-038, VA-030, VA-037; `mod\warcraft` befüllen VA-072; Todesmeldung Sylvanas VA-067; Herrscher-Liste VA-016; Pop-Größe VA-055; Allianz-Markt VA-036.
 
 ## Themen
 
 | Thema | Tickets |
 |---|---|
-| Gilneas | VA-007 (Sammel), VA-075 bis VA-082, VA-073 |
+| Gilneas | VA-007 (Sammel), VA-076 bis VA-083, VA-073 |
 | Quel'Thalas | VA-019, VA-021, VA-022, VA-047, VA-050, VA-056, VA-066, VA-068, VA-071, VA-017 |
+| Vashj'ir | VA-084, VA-085, VA-030 (Karte) |
 | Undercity, Scarlet, Untote | VA-041, VA-035, VA-067, VA-048 |
-| Karte, Startwerte, Ressourcen | VA-011, VA-015, VA-018, VA-024, VA-029, VA-030, VA-031, VA-032, VA-033, VA-037, VA-038, VA-049, VA-051, VA-055, VA-061, VA-064, VA-070 |
+| Karte, Startwerte, Ressourcen | VA-086, VA-011, VA-015, VA-018, VA-024, VA-029, VA-030, VA-031, VA-032, VA-033, VA-037, VA-038, VA-049, VA-051, VA-055, VA-061, VA-064, VA-070 |
 | Welt, Diplomatie, KI | VA-013, VA-028, VA-034, VA-036, VA-053, VA-054, VA-065 |
 | Loc, Grafik | VA-006, VA-027, VA-042, VA-045, VA-060, VA-069 |
 | Technik, Altlasten, Release | VA-002, VA-003, VA-009, VA-010, VA-012, VA-014, VA-016, VA-023, VA-026, VA-043, VA-059, VA-063, VA-072 |
@@ -104,11 +104,14 @@ Kono sagt **„nimm das nächste Ticket“** → oberstes Ticket dieser Liste ne
 | [VA-071](VA-071-wretched-nachricht-anfuehrer-tod.md) | Wretched erfahren vom Tod ihres Anführers | content | niedrig | offen |
 | [VA-072](VA-072-upload-version-3.md) | Upload Version 3 – Phase 1 Quel'Thalas | technik | hoch | in Arbeit |
 | [VA-073](VA-073-bloodfang-alpha-prime.md) | Bloodfang-Rudel spielbar machen (Alpha Prime) | content | niedrig | offen |
-| [VA-075](VA-075-gilneas-startzustand.md) | Gilneas – Startzustand (Mauer, Gesetze, Crowley im Kerker) | content | hoch | offen |
-| [VA-076](VA-076-gilneas-fluch-paranoia.md) | Gilneas – Fluch-JE und Paranoia | content | hoch | offen |
-| [VA-077](VA-077-gilneas-fraktionen.md) | Gilneas – Fraktionen Greymane, Godfrey, Crowley | content | hoch | offen |
+| [VA-076](VA-076-gilneas-fluch-paranoia.md) | Gilneas – Fluch-JE und Paranoia | content | hoch | wartet (Spieltest) |
+| [VA-077](VA-077-gilneas-fraktionen.md) | Gilneas – Fraktionen Greymane, Godfrey, Crowley | content | hoch | wartet (Spieltest) |
 | [VA-078](VA-078-gilneas-nachtelfen-religion.md) | Gilneas – Nachtelfen, Ritual von Tal'doren, Religion | content | mittel | offen |
 | [VA-079](VA-079-gilneas-biss-liam.md) | Gilneas – Greymanes Biss und Liam | content | mittel | offen |
 | [VA-080](VA-080-gilneas-crowley-heilmittel.md) | Gilneas – Crowley frei, Heilmittel, Crowleys Ultimatum | content | mittel | offen |
 | [VA-081](VA-081-gilneas-godfrey.md) | Gilneas – Godfreys Machtgriff, Aussprache und Verrat | content | mittel | offen |
 | [VA-082](VA-082-gilneas-mauerfall-forsaken.md) | Gilneas – Mauerfall und Forsaken-Krieg | content | mittel | offen |
+| [VA-083](VA-083-gilneas-fluch-events.md) | Gilneas – Fluch-Events (Bisse, Slasher, Vollmondjagd, Quarantäne) | content | hoch | offen |
+| [VA-084](VA-084-vashjir-laender-ablauf.md) | Vashj'ir – Länder, Kolonisierungssperre und Ablauf | content | mittel | wartet (Spieltest) |
+| [VA-085](VA-085-vashjir-ressourcen.md) | Vashj'ir – Unterwasser-Ressourcen, Perlen, eigene Gebäude | content | mittel | wartet (Spieltest) |
+| [VA-086](VA-086-ressourcen-format.md) | Ressourcen der State Regions ins 1.13-Format umstellen | bug | hoch | offen |

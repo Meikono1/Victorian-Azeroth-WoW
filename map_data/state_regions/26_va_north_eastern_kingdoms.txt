@@ -1065,8 +1065,8 @@ STATE_SHADOWFANG_KEEP = {
     arable_resources = { "building_wheat_farm" "building_rye_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" "building_tobacco_plantation" }
     capped_resources = {
         building_coal_mine = 34
-        building_iron_mine = 27
-        building_lead_mine = 12
+        building_iron_mine = 17
+        building_lead_mine = 40
         building_logging_camp = 6
         building_fishing_wharf = 4
     }
@@ -1105,7 +1105,7 @@ STATE_PYREWOOD_VILLAGE = {
     arable_resources = { "building_wheat_farm" "building_rye_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" "building_dye_plantation" "building_tobacco_plantation" }
     capped_resources = {
         building_coal_mine = 15
-        building_sulfur_mine = 7
+        building_sulfur_mine = 20
         building_logging_camp = 15
         building_fishing_wharf = 15
         building_copper_mine = 5
@@ -1231,7 +1231,7 @@ STATE_KOROTH_DEN = {
     arable_resources = { "building_wheat_farm" "building_rye_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" "building_sugar_plantation" }
     capped_resources = {
         building_iron_mine = 14
-        building_sulfur_mine = 7
+        building_sulfur_mine = 25
         building_logging_camp = 14
         building_fishing_wharf = 18
         building_whaling_station = 14
@@ -1274,10 +1274,10 @@ STATE_STRAHNBRAD = {
     arable_resources = { "building_wheat_farm" "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
         building_iron_mine = 35
-        building_lead_mine = 20
+        building_lead_mine = 35
         building_sulfur_mine = 16
         building_logging_camp = 4
-        building_copper_mine = 8
+        building_copper_mine = 20
     }
 }
 
@@ -1295,8 +1295,8 @@ STATE_RUINS_OF_ALTERAC = {
     arable_resources = { "building_livestock_ranch" }
     capped_resources = {
         building_gold_mine = 14
-        building_coal_mine = 60
-        building_iron_mine = 80
+        building_coal_mine = 40
+        building_iron_mine = 55
         building_sulfur_mine = 25
     }
 }

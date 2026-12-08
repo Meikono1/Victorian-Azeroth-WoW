@@ -438,7 +438,7 @@ RUUAN_OK = {
 	capital = STATE_RUUAN_WEALD
 }
 
-ILLIDARY = {
+ILLIDARI = {
 	color = { 65 205 73 }
 	
 	country_type = recognized
@@ -449,7 +449,7 @@ ILLIDARY = {
 	capital = STATE_BLACK_TEMPLE
 }
 
-ILLIDARY_POINT = {
+ILLIDARI_POINT = {
 	color = { 55 113 58 }
 	
 	country_type = recognized

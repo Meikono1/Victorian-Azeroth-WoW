@@ -1,0 +1,21 @@
+﻿# Trigger zum Worgen-Fluch in Gilneas (VA-076). Vorbild: Hausstil va_amani_triggers.txt.
+
+# State-Scope: vom Fluch noch nicht erfasst
+va_gilneas_curse_free_state_trigger = {
+	state_region = {
+		NOR = {
+			has_variable = va_gilneas_curse_front
+			has_variable = va_gilneas_curse_overrun
+		}
+	}
+}
+
+# State-Scope: befallen (Front oder überrannt)
+va_gilneas_curse_infected_state_trigger = {
+	state_region = {
+		OR = {
+			has_variable = va_gilneas_curse_front
+			has_variable = va_gilneas_curse_overrun
+		}
+	}
+}

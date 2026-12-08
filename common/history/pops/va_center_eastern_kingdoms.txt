@@ -6,7 +6,7 @@
 				size = 460000
 			}
 		}
-		region_state:BLUEGILL_MORLOCS = {
+		region_state:BLUEGILL_MURLOCS = {
 			create_pop = {
 				culture = warmwater_murloc
 				size = 270000
@@ -76,7 +76,7 @@
 		}
 	}
 	s:STATE_VERMILLION_REDOUBT = {
-		region_state:VERMILLON_DRAGONFLIGHT = {
+		region_state:VERMILLION_DRAGONFLIGHT = {
 			create_pop = {
 				culture = green_dragon
 				size = 570000
@@ -250,7 +250,7 @@
 			}
 		}
 		
-		region_state:VERMILLON_DRAGONFLIGHT = {
+		region_state:VERMILLION_DRAGONFLIGHT = {
 			create_pop = {
 				culture = green_dragon
 				size = 310000
@@ -280,7 +280,7 @@
 			}
 		}
 		
-		region_state:BLUEGILL_MORLOCS = {
+		region_state:BLUEGILL_MURLOCS = {
 			create_pop = {
 				culture = warmwater_murloc
 				size = 280000
@@ -631,23 +631,36 @@
 		region_state:VASHJ_IR = {
 			create_pop = {
 				culture = nazjatar
-				size = 1000000
+				size = 650000
+			}
+			create_pop = {
+				culture = gilgoblin
+				pop_type = slaves
+				size = 150000
 			}
 		}
 	}
 	s:STATE_SMUGGLERS_SCAR = {
 		region_state:VASHJ_IR = {
 			create_pop = {
+				culture = gilgoblin
+				size = 250000
+			}
+			create_pop = {
 				culture = nazjatar
-				size = 1000000
+				size = 50000
 			}
 		}
 	}
 	s:STATE_GNAWS_BONEYARD = {
 		region_state:VASHJ_IR = {
 			create_pop = {
+				culture = gilgoblin
+				size = 300000
+			}
+			create_pop = {
 				culture = nazjatar
-				size = 1000000
+				size = 80000
 			}
 		}
 	}
@@ -655,7 +668,7 @@
 		region_state:VASHJ_IR = {
 			create_pop = {
 				culture = nazjatar
-				size = 1000000
+				size = 900000
 			}
 		}
 	}
@@ -663,15 +676,15 @@
 		region_state:VASHJ_IR = {
 			create_pop = {
 				culture = nazjatar
-				size = 1000000
+				size = 700000
 			}
 		}
 	}
 	s:STATE_BIELARAN_RIDGE = {
-		region_state:VASHJ_IR = {
+		region_state:MAKRURA_BIELARAN = {
 			create_pop = {
-				culture = nazjatar
-				size = 1000000
+				culture = makrura
+				size = 250000
 			}
 		}
 	}
@@ -679,39 +692,39 @@
 		region_state:VASHJ_IR = {
 			create_pop = {
 				culture = nazjatar
-				size = 1000000
+				size = 1200000
 			}
 		}
 	}
 	s:STATE_ABYSSAL_BREACH = {
-		region_state:VASHJ_IR = {
+		region_state:TIDAL_COURT = {
 			create_pop = {
-				culture = nazjatar
-				size = 1000000
+				culture = elemental_water
+				size = 300000
 			}
 		}
 	}
 	s:STATE_KORTHUNS_END = {
-		region_state:VASHJ_IR = {
+		region_state:FACELESS_ONES = {
 			create_pop = {
-				culture = nazjatar
-				size = 1000000
+				culture = faceless
+				size = 100000
 			}
 		}
 	}
 	s:STATE_L_GHOREK = {
-		region_state:VASHJ_IR = {
+		region_state:FACELESS_ONES = {
 			create_pop = {
-				culture = nazjatar
-				size = 1000000
+				culture = faceless
+				size = 80000
 			}
 		}
 	}
 	s:STATE_PROMONTORY_POINT = {
-		region_state:VASHJ_IR = {
+		region_state:MAKRURA_PROMONTORY = {
 			create_pop = {
-				culture = nazjatar
-				size = 1000000
+				culture = makrura
+				size = 150000
 			}
 		}
 	}

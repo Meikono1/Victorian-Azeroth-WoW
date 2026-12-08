@@ -1,0 +1,44 @@
+﻿# Startzustand Gilneas: Greymane-Wall-JE, Crowley im Kerker, Northgate-Groll, versteckte Northgate-Kanonen (VA-075), Worgen-Fluch (VA-076), Fraktionen (VA-077).
+# Vorbild: Vanilla jap - japan.txt (add_journal_entry je_sakoku in der History) und va_global_quel_thalas.txt.
+GLOBAL = {
+	c:GILNEAS ?= {
+		if = {
+			limit = {
+				has_law = law_type:va_law_greymane_wall
+				NOT = { has_journal_entry = je_gilneas_greymane_wall }
+			}
+			add_journal_entry = { type = je_gilneas_greymane_wall }
+		}
+
+		# Crowley sitzt in Stoneward Prison; den Charakter gibt es erst ab der Freilassung (VA-080)
+		set_variable = va_gilneas_crowley_imprisoned
+
+		# Seine Bauern grollen der Krone nach der gescheiterten Northgate-Rebellion
+		ig:ig_rural_folk ?= {
+			add_modifier = { name = va_gilneas_northgate_grudge }
+		}
+
+		# Northgate-Kanonen sind versteckt vorhanden; Voraussetzung für „Quarantäne oder Evakuierung“ (VA-083)
+		set_variable = va_gilneas_northgate_cannons
+
+		# Worgen-Fluch (VA-076): schon in Gilneas City; erste Gerüchte (Paranoia-Startwert, Vorschlag)
+		set_variable = { name = va_gilneas_paranoia_events value = 20 }
+		set_variable = { name = va_gilneas_curse_states value = 0 }
+		set_variable = va_gilneas_curse_active
+		s:STATE_GILNEAS_CITY = {
+			set_variable = va_gilneas_curse_front
+			set_variable = { name = va_gilneas_curse_months value = 0 }
+		}
+		if = {
+			limit = { NOT = { has_journal_entry = je_gilneas_curse } }
+			add_journal_entry = { type = je_gilneas_curse }
+		}
+
+		# Fraktionen Greymane, Godfrey, Crowley (VA-077)
+		set_variable = va_gilneas_factions_active
+		if = {
+			limit = { NOT = { has_journal_entry = je_gilneas_factions } }
+			add_journal_entry = { type = je_gilneas_factions }
+		}
+	}
+}

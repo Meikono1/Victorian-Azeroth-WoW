@@ -3,7 +3,7 @@
 # Balance Kono 2026-11-13: Ausstoß etwa 60 % der Kohlemine, Belegschaft 7.000 wie Tabakplantage (04_plantations.txt), viele Akademiker.
 # TODO: Werte und Technologien sind Platzhalter (Vanilla-Techs); Mana wird später ausgearbeitet (Kono 2026-11-06).
 pm_focus_crystals_building_leyline_tap = {
-	texture = "gfx/interface/icons/production_method_icons/picks_and_shovels.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/picks_and_shovels.dds"
 
 	building_modifiers = {
 		workforce_scaled = {
@@ -23,7 +23,7 @@ pm_focus_crystals_building_leyline_tap = {
 
 # Stufe 2: arkane Leitungen bündeln mehrere Leylinien-Adern
 pm_arcane_conduits_building_leyline_tap = {
-	texture = "gfx/interface/icons/production_method_icons/pumps.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/pumps.dds"
 
 	unlocking_technologies = {
 		atmospheric_engine # TODO: eigene arkane Technologie
@@ -48,7 +48,7 @@ pm_arcane_conduits_building_leyline_tap = {
 
 # Stufe 3: Runen-Resonatoren, mit Strom verstärkt
 pm_runic_resonators_building_leyline_tap = {
-	texture = "gfx/interface/icons/production_method_icons/condensing_engine_pump.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/condensing_engine_pump.dds"
 
 	unlocking_technologies = {
 		electrical_generation # TODO: eigene arkane Technologie
@@ -74,12 +74,12 @@ pm_runic_resonators_building_leyline_tap = {
 
 # Zusatzgruppe Einstimmung: Standard ohne Wirkung
 pm_no_attunement_building_leyline_tap = {
-	texture = "gfx/interface/icons/production_method_icons/no_explosives.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/no_explosives.dds"
 }
 
 # Arkane Siegel auf Papier binden zusätzliches Mana
 pm_arcane_sigils_building_leyline_tap = {
-	texture = "gfx/interface/icons/production_method_icons/nitroglycerin.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/nitroglycerin.dds"
 
 	unlocking_technologies = {
 		empiricism # TODO: eigene arkane Technologie
@@ -103,7 +103,7 @@ pm_arcane_sigils_building_leyline_tap = {
 # Disenchantment (VA-019, Kono 2026-11-12): 10 Mana ohne Inputs, kleine Belegschaft (Ausgabe hängt in Vic3 an Arbeitern).
 # Vorbild: default_building_gold_field (03_mines.txt).
 pm_heirloom_breaking_building_va_disenchantment = {
-	texture = "gfx/interface/icons/production_method_icons/picks_and_shovels.dds" # TODO: eigenes Icon (VA-027)
+	texture = "gfx/interface/icons/production_method_icons/picks_and_shovels.dds"
 
 	building_modifiers = {
 		workforce_scaled = {

@@ -1,0 +1,52 @@
+﻿# Historische Figuren in Gilneas außer Genn und Liam (die stehen in va_human_charakters.txt) (VA-075).
+# Vorbild: Vanilla character_templates/country_arg.txt (is_agitator), country_gbr.txt (ig_leader); Hausstil va_quel_thalas_characters.txt.
+# Erzeugt in common/history/characters/va_eastern_kingdom.txt. Events sprechen sie per has_template an. Rollen und Eigenschaften sind Vorschläge (Kono prüft).
+# Belysra Starbreeze kommt mit den Nachtelfen (VA-078).
+
+# Anführer der Northgate-Rebellion. Sitzt zum Start in Stoneward Prison und existiert dann noch nicht; erzeugt erst bei der Freilassung (VA-080).
+# set_character_busy_and_immortal sperrt die UI nicht (ließ sich zum General machen, T-136), deshalb kein Start-Charakter.
+va_gil_darius_crowley = {
+	first_name = Darius
+	last_name = Crowley
+	historical = yes
+	culture = cu:gilnean
+	birth_date = 566.3.9
+	interest_group = ig_rural_folk
+	traits = {
+		persistent
+		direct
+		brave
+	}
+	is_agitator = yes
+}
+
+# Lord Vincent Godfrey, führt den Adel und will die Worgen ausrotten
+va_gil_vincent_godfrey = {
+	first_name = Vincent
+	last_name = Godfrey
+	historical = yes
+	culture = cu:gilnean
+	birth_date = 571.11.2
+	interest_group = ig_landowners
+	traits = {
+		ambitious
+		cruel
+		bigoted
+	}
+	ig_leader = yes
+}
+
+# Königlicher Chemiker, entwickelt das Heilmittel (VA-080)
+va_gil_krennan_aranas = {
+	first_name = va_name_krennan
+	last_name = va_name_aranas
+	historical = yes
+	culture = cu:gilnean
+	birth_date = 589.7.21
+	interest_group = ig_intelligentsia
+	traits = {
+		meticulous
+		erudite
+	}
+	ig_leader = yes
+}

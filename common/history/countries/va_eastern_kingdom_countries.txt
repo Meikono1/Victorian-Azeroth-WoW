@@ -196,7 +196,7 @@
 		activate_law = law_type:law_mercantilism
 	}
 
-	c:BLUEGILL_MORLOCS ?= {
+	c:BLUEGILL_MURLOCS ?= {
 		effect_starting_technology_tier_4_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -248,7 +248,7 @@
 		activate_law = law_type:law_mercantilism
 	}
 
-	c:CULT_OF_DAMNED ?= {
+	c:CULT_OF_THE_DAMNED ?= {
 		effect_starting_technology_tier_2_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -472,13 +472,15 @@
 	c:GILNEAS ?= {
 		effect_starting_technology_tier_2_tech = yes
 		
-		effect_starting_politics_traditional = yes
+		effect_starting_politics_traditional = yes # setzt u. a. law_traditionalism (Wirtschaftssystem) und law_closed_borders
 		
 		activate_law = law_type:law_national_supremacy
 		activate_law = law_type:law_appointed_bureaucrats
 		activate_law = law_type:law_professional_army
 		activate_law = law_type:law_interventionism
-		activate_law = law_type:law_protectionism
+		# Greymane-Wall statt Protektionismus, Vorbild Japan law_sakoku + law_closed_borders (VA-075)
+		activate_law = law_type:va_law_greymane_wall
+		activate_law = law_type:law_closed_borders
 		activate_law = law_type:law_land_based_taxation
 		activate_law = law_type:law_tenant_farmers
 		activate_law = law_type:law_local_police
@@ -628,7 +630,7 @@
 		activate_law = law_type:law_local_police
 	}
 
-	c:HIGHLAND_FROSTWOLFES ?= {
+	c:HIGHLAND_FROSTWOLVES ?= {
 		effect_starting_technology_tier_3_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -644,7 +646,7 @@
 		activate_law = law_type:law_mercantilism
 	}
 
-	c:HIGHVALE_HIGHELFES ?= {
+	c:HIGHVALE_HIGH_ELVES ?= {
 		effect_starting_technology_tier_2_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -916,7 +918,7 @@
 		activate_law = law_type:law_slave_trade
 	}
 
-	c:REDGRIDGE_PACK ?= {
+	c:REDRIDGE_PACK ?= {
 		effect_starting_technology_tier_3_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -1067,7 +1069,7 @@
 		activate_law = law_type:law_slavery_banned
 	}
 
-	c:STRANGLETHRON_NAGA ?= {
+	c:STRANGLETHORN_NAGA ?= {
 		effect_starting_technology_tier_5_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -1347,7 +1349,47 @@
 		activate_law = law_type:law_tenant_farmers
 		activate_law = law_type:law_local_police
 		activate_law = law_type:law_censorship
-		activate_law = law_type:law_slavery_banned
+		# VA-084: Gilgoblin-Sklaven in den Holding Pens
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_frontier_colonization
+		add_technology_researched = va_deep_sea_diving
+	}
+
+	# Vashj'ir (VA-084)
+	c:TIDAL_COURT ?= {
+		effect_starting_technology_tier_4_tech = yes
+		
+		effect_starting_politics_traditional = yes
+		
+		activate_law = law_type:law_isolationism
+		activate_law = law_type:law_land_based_taxation
+	}
+
+	c:MAKRURA_PROMONTORY ?= {
+		effect_starting_technology_tier_5_tech = yes
+		
+		effect_starting_politics_traditional = yes
+		
+		activate_law = law_type:law_isolationism
+		activate_law = law_type:law_land_based_taxation
+	}
+
+	c:MAKRURA_BIELARAN ?= {
+		effect_starting_technology_tier_5_tech = yes
+		
+		effect_starting_politics_traditional = yes
+		
+		activate_law = law_type:law_isolationism
+		activate_law = law_type:law_land_based_taxation
+	}
+
+	c:FACELESS_ONES ?= {
+		effect_starting_technology_tier_5_tech = yes
+		
+		effect_starting_politics_traditional = yes
+		
+		activate_law = law_type:law_isolationism
+		activate_law = law_type:law_land_based_taxation
 	}
 
 	c:VENTURE_CO ?= {
@@ -1366,7 +1408,7 @@
 		activate_law = law_type:law_traditionalism
 	}
 
-	c:VERMILLON_DRAGONFLIGHT ?= {
+	c:VERMILLION_DRAGONFLIGHT ?= {
 		effect_starting_technology_tier_3_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -1420,7 +1462,7 @@
 		activate_law = law_type:law_traditionalism
 	}
 
-	c:WHITERBARK_TROLLS ?= {
+	c:WITHERBARK_TROLLS ?= {
 		effect_starting_technology_tier_5_tech = yes
 		
 		effect_starting_politics_traditional = yes
@@ -1431,7 +1473,7 @@
 		activate_law = law_type:law_slave_trade
 	}
 
-	c:WRETCHED_BLOODELFES ?= {
+	c:WRETCHED_BLOOD_ELVES ?= {
 		effect_starting_technology_tier_4_tech = yes
 		
 		effect_starting_politics_traditional = yes

@@ -1,0 +1,168 @@
+﻿# Völker von Vashj'ir neben den Naga: Gilgoblins, Makrura, Gesichtslose (VA-084). Vorbild: Vanilla common/cultures (Aufbau wie va_naga_cultures.txt).
+# Religion und Traditionen sind Vorschläge von Claude (ablauf/vashjir.md).
+
+gilgoblin = {
+	color = rgb{ 96 160 120 }
+	religion = great_tide
+	heritage = goblin_heritage
+	language = language_goblin
+	traditions = { tradition_oceanic }
+	male_common_first_names={
+		Gurboggle
+		Snikkit
+		Grubbo
+		Fizzgill
+		Bubbik
+		Glibnok
+		Sprazz
+		Nibblefin
+		Krizzle
+		Wobbik
+		Gulpo
+		Skeezle
+		Drippik
+		Pockfin
+		Slurrik
+	}
+	female_common_first_names = {
+		Gilla
+		Bubbly
+		Snizzy
+		Fizzwa
+		Glimmi
+		Pebbla
+		Squeezy
+		Drizza
+		Nibbla
+		Wiggla
+		Splotty
+		Kribba
+	}
+	common_last_names={
+		Mudgill
+		Bubblewrench
+		Slickfin
+		Rustscale
+		Bilgepop
+		Tidewrench
+		Gobblegill
+		Saltsprocket
+		Drowncog
+		Kelpsnipe
+	}
+
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+makrura = {
+	color = rgb{ 196 86 58 }
+	religion = great_tide
+	heritage = makrura_heritage
+	language = language_makrura
+	traditions = { tradition_oceanic }
+	male_common_first_names={
+		Clakk
+		Krrik
+		Tchak
+		Skrrot
+		Klaxxa
+		Crrunk
+		Pinchar
+		Grakkle
+		Snapp
+		Krrell
+		Tikkor
+		Chitrak
+		Brraak
+		Kkorr
+	}
+	female_common_first_names = {
+		Klissa
+		Tchella
+		Krrina
+		Snippa
+		Chitta
+		Clakka
+		Skrrilla
+		Pinchra
+		Krrolla
+		Tikka
+		Brrilla
+		Kessik
+	}
+	common_last_names={
+		Hardshell
+		Reefclaw
+		Deepcarapace
+		Sandpincer
+		Brinesnap
+		Coralback
+		Silthide
+		Tidepincer
+		Stonecrust
+		Murkclaw
+	}
+
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+faceless = {
+	color = rgb{ 74 40 92 }
+	religion = nzoth
+	heritage = faceless_heritage
+	language = language_shath_yar
+	traditions = { }
+	male_common_first_names={
+		Ixthar
+		Zuul
+		Vorath
+		Shathra
+		Kthor
+		Uulgoth
+		Nzhaal
+		Yorgath
+		Zaqqar
+		Ghuunax
+		Iilthar
+		Vexxoth
+		Ozrakh
+		Thulgor
+	}
+	female_common_first_names = {
+		Shazzra
+		Iilsha
+		Vorra
+		Uulna
+		Zhaqa
+		Yssira
+		Nzhessa
+		Kthira
+		Ghazza
+		Oshtra
+		Xalla
+		Thessia
+	}
+	common_last_names={
+		Whisperer
+		Eyeless
+		Voidtongue
+		Deepcaller
+		Shadowmaw
+		Hollowgaze
+		Abyssborn
+		Dreameater
+		Nightcoil
+		Madwhisper
+	}
+
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}

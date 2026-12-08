@@ -73,6 +73,7 @@ Neues Vorbild gefunden → hier eintragen (Pflege durch Claude).
 | Pop-Bedarf | `common/pop_needs/00_pop_needs.txt` | `popneed_stimulants` |
 | Script-Wert (Summe über States) | `common/script_values/building_values.txt` | `every_scope_state`, `divide = state_population` |
 | Erzwungene Abschottung als Gesetzesvariante plus JE (Gilneas-Mauer) | `common/laws/01_trade_policy.txt`, `common/journal_entries/07_sakoku.txt`, `common/history/countries/jap - japan.txt` | `law_sakoku` (`parent = law_isolationism`), `je_sakoku`; Protektionismus und Isolationismus liegen beide in `lawgroup_trade_policy` |
+| Andere Gesetze sperren, solange ein Gesetz gilt | `common/laws/01_policing.txt` (`can_enact` mit `custom_tooltip`); im Mod `va_gilneas_law_locks.txt` | `INJECT:law_x = { can_enact = { … } }` greift (VA-075, getestet); nur wenn das Vanilla-Gesetz kein eigenes `can_enact` hat |
 
 ## On-Actions und History
 
@@ -84,5 +85,9 @@ Neues Vorbild gefunden → hier eintragen (Pflege durch Claude).
 | Gebäude-History (Maßstab) | `common/history/buildings/` (Frankreich 1836) | |
 | Charakter-Vorlage Agitator / General | `common/character_templates/country_arg.txt`, `country_ald.txt` | `is_agitator = yes` mit `ideology`, `is_general = yes`; erzeugen per `create_character = { template = … }` in `history/characters`, finden per `has_template` |
 | Land abspalten und zurückerobern | `events/brazil/brazilian_minors.txt`, `events/british_raj_events.txt` | `create_country = { tag origin state on_created }`, danach `create_diplomatic_play = { target_country type = dp_annex_war handle_annexation_as_civil_war = yes }` |
+| Eigenes Subsistenzgebäude | `common/buildings/12_subsistence.txt` (`building_subsistence_fishing_village`), PMs `12_subsistence.txt` | `bg_subsistence_agriculture`, eigene Basis-PM mit `building_employment_peasants_add`, Vanilla-PMGs für Heimwerkstätten/Leibeigenschaft wiederverwendbar; in der State Region `subsistence_building` (VA-085) |
+| Eigenes Luxusgut | `common/goods/00_goods.txt` (`porcelain`), `common/pop_needs/00_pop_needs.txt` (`popneed_luxury_items`) | Gut plus `INJECT:popneed_luxury_items`, Modifier-Typen `goods_output/input_<gut>_add` selbst definieren (VA-085, wie Mana) |
+| Eigene Technologie | `common/technology/technologies/20_military.txt` (`drydocks`) | `era`, `texture`, `category`, `unlocking_technologies`, `ai_weight`; Loc `<tech>` und `<tech>_desc` (VA-084) |
+| Kolonisierung sperren/bremsen | `common/state_traits/00_generic_traits.txt` (`state_trait_malaria`, `state_trait_severe_malaria`), Freischaltung per Decision `common/decisions/congo_expedition_decision.txt` | `required_techs_for_colonization`, `disabling_technologies`, `state_non_homeland_colony_growth_speed_mult` (VA-084) |
 | Verwüstung | `events/paris_commune_events.txt` | `add_devastation = 30` (State oder State-Region) |
 | Gebäude färbt Provinzen um | `common/terrain_manipulators/01_terrain_manipulators.txt`, `buildings/09_misc_resource.txt` | `terrain_manipulator`, `created_terrain`, `created_material` im Gelände (VA-062) |

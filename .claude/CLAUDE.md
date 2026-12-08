@@ -46,19 +46,20 @@ Spielversion prüfen: `launcher\launcher-settings.json` → `rawVersion`. Der Mo
 ## Konventionen
 
 - Eigene Dateien: Präfix `va_` bzw. `VA_` (z. B. `common/cultures/va_orc_cultures.txt`, `common/history/states/VA_kalimdor_states.txt`). Neue Dateien klein geschrieben mit `va_`.
+- **Kolonisierbares Land (Kono, 2026-11-30):** Nie ein dezentrales Gebiet ohne Sperre. Sonst setzen zu Spielbeginn alle Mächte je eine Kolonie, und Einzelprovinzen bleiben abgespalten: Pops hungern, und Spieler müssen für einen Fleck eine Großmacht bekriegen. Immer per State-Trait mit `required_techs_for_colonization` sperren, Fremde zusätzlich mit `state_non_homeland_colony_growth_speed_mult` bremsen und die Heimat (`add_homeland`) für die gemeinten Kolonisten setzen. Vorbild: Vanilla `state_trait_severe_malaria`. Mechanik im Skill `va-karte`.
 - Länder-Tags: ausgeschriebene Großbuchstaben-Namen (`AHNQIRAJ`, `SILVERMOON`), Definition in `common/country_definitions/VA_<kontinent>.txt`.
 - States: `STATE_<NAME>` in `map_data/state_regions/NN_va_<region>.txt`, History in `common/history/states/VA_<region>.txt`.
 - Events: `namespace = <thema>_events`, IDs `<namespace>.<n>`, Loc-Keys `<id>.t` / `.d` / `.f` / `.a`, `.b` …
 - Journal Entries: `je_<thema>`, Datei `common/journal_entries/VA_<thema>.txt`.
 - Lokalisierung: `localization/replace/<sprache>/…_l_<sprache>.yml`, **UTF-8 mit BOM**, erste Zeile `l_english:`, Einträge mit zwei Leerzeichen eingerückt. Englisch ist Pflicht, Deutsch optional.
-- **AI-WRITTEN-Markierung** (Kono, 2026-10-30): Jeder Text, den Claude schreibt (Loc: Namen, Beschreibungen, Event-Texte, Tooltips), endet sichtbar mit ` (AI WRITTEN)`, z. B. `va_dead_scar: "The Dead Scar (AI WRITTEN)"`. Runde Klammern, weil `[…]` Script ist. Ausnahme: von Kono vorgegebene oder abgenommene Texte.
+- **AI-WRITTEN-Markierung** (Kono, 2026-10-30): Jeder Text, den Claude schreibt (Loc: Namen, Beschreibungen, Event-Texte, Tooltips), endet sichtbar mit ` (AI WRITTEN)`, z. B. `va_dead_scar: "The Dead Scar (AI WRITTEN)"`. Runde Klammern, weil `[…]` Script ist. Ausnahme: von Kono vorgegebene oder abgenommene Texte. Gilt ohne Ausnahme auch für Charakter- und Namenslisten, bis Kono die Liste abnimmt (Kono 2026-12-01: nichts soll angezeigt werden, was Kono nicht kontrolliert hat).
 - Script-Dateien (`.txt`) ebenfalls UTF-8 mit BOM, Einrückung mit Tabs wie in Vanilla.
 - **Objekt-Namen:** eigene Objekte mit Präfix `va_` (Modifier, Variablen, Effekte, Trigger, Flags). Ausgenommen vorgegebene Formen: Länder-Tags, `STATE_…`, `je_…`, Event-Namespaces, `building_…`, `pm_…`, `pmg_…`, `bg_…`, Güter, Kulturen, Religionen; dort vorher prüfen, dass Vanilla den Namen nicht benutzt (`language_naga` kollidierte).
 - **Kopfzeile:** jede neue `va_`-Datei beginnt mit Kommentar: Zweck, Ticket, Vanilla-Vorbild (`# Mana-Förderung an Leylinien (VA-019). Vorbild: Vanilla building_coal_mine (03_mines.txt).`).
 
 ## Content-Ablauf (Kurzfassung, Details im Skill `va-content`)
 
-Kono liefert die Idee → Claude plant im Ablaufdiagramm `.claude/ablauf/<land>.md` (je Land 25–40 Jahre JEs, danach globale Eventgruppen VA-034) → Vanilla-Vorbild, Script **und** englische Loc zusammen → Platzhalter-Grafik mit `# TODO` und Eintrag in VA-027 → Testfälle, Kono testet, Claude wertet `error.log` aus.
+Kono liefert die Idee → Claude plant im Ablaufdiagramm `.claude/ablauf/<land>.md` (je Land 25–40 Jahre JEs, danach globale Eventgruppen VA-034) → Vanilla-Vorbild, Script **und** englische Loc zusammen → fehlendes Bild weglassen (rotes Symbol, `# TODO`, Eintrag in VA-027) → Testfälle, Kono testet, Claude wertet `error.log` aus.
 
 ## Arbeitsweise
 

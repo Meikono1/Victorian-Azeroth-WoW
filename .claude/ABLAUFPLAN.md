@@ -4,7 +4,7 @@ Stand: 2026-11-14. Mod deklariert **1.15.\*** (`.metadata/metadata.json`), Spiel
 
 Hier stehen Fahrplan, offene Entscheidungen und Grundsätzliches. Konkrete Aufgaben stehen als Tickets in [`tickets/`](tickets/README.md).
 
-**Nächster Spieltest:** [Testprotokoll](TESTPROTOKOLL.md) enthält nur noch offene Testfälle (42); alles mit OK steht je Runde im [Archiv](TESTPROTOKOLL_ARCHIV.md) (Stand 2026-11-12). Release Quel'Thalas (Kono 2026-11-12: schnell, Blocker sind nur nicht feuernde Events und übrig gebliebene AI-WRITTEN-Texte): Sitzung 2 Wretched erledigt bis auf Rest (2026-11-12: T-073 Stufen-Frage, T-074/075 Felendren nach Exil-Fix, T-076 Mana-Aufstand), Sitzung 3 Zul'Jarra erledigt bis auf Rest (2026-11-12: T-113 drittes/viertes Loa, Nachtest T-131 Balance und Korridor-Abbruch), danach error.log (T-118, T-077) nach einem Silvermoon-Spiel. Formable Amani-Reich in Version 3 gescriptet (VA-017, Test T-132). Offene Buff-/Balance-Tests (T-108, T-120, T-129, T-130) blockieren den Release nicht. Rund 560 AI-WRITTEN-Texte in den Quel'Thalas-Loc-Dateien müssen vor dem Release von Kono abgenommen werden.
+**Nächster Spieltest:** [Testprotokoll](TESTPROTOKOLL.md) enthält nur noch offene Testfälle (42); alles mit OK steht je Runde im [Archiv](TESTPROTOKOLL_ARCHIV.md) (Stand 2026-11-12). Release Quel'Thalas (Kono 2026-11-12: schnell, Blocker sind nur nicht feuernde Events und übrig gebliebene AI-WRITTEN-Texte): Sitzung 2 Wretched erledigt bis auf Rest (2026-11-12: T-073 Stufen-Frage, T-074/075 Felendren nach Exil-Fix, T-076 Mana-Aufstand), Sitzung 3 Zul'Jarra erledigt bis auf Rest (2026-11-12: T-113 drittes/viertes Loa, Nachtest T-131 Balance und Korridor-Abbruch), danach error.log (T-118, T-077) nach einem Silvermoon-Spiel. Gilneas-Fluch: Runde 24 (T-138 bis T-141, VA-076). Gilneas-Fraktionen: Runde 25 (T-142 bis T-145, VA-077). Vashj'ir: Runden 26 und 27 (T-146 bis T-153, VA-084/VA-085). Rote Platzhalter statt Ersatzbilder: Runde 28 (T-154, T-155, VA-027). Formable Amani-Reich in Version 3 gescriptet (VA-017, Test T-132). Offene Buff-/Balance-Tests (T-108, T-120, T-129, T-130) blockieren den Release nicht. Rund 560 AI-WRITTEN-Texte in den Quel'Thalas-Loc-Dateien müssen vor dem Release von Kono abgenommen werden.
 
 ## Fokus: Release Silvermoon und Zul'Jarra (Stand 2026-11-12, vor Session-Schnitt)
 
@@ -56,6 +56,7 @@ _(Region, Länder, Kurzbeschreibung. Ausgereifte Ideen werden zu Tickets.)_
 - Gilneas: Worgen-Fluch (begonnen, VA-007)
 - Quel'Thalas: Silvermoon, Wretched, Amani, Deathholme – ausgearbeitet in `konzepte/quel_thalas.md`, Tickets VA-019 bis VA-022
 - Quel'Danas: Kael'thas flieht dorthin und will Kil'jaeden beschwören → Shadowsword und eine kleine Gruppe der Shattered Sun entstehen (Eventreihe, später)
+- Versunkenes Land nördlich von Vol'dun (Zandalar, BfA-Geheimgebiet, Kono-Screenshot 2026-11-30): Riesenkraken, Unterwasser-Kneipe. Gehört nicht zu Vashj'ir, später als kleines Zufalls- oder Easter-Egg-Event im Südmeer
 - Deathholme: Ausharren und Unterwerfung unter den Lichkönig, sobald Northrend ein Geißel-Land hat (zurückgestellt, VA-022)
 
 ## Bewusste Vanilla-Overrides

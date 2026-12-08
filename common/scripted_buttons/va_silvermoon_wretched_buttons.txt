@@ -7,18 +7,18 @@ va_silvermoon_wretched_pact_button = {
 	desc = "va_silvermoon_wretched_pact_button_desc"
 
 	visible = {
-		exists = c:WRETCHED_BLOODELFES
+		exists = c:WRETCHED_BLOOD_ELVES
 		NOT = { va_silvermoon_wretched_partner_trigger = yes }
 	}
 
 	possible = {
 		custom_tooltip = {
 			text = va_silvermoon_wretched_free_tt
-			c:WRETCHED_BLOODELFES = { is_subject = no }
+			c:WRETCHED_BLOOD_ELVES = { is_subject = no }
 		}
 		custom_tooltip = {
 			text = va_silvermoon_wretched_peace_tt
-			NOT = { has_war_with = c:WRETCHED_BLOODELFES }
+			NOT = { has_war_with = c:WRETCHED_BLOOD_ELVES }
 		}
 		custom_tooltip = {
 			text = va_silvermoon_wretched_cooldown_tt
@@ -36,7 +36,7 @@ va_silvermoon_wretched_pact_button = {
 			days = 365
 		}
 		save_scope_as = va_wretched_suitor
-		c:WRETCHED_BLOODELFES = {
+		c:WRETCHED_BLOOD_ELVES = {
 			trigger_event = { id = wretched_events.1 popup = yes }
 		}
 	}

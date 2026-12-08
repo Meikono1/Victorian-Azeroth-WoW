@@ -1,0 +1,44 @@
+﻿# Gilneas: Hinter dem Greymane-Wall, passiver Zustand bis zum Mauerfall (VA-075, Mauerfall VA-082).
+# Vorbild: Vanilla je_sakoku (07_sakoku.txt). Die Wirkung trägt das Gesetz va_law_greymane_wall; das JE zeigt den Zustand an.
+# Später hier: Verteidigungsbündnis mit Sturmwind (Schalter, sehr schwer).
+
+je_gilneas_greymane_wall = {
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_military.dds"
+
+	group = je_group_historical_content
+
+	is_shown_in_lobby = {
+		c:GILNEAS ?= THIS
+	}
+
+	# Pflichtfeld, sonst error.log „missing an activation_description trigger“ (T-137); wie je_sakoku
+	activation_description = {
+		always = yes
+	}
+
+	# Kommt über va_global_gilneas.txt; possible verhindert, dass es sich bei anderen Ländern selbst aktiviert
+	possible = {
+		has_law = law_type:va_law_greymane_wall
+	}
+
+	# Die Mauer fällt (Kataklysmus oder Godfrey), das Gesetz wird per Script entfernt
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_gilneas_greymane_wall_fallen_tt
+				NOT = { has_law = law_type:va_law_greymane_wall }
+			}
+		}
+		effect = {
+			# TODO: Folgen des Mauerfalls (VA-082)
+		}
+	}
+
+	weight = 5000
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

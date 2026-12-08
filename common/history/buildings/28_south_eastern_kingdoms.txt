@@ -540,12 +540,12 @@
 		}
 	}
 	s:STATE_REDRIDGE_CANYONS = {
-		region_state:REDGRIDGE_PACK={
+		region_state:REDRIDGE_PACK={
 			create_building={
 				building="building_wheat_farm"
 				add_ownership={
 					country={
-						country="c:REDGRIDGE_PACK"
+						country="c:REDRIDGE_PACK"
 						levels=1
 					}
 				}
@@ -556,7 +556,7 @@
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:REDGRIDGE_PACK"
+						country="c:REDRIDGE_PACK"
 						levels=1
 					}
 				}
@@ -2906,12 +2906,12 @@
 				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
 			}
 		}
-		region_state:STRANGLETHRON_NAGA={
+		region_state:STRANGLETHORN_NAGA={
 			create_building={
 				building="building_rice_farm"
 				add_ownership={
 					country={
-						country="c:STRANGLETHRON_NAGA"
+						country="c:STRANGLETHORN_NAGA"
 						levels=1
 					}
 				}
@@ -2922,7 +2922,7 @@
 				building="building_fishing_wharf"
 				add_ownership={
 					country={
-						country="c:STRANGLETHRON_NAGA"
+						country="c:STRANGLETHORN_NAGA"
 						levels=1
 					}
 				}
@@ -2933,7 +2933,7 @@
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:STRANGLETHRON_NAGA"
+						country="c:STRANGLETHORN_NAGA"
 						levels=1
 					}
 				}
@@ -2944,7 +2944,7 @@
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:STRANGLETHRON_NAGA"
+						country="c:STRANGLETHORN_NAGA"
 						levels=1
 					}
 				}

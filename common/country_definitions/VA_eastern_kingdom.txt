@@ -164,7 +164,7 @@ BLOODWASH_NAGA = {
 	capital = STATE_RED_REACHES
 }
 
-BLUEGILL_MORLOCS = {
+BLUEGILL_MURLOCS = {
 	color = { 23 134 194 }
 	
 	country_type = recognized
@@ -208,7 +208,7 @@ CRUSHRIDGE_OGRE = {
 	capital = STATE_RUINS_OF_ALTERAC
 }
 
-CULT_OF_DAMNED = {
+CULT_OF_THE_DAMNED = {
 	color = { 154 83 243 }
 	
 	country_type = recognized
@@ -517,7 +517,7 @@ HIGHBANK_EXPEDITION = {
 	capital = STATE_TWILIGHT_SHORE
 }
 
-HIGHLAND_FROSTWOLFES = {
+HIGHLAND_FROSTWOLVES = {
 	color = { 100 175 206 }
 	
 	country_type = recognized
@@ -528,7 +528,7 @@ HIGHLAND_FROSTWOLFES = {
 	capital = STATE_TARRENS_MILL
 }
 
-HIGHVALE_HIGHELFES = {
+HIGHVALE_HIGH_ELVES = {
 	color = { 133 180 65 }
 	
 	country_type = recognized
@@ -783,7 +783,7 @@ REVANTUSK_TROLLS = {
 	capital = STATE_SERADANE
 }
 
-REDGRIDGE_PACK = {
+REDRIDGE_PACK = {
 	color = { 96 71 30 }
 	
 	country_type = recognized
@@ -906,7 +906,7 @@ SILVERMOON = {
 	capital = STATE_SILVERMOON_CITY
 }
 
-STRANGLETHRON_NAGA = {
+STRANGLETHORN_NAGA = {
 	color = { 126 162 187 }
 	
 	country_type = recognized
@@ -1128,7 +1128,7 @@ VENTURE_CO = {
 	capital = STATE_BAMBALA
 }
 
-VERMILLON_DRAGONFLIGHT = {
+VERMILLION_DRAGONFLIGHT = {
 	color = { 222 126 110 }
 	
 	country_type = recognized
@@ -1173,7 +1173,7 @@ WILDHAMMER_CLAN_AZ = {
 	capital = STATE_AERIE_PEAK
 }
 
-WHITERBARK_TROLLS = {
+WITHERBARK_TROLLS = {
 	color = { 158 219 209 }
 	
 	country_type = recognized
@@ -1184,7 +1184,7 @@ WHITERBARK_TROLLS = {
 	capital = STATE_WITHERBARK_VILLAGE
 }
 
-WRETCHED_BLOODELFES = {
+WRETCHED_BLOOD_ELVES = {
 	color = { 176 185 185 }
 	
 	country_type = recognized
@@ -1228,4 +1228,69 @@ AMANI_EMPIRE = {
 
 	cultures = { forest_troll dire_troll }
 	capital = STATE_ZUL_AMAN
+}
+
+# Gezeitenhof Neptulons, Abyssal Maw (VA-084)
+TIDAL_COURT = {
+	color = { 40 120 200 }
+	
+	country_type = unrecognized
+	
+	tier = kingdom
+	
+	cultures = { elemental_water }
+	religion = tidehunter
+	capital = STATE_ABYSSAL_BREACH
+}
+
+# Makrura West, nur von Naga kolonisierbar (State-Trait) (VA-084)
+MAKRURA_PROMONTORY = {
+	color = { 196 110 70 }
+	
+	country_type = decentralized
+	
+	tier = principality
+	
+	cultures = { makrura }
+	religion = great_tide
+	capital = STATE_PROMONTORY_POINT
+}
+
+# Makrura Süd, nur von Naga kolonisierbar (State-Trait) (VA-084)
+MAKRURA_BIELARAN = {
+	color = { 214 150 90 }
+	
+	country_type = decentralized
+	
+	tier = principality
+	
+	cultures = { makrura }
+	religion = great_tide
+	capital = STATE_BIELARAN_RIDGE
+}
+
+# Gesichtslose, Kolonisierung erst mit U-Boot-Technik (State-Trait) (VA-084)
+FACELESS_ONES = {
+	color = { 74 40 92 }
+	
+	country_type = decentralized
+	
+	tier = principality
+	
+	cultures = { faceless }
+	religion = nzoth
+	capital = STATE_L_GHOREK
+}
+
+# Release-Land aus dem Naga-Reich, ohne Start-History (VA-084)
+GILGOBLINS = {
+	color = { 110 170 100 }
+	
+	country_type = unrecognized
+	
+	tier = principality
+	
+	cultures = { gilgoblin }
+	religion = great_tide
+	capital = STATE_SMUGGLERS_SCAR
 }

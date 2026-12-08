@@ -18,11 +18,11 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 1 | SILVERMOON |  | 5.362.200 | 11 | 487.472 | – | sin_dorei 90 %, quel_dorei 8 %, dalaranian 1 % |
 | 2 | DEATHHOLME |  | 3.959.000 | 5 | 791.800 | – | banshee 71 %, zombie 29 % |
 | 3 | AMANI_TRIBE | Zul'Jarra | 2.581.620 | 2 | 1.290.810 | 37 % | forest_troll 49 %, sin_dorei 30 %, dire_troll 15 % |
-| 4 | WRETCHED_BLOODELFES |  | 1.640.000 | 3 | 546.666 | – | sin_dorei 98 %, quel_dorei 2 % |
+| 4 | WRETCHED_BLOOD_ELVES |  | 1.640.000 | 3 | 546.666 | – | sin_dorei 98 %, quel_dorei 2 % |
 | 5 | SHADOWPINE_TRIBE |  | 1.060.000 | 3 | 353.333 | 16 % | forest_troll 79 %, sin_dorei 16 %, dire_troll 4 % |
 | 6 | GRIMSCALE_MURLOCS |  | 764.000 | 3 | 254.666 | – | warmwater_murloc 100 % |
 | 7 | MOSSFLAYER_TROLLS |  | 650.000 | 1 | 650.000 | – | forest_troll 100 % |
-| 8 | HIGHVALE_HIGHELFES |  | 370.000 | 1 | 370.000 | – | quel_dorei 100 % |
+| 8 | HIGHVALE_HIGH_ELVES |  | 370.000 | 1 | 370.000 | – | quel_dorei 100 % |
 | 9 | TRANQUILLIEN |  | 355.380 | 2 | 177.690 | – | sin_dorei 83 %, forsaken 17 % |
 | 10 | DARNASSUS_OUTPOST_EK |  | 34.860 | 1 | 34.860 | – | kal_dorei 100 % |
 
@@ -522,12 +522,12 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 22 | VILEBRANCH_TROLLS |  | 3.820.000 | 3 | 1.273.333 | – | forest_troll 100 % |
 | 23 | GURUBASHI_TRIBE |  | 3.600.000 | 1 | 3.600.000 | – | jungle_troll 100 % |
 | 24 | WILDHAMMER_CLAN_AZ |  | 3.300.000 | 5 | 660.000 | – | wildhammer 100 % |
-| 25 | ILLIDARY |  | 3.295.200 | 2 | 1.647.600 | – | felorc 35 %, sin_dorei 34 %, krokul 16 % |
+| 25 | ILLIDARI |  | 3.295.200 | 2 | 1.647.600 | – | felorc 35 %, sin_dorei 34 %, krokul 16 % |
 | 26 | SUNFURY |  | 3.188.800 | 5 | 637.760 | – | sin_dorei 83 %, mountain_giant 5 %, imp 5 % |
-| 27 | GRIMMTOTEM |  | 3.160.000 | 5 | 632.000 | – | tauren 100 % |
+| 27 | GRIMTOTEM |  | 3.160.000 | 5 | 632.000 | – | tauren 100 % |
 | 28 | GUARDIANS_HYJAL |  | 3.160.000 | 6 | 526.666 | – | kal_dorei 100 % |
 | 29 | PLAGUELAND_UNDEAD |  | 3.130.000 | 4 | 782.500 | – | zombie 92 %, banshee 8 % |
-| 30 | CULT_OF_DAMNED |  | 3.030.000 | 5 | 606.000 | – | lordorean 68 %, zombie 32 % |
+| 30 | CULT_OF_THE_DAMNED |  | 3.030.000 | 5 | 606.000 | – | lordorean 68 %, zombie 32 % |
 | 31 | SPITELASH_NAGA |  | 3.000.000 | 4 | 750.000 | – | nazjatar 100 % |
 | 32 | SHATTERED_HAND_CLAN |  | 2.964.000 | 4 | 741.000 | – | felorc 87 %, orgrimmari 3 %, stormwindian 3 % |
 | 33 | TWILIGHT_HAMMER_HYJAL |  | 2.830.000 | 4 | 707.500 | – | gorian_ogre 100 % |
@@ -535,7 +535,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 35 | AMANI_TRIBE | Zul'Jarra | 2.581.620 | 2 | 1.290.810 | 37 % | forest_troll 49 %, sin_dorei 30 %, dire_troll 15 % |
 | 36 | KNIGHTS_EBON_BLADE |  | 2.550.000 | 1 | 2.550.000 | 33 % | death_knight 67 %, lordorean 33 % |
 | 37 | DARKSPEAR |  | 2.500.000 | 3 | 833.333 | – | jungle_troll 100 % |
-| 38 | SOUTHSEE_FREEBOOTERS |  | 2.500.000 | 4 | 625.000 | – | kul_tiran 100 % |
+| 38 | SOUTHSEA_FREEBOOTERS |  | 2.500.000 | 4 | 625.000 | – | kul_tiran 100 % |
 | 39 | DEFIAS_BROTHERHOOD |  | 2.370.000 | 4 | 592.500 | – | stormwindian 100 % |
 | 40 | BRISTLEBACK_QUILBOARS |  | 2.330.000 | 4 | 582.500 | – | quilboar 100 % |
 | 41 | TWILIGHT_HAMMER_SILITHUS |  | 2.330.000 | 4 | 582.500 | – | gorian_ogre 100 % |
@@ -556,7 +556,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 56 | BURNING_LEGION_INVASION_NETHERSTORM |  | 1.689.600 | 5 | 337.920 | – | imp 38 %, mountain_giant 35 %, doom_guard 16 % |
 | 57 | DARNASSUS_OUTPOST |  | 1.660.000 | 4 | 415.000 | – | kal_dorei 100 % |
 | 58 | DRAGONMAW_CLAN |  | 1.643.200 | 1 | 1.643.200 | – | felorc 59 %, nether_dragon 22 %, krokul 15 % |
-| 59 | WRETCHED_BLOODELFES |  | 1.640.000 | 3 | 546.666 | – | sin_dorei 98 %, quel_dorei 2 % |
+| 59 | WRETCHED_BLOOD_ELVES |  | 1.640.000 | 3 | 546.666 | – | sin_dorei 98 %, quel_dorei 2 % |
 | 60 | TWILIGHT_HAMMER_DARKSHORE |  | 1.500.000 | 3 | 500.000 | – | gorian_ogre 100 % |
 | 61 | EMERALD_CIRCLE |  | 1.500.000 | 3 | 500.000 | – | kal_dorei 100 % |
 | 62 | MARSHAL_EXPEDITION |  | 1.500.000 | 3 | 500.000 | – | stormwindian 100 % |
@@ -595,7 +595,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 95 | SLUDGEWERKS |  | 1.000.000 | 1 | 1.000.000 | – | goblin 100 % |
 | 96 | SLITHERBLADE_NAGA |  | 1.000.000 | 1 | 1.000.000 | – | nazjatar 100 % |
 | 97 | MAROUDINE |  | 1.000.000 | 1 | 1.000.000 | – | centaur 100 % |
-| 98 | BEAL_DUN |  | 1.000.000 | 1 | 1.000.000 | – | bronzebeard 100 % |
+| 98 | BAEL_DUN |  | 1.000.000 | 1 | 1.000.000 | – | bronzebeard 100 % |
 | 99 | SHADOWFANG_KEEP |  | 1.000.000 | 1 | 1.000.000 | – | alpha_pack 100 % |
 | 100 | GNARLPINE_FURBOLG |  | 1.000.000 | 2 | 500.000 | – | furbolg 100 % |
 | 101 | VERIDIAN_DRAGONFLIGHT |  | 1.000.000 | 1 | 1.000.000 | – | black_dragon 100 % |
@@ -620,7 +620,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 120 | STONARD |  | 920.000 | 2 | 460.000 | – | orgrimmari 100 % |
 | 121 | REVANTUSK_TROLLS |  | 900.000 | 2 | 450.000 | – | forest_troll 100 % |
 | 122 | NETHERGARDE_KEEP |  | 900.000 | 2 | 450.000 | – | stormwindian 100 % |
-| 123 | VERMILLON_DRAGONFLIGHT |  | 880.000 | 2 | 440.000 | – | green_dragon 100 % |
+| 123 | VERMILLION_DRAGONFLIGHT |  | 880.000 | 2 | 440.000 | – | green_dragon 100 % |
 | 124 | SKULLSPLITTER_TRIBE |  | 870.000 | 1 | 870.000 | – | jungle_troll 100 % |
 | 125 | BOULDERFIST_CLAN_AZ |  | 840.000 | 2 | 420.000 | – | hill_ogre 100 % |
 | 126 | BLACKWING_OUTPOST |  | 832.000 | 3 | 277.333 | – | black_dragon 100 % |
@@ -656,7 +656,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 156 | KIRINTOR_EXPEDITION |  | 580.000 | 2 | 290.000 | – | dalaranian 100 % |
 | 157 | MOSHOGG_OGRE |  | 580.000 | 2 | 290.000 | – | mountain_ogre 100 % |
 | 158 | BURNING_LEGION_LEGIONS_HOLD |  | 576.800 | 2 | 288.400 | – | doom_guard 36 %, imp 23 %, eredar 19 % |
-| 159 | BLUEGILL_MORLOCS |  | 550.000 | 2 | 275.000 | – | warmwater_murloc 100 % |
+| 159 | BLUEGILL_MURLOCS |  | 550.000 | 2 | 275.000 | – | warmwater_murloc 100 % |
 | 160 | NEW_KARGATH |  | 550.000 | 1 | 550.000 | – | orgrimmari 100 % |
 | 161 | COILSCAR_POINT |  | 545.600 | 2 | 272.800 | – | lestharian 98 %, gnome 2 % |
 | 162 | STONEBREAKER_HOLD |  | 544.000 | 2 | 272.000 | – | orgrimmari 62 %, jungle_troll 13 %, arakkoa 13 % |
@@ -666,7 +666,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 166 | BOULDERFIST_CLAN |  | 510.400 | 4 | 127.600 | – | hill_ogre 87 %, maghar_orc 8 %, goblin 3 % |
 | 167 | NIGHTBANE_WORGEN |  | 510.000 | 2 | 255.000 | – | alpha_pack 100 % |
 | 168 | BOULDERSLIDE_KOBOLD |  | 500.000 | 1 | 500.000 | – | kobold 100 % |
-| 169 | WITCHWING_HARPIE |  | 500.000 | 1 | 500.000 | – | harpy 100 % |
+| 169 | WITCHWING_HARPIES |  | 500.000 | 1 | 500.000 | – | harpy 100 % |
 | 170 | RAZORMANE |  | 500.000 | 1 | 500.000 | – | quilboar 100 % |
 | 171 | DRUIDS_OF_FANG |  | 500.000 | 1 | 500.000 | – | kal_dorei 100 % |
 | 172 | HATEFURY_SATYRS |  | 500.000 | 1 | 500.000 | – | fel_dorei 100 % |
@@ -705,7 +705,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 205 | STONESPLINTER_TRIBE |  | 460.000 | 2 | 230.000 | – | trogg 100 % |
 | 206 | BAMBALA |  | 460.000 | 1 | 460.000 | – | jungle_troll 100 % |
 | 207 | KURENAI |  | 447.200 | 1 | 447.200 | – | krokul 67 %, draenei 29 %, sin_dorei 3 % |
-| 208 | ILLIDARY_POINT |  | 443.200 | 1 | 443.200 | – | fel_dorei 45 %, doom_guard 28 %, nathrezim 11 % |
+| 208 | ILLIDARI_POINT |  | 443.200 | 1 | 443.200 | – | fel_dorei 45 %, doom_guard 28 %, nathrezim 11 % |
 | 209 | ALLERIAN_STRONGHOLD |  | 404.800 | 1 | 404.800 | – | stormwindian 55 %, quel_dorei 16 %, kal_dorei 11 % |
 | 210 | SI7_HIGHLANDS |  | 382.000 | 2 | 191.000 | – | stormwindian 100 % |
 | 211 | MUDSNOUT_GNOLLS |  | 380.000 | 1 | 380.000 | – | bluepelt 100 % |
@@ -715,26 +715,26 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 215 | GRIKNIR_FROSTMANE |  | 370.000 | 1 | 370.000 | – | frostmane_troll 100 % |
 | 216 | IRON_SUMMIT |  | 370.000 | 1 | 370.000 | – | darkiron 100 % |
 | 217 | BLOODFANG_PACK |  | 370.000 | 1 | 370.000 | – | alpha_pack 100 % |
-| 218 | HIGHVALE_HIGHELFES |  | 370.000 | 1 | 370.000 | – | quel_dorei 100 % |
+| 218 | HIGHVALE_HIGH_ELVES |  | 370.000 | 1 | 370.000 | – | quel_dorei 100 % |
 | 219 | OMENAI_TEMPLE |  | 366.400 | 1 | 366.400 | – | draenei 63 %, mountain_giant 23 %, krokul 14 % |
 | 220 | THE_RELIQUARY |  | 360.000 | 1 | 360.000 | – | sin_dorei 100 % |
 | 221 | SUNVEIL_EXCURSION |  | 360.000 | 2 | 180.000 | – | sin_dorei 100 % |
-| 222 | STRANGLETHRON_NAGA |  | 360.000 | 1 | 360.000 | – | nazjatar 100 % |
+| 222 | STRANGLETHORN_NAGA |  | 360.000 | 1 | 360.000 | – | nazjatar 100 % |
 | 223 | TRANQUILLIEN |  | 355.380 | 2 | 177.690 | – | sin_dorei 83 %, forsaken 17 % |
 | 224 | KARAZHAN |  | 345.000 | 1 | 345.000 | – | stormwindian 100 % |
 | 225 | BLOODEYE_CLAN |  | 340.000 | 1 | 340.000 | – | mountain_ogre 100 % |
-| 226 | REDGRIDGE_PACK |  | 340.000 | 1 | 340.000 | – | emberhide 100 % |
+| 226 | REDRIDGE_PACK |  | 340.000 | 1 | 340.000 | – | emberhide 100 % |
 | 227 | GILNEAS_EXPEDITION |  | 340.000 | 1 | 340.000 | – | gilnean 100 % |
 | 228 | DUSTWIND_HARPY |  | 330.000 | 1 | 330.000 | – | harpy 100 % |
 | 229 | WINDFURY_HARPY |  | 330.000 | 1 | 330.000 | – | harpy 100 % |
 | 230 | FRAZZLECRAZ |  | 330.000 | 1 | 330.000 | – | goblin 100 % |
 | 231 | MIREFIN_MURLOC |  | 330.000 | 1 | 330.000 | – | warmwater_murloc 100 % |
 | 232 | STRASHAZ |  | 330.000 | 1 | 330.000 | – | nazjatar 100 % |
-| 233 | HIGHLAND_FROSTWOLFES |  | 330.000 | 1 | 330.000 | – | frostwolf 100 % |
+| 233 | HIGHLAND_FROSTWOLVES |  | 330.000 | 1 | 330.000 | – | frostwolf 100 % |
 | 234 | NAZZIVUS |  | 330.000 | 1 | 330.000 | – | fel_dorei 100 % |
 | 235 | STILLPINE_FURBOLG |  | 330.000 | 1 | 330.000 | – | furbolg 100 % |
 | 236 | CRAZED_WILDLIFE |  | 330.000 | 1 | 330.000 | – | owlkin 100 % |
-| 237 | NESSTLEWOOD_OWLKIN |  | 330.000 | 1 | 330.000 | – | owlkin 100 % |
+| 237 | NESTLEWOOD_OWLKIN |  | 330.000 | 1 | 330.000 | – | owlkin 100 % |
 | 238 | SHADOW_RIDGE |  | 330.000 | 1 | 330.000 | – | sin_dorei 100 % |
 | 239 | TALONBRANCH_GUARDIAN |  | 330.000 | 1 | 330.000 | – | tal_dorens 100 % |
 | 240 | HYJAL_REBELLION |  | 330.000 | 1 | 330.000 | – | kal_dorei 100 % |
@@ -800,7 +800,7 @@ Neu erzeugen: `python -I .claude/tools/va_pop_report.py "<Vanilla game-Ordner>" 
 | 300 | SHA_TAR_OUTPOST |  | 169.600 | 1 | 169.600 | – | draenei 68 %, bronzebeard 32 % |
 | 301 | VEKHNIR |  | 165.800 | 1 | 165.800 | – | arakkoa 71 %, mountain_ogre 29 % |
 | 302 | SHA_TAR_ASSAULT |  | 163.400 | 1 | 163.400 | – | draenei 42 %, krokul 30 %, sin_dorei 20 % |
-| 303 | WHITERBARK_TROLLS |  | 150.000 | 1 | 150.000 | – | forest_troll 100 % |
+| 303 | WITHERBARK_TROLLS |  | 150.000 | 1 | 150.000 | – | forest_troll 100 % |
 | 304 | GROMGOL_BASE |  | 150.000 | 1 | 150.000 | – | orgrimmari 100 % |
 | 305 | HAALESH_TRIBE |  | 149.600 | 1 | 149.600 | – | arakkoa 89 %, bronzebeard 9 %, sin_dorei 3 % |
 | 306 | NESINGWARY_EXPEDITION |  | 140.000 | 1 | 140.000 | – | bronzebeard 100 % |

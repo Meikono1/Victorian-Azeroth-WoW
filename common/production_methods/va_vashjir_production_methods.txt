@@ -1,0 +1,128 @@
+﻿# PMs der Vashj'ir-Gebäude (VA-085). Vorbilder: default_building_subsistence_fishing_village (12_subsistence.txt),
+# pm_simple_fishing/pm_fishing_trawlers (09_misc_resource.txt), pm_open_air_stockyards/pm_simple_ranch/pm_sheep_farms (02_agro.txt).
+# Werte sind Vorschläge von Claude: Ausstoßwert je Stufe etwa wie die Vorbilder (Fisch 20, Seide/Farbstoff 40, Perlen 60).
+
+# Seetanggärten: wie das Fischerdorf, Schwerpunkt Seetang (Getreide) und Fisch.
+default_building_subsistence_kelp_gardens = {
+	texture = "gfx/interface/icons/production_method_icons/subsistence_farming.dds"
+
+	building_modifiers = {
+		workforce_scaled = { # 55
+			goods_output_grain_add = 1.0 # 20
+			goods_output_fish_add = 0.5 # 10
+			goods_output_fabric_add = 0.25 # 5
+			goods_output_wood_add = 0.25 # 5
+			goods_output_services_add = 0.5 # 15
+		}
+
+		level_scaled = {
+			building_employment_peasants_add = 5000
+		}
+	}
+}
+
+# Muschel- und Krebszucht, Stufe 1: offene Bänke am Meeresgrund (Vorbild pm_open_air_stockyards, Fisch statt Fleisch)
+pm_open_beds_building_shellfish_farm = {
+	texture = "gfx/interface/icons/production_method_icons/simple_fishing.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_fish_add = 15 # 300
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = 4000
+			building_employment_farmers_add = 1000
+		}
+	}
+}
+
+# Stufe 2: Leinenkultur, mehr Ertrag gegen Werkzeug (Vorbild pm_butchering_tools)
+pm_rope_culture_building_shellfish_farm = {
+	texture = "gfx/interface/icons/production_method_icons/trawlers.dds"
+
+	unlocking_technologies = {
+		intensive_agriculture
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_output_fish_add = 22.5
+		}
+
+		level_scaled = {
+			building_employment_laborers_add = 4000
+			building_employment_farmers_add = 1000
+		}
+	}
+}
+
+pm_no_sea_silk_building_shellfish_farm = {
+	texture = "gfx/interface/icons/production_method_icons/no_home_workshops.dds"
+}
+
+# Seeseide aus Muschelfäden (Vorbild pm_simple_ranch: Zusatzertrag)
+pm_sea_silk_building_shellfish_farm = {
+	texture = "gfx/interface/icons/production_method_icons/sheep_ranch.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_silk_add = 2.5 # 100
+		}
+	}
+}
+
+# Perlenbänke, Stufe 1: Perlentaucher (Vorbild pm_simple_fishing)
+pm_pearl_diving_building_pearl_beds = {
+	texture = "gfx/interface/icons/production_method_icons/simple_fishing.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_pearls_add = 8 # 480
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 4500
+		}
+	}
+}
+
+# Stufe 2: Taucherglocken (Vorbild pm_fishing_trawlers, Werkzeug statt Klipper)
+pm_diving_bells_building_pearl_beds = {
+	texture = "gfx/interface/icons/production_method_icons/trawlers.dds"
+
+	unlocking_technologies = {
+		va_deep_sea_diving
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 5
+			goods_output_pearls_add = 14 # 840
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 4000
+			building_employment_machinists_add = 500
+		}
+	}
+}
+
+# Korallenriffe: Korallen als Farbstoff (Vorbild pm_simple_fishing)
+pm_coral_harvesting_building_coral_reef = {
+	texture = "gfx/interface/icons/production_method_icons/simple_fishing.dds"
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_dye_add = 12 # 480
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 4500
+		}
+	}
+}

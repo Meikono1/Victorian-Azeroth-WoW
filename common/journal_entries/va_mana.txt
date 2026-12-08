@@ -2,7 +2,7 @@
 # Vorbild: Vanilla je_opium_obsession (journal_entries/00_opium_wars.txt), status_desc wie 00_antarctica.txt.
 # Ablauf: .claude/ablauf/silvermoon.md. Abschluss (Sunwell-Projekt) folgt mit VA-020.
 je_mana_hunger = {
-	icon = "gfx/interface/icons/event_icons/event_scales.dds" # TODO: eigenes Mana-Icon (VA-027)
+	# TODO: Bild fehlt bewusst, rotes Platzhalter-Symbol bis zum eigenen Bild (VA-027). Vorher: icon = "gfx/interface/icons/event_icons/event_scales.dds"
 
 	group = je_group_internal_affairs
 
